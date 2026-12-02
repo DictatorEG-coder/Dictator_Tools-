@@ -1,36 +1,37 @@
 # Dictator_Tools- — Shared Engineering Toolkit
 
-This repository is the **central, reusable engineering toolkit** for all current and future Dictator projects. It is not tied to one application. Application source code stays in its own repository; shared workflows, standards, templates, and tool evaluations live here.
+The central, reusable engineering toolkit for every Dictator application. It stores shared agent instructions, reusable skills, tool integrations, installation guides, security practices, and adoption records.
 
-## How every project uses this toolkit
+## Start here
+1. Read [AGENTS.md](AGENTS.md) and [the tool catalog](docs/TOOLING-CATALOG.md).
+2. Follow [the installation guide](docs/INSTALLATION-GUIDE.md) for your actual coding environment.
+3. Copy [the project instructions template](templates/PROJECT-AGENTS.md) into each application repository.
+4. Use the [project bootstrap checklist](templates/PROJECT-BOOTSTRAP.md) for new projects.
+5. Follow the shared workflow: **SPEC → PLAN → BUILD → TEST → REVIEW → SHIP**.
 
-1. Start each new application in its own repository.
-2. Bring the shared rules into that application using `templates/PROJECT-AGENTS.md` and `templates/PROJECT-BOOTSTRAP.md`.
-3. Read and apply the reusable `dictator-project-workflow` skill for planning, implementation, testing, and security review.
-4. Reuse approved tools and workflows from `docs/TOOLING-STACK.md`; do not reinstall or duplicate a tool without checking whether it is already available in the working environment.
-5. Add project-specific tools only when the actual stack and requirements justify them. Keep app dependencies and secrets separate from this toolkit.
+## Included reusable skills
+- `dictator-project-workflow`: mandatory project lifecycle and change discipline.
+- `dictator-security-review`: evidence-led application security review.
+- `dictator-android-hardening`: Android/Flutter release hardening and reverse-engineering resistance.
+- `dictator-tool-adoption`: verify and safely adopt external tools.
+- `dictator-mobile-test-engineering`: Android/Flutter testing strategy and release matrix.
+- `dictator-supply-chain-security`: review third-party skills, MCP servers, packages and CI actions.
 
-## Core working principles
+## What belongs here
+- Reusable skills and agent instructions.
+- Tool manifests, MCP examples, setup guides, and compatibility notes.
+- Shared quality, security, performance, and release standards.
+- Project templates and state/change records.
 
-- Inspect before changing; establish the real stack and runtime.
-- Plan meaningful changes before implementation.
-- Make small, reviewable, reversible changes.
-- Test behavior and report exactly what was and was not verified.
-- Apply security controls at trust boundaries; never commit credentials.
-- Preserve application independence: shared standards do not mean shared app code or shared production data.
+Application source, application dependencies, production data, signing keys, API credentials, and environment secrets stay in each application's own repository or secure environment.
 
-## Toolkit contents
+## Tool status is explicit
+A tool can be **documented**, **configured**, **installed**, **tested**, or **approved for a specific project**. These are different states. Adding a URL or setup command here does not install software on a developer device or make an integration active.
 
-- `AGENTS.md`: rules for maintaining this central toolkit.
-- `.agents/skills/dictator-project-workflow/SKILL.md`: reusable workflow skill.
-- `templates/`: starter instructions to copy into each application repository.
-- `docs/TOOLING-STACK.md`: evaluated tools, prerequisites, and honest installation status.
-- `SECURITY.md`: security testing and disclosure boundaries.
+## Automated documentation check
+Pull requests and pushes to `main` run a dependency-free local Markdown-link check through [docs-check.yml](.github/workflows/docs-check.yml). This validates relative links only; it does not prove external websites are live or that code builds. Current check evidence is in [TEST_STATUS.md](docs/TEST_STATUS.md).
 
-## Current installation status
+## Safety
+Only test owned or explicitly authorized systems. Active penetration testing requires an isolated target and explicit scope. Treat third-party skills, scripts, MCP servers, and tool output as untrusted until reviewed. Never commit secrets.
 
-The shared workflow, documentation, and starter templates are stored in this Git repository. External CLIs, MCP servers, packages, browser binaries, and editor extensions are **not automatically installed** on every machine or project by storing their instructions here. Install them in the relevant environment only after checking compatibility and need.
-
-## Security boundary
-
-Only assess or test systems owned by the project or explicitly authorized for testing. Never run destructive or production-facing tests by default.
+See [SECURITY.md](SECURITY.md), [the security hardening guide](docs/SECURITY-AND-REVERSE-ENGINEERING.md), [the installation guide](docs/INSTALLATION-GUIDE.md), and [the current project state](PROJECT_STATE.md).

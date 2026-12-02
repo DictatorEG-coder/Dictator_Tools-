@@ -1,64 +1,42 @@
-# Dictator_App tooling stack
+# Dictator Tools — Tooling Stack
 
-Status is intentionally conservative because the repository currently contains no application source, package manifest, or framework configuration. A GitHub documentation commit is not the same as installing a tool on a developer machine.
+This is the concise adoption decision. The detailed inventory is in [TOOLING-CATALOG.md](TOOLING-CATALOG.md); setup steps are in [INSTALLATION-GUIDE.md](INSTALLATION-GUIDE.md); evidence is in [TOOL-STATUS.md](TOOL-STATUS.md).
 
-## Adopt first (low-risk workflow tools)
+## Shared workflow
+- Dictator Project Workflow and the five additional Dictator skills in `.agents/skills/`.
+- Addy Osmani Agent Skills and Superpowers, selected per task.
+- Trail of Bits Skills for code auditing, supply-chain review and test engineering.
+- Cloudflare Security Audit Skill for controlled source reviews.
+- Context7 MCP when current library documentation is needed.
 
-| Tool | Purpose | Decision | Install / use |
-|---|---|---|---|
-| Agent Skills | Reusable task workflows | Adopt the skill format; add project-specific skills as needed | https://github.com/anthropics/skills and https://github.com/addyosmani/agent-skills |
-| Superpowers | Brainstorming, planning, TDD, debugging, review | Recommended for Claude Code users | https://github.com/obra/superpowers |
-| Context7 | Current library documentation | Recommended; use only when the stack is identified | https://github.com/upstash/context7 |
-| Playwright | Browser automation and end-to-end tests | Recommended when a web UI exists | https://github.com/microsoft/playwright |
-| Floorplan | Architecture mapping | Evaluate after source code is added | https://github.com/haydenschmitty/floorplan |
-| Graphify | Codebase knowledge graph | Optional; evaluate on a non-trivial codebase | https://github.com/Graphify-Labs/graphify |
+## Quality and security stack
+- Gitleaks for accidental secret exposure.
+- Trivy and OSV-Scanner for relevant dependency/configuration vulnerability checks.
+- Semgrep and CodeQL for supported static analysis.
+- MCP Inspector when developing or troubleshooting MCP servers.
+- Review all findings manually; scanners do not establish exploitability by themselves.
 
-## Security (run only on owned/authorized code)
+## Testing by project type
+- Android native: Gradle tests + Android Lint + Maestro UI flows.
+- Flutter: `flutter analyze` + `flutter test` + `integration_test` + Maestro UI flows.
+- Web: Playwright Test / Playwright CLI + Lighthouse.
+- Games: engine-native tests; Godot is an option when the project actually uses Godot.
+- Video composition: Remotion for React-based workflows, subject to license eligibility.
 
-| Tool | Purpose | Decision | Prerequisites / caution |
-|---|---|---|---|
-| Cloudflare Security Audit Skill | Evidence-led code security review | Recommended for source review after code exists | https://github.com/cloudflare/security-audit-skill; review its current instructions before execution |
-| Strix | AI-assisted penetration testing | Conditional; manual approval and isolated test target required | https://github.com/usestrix/strix; requires its supported runtime and model credentials; never point at production by default |
-| BLA / BLA Agents | Add reverse-engineering friction | Not approved for installation yet | Verify upstream source, license, build compatibility, and measurable benefit first. Obfuscation is not a security boundary and can impair debugging/scanning. |
+## Conditional tools
+- Graphify and Floorplan: useful when codebase size/architecture justifies mapping.
+- Strix: isolated, authorized penetration-testing lab only.
+- 21st.dev: optional for compatible React/Tailwind web work, not native Flutter UI.
+- Supabase: only when selected by architecture and explicit cost/security review.
+- Founder Skill: simulation aid, not real customer validation.
+- R8/ProGuard and Flutter obfuscation: per Android/Flutter release project.
 
-## Design and product discovery
+## Candidates not to install by guesswork
+- BLA / Blind LLM Agents.
+- Taste Skill, Skill UI, Humanizer, last30days, Claude SEO, HyperFrames, Game Studios.
+- Any package whose exact upstream identity, license or install scripts are unclear.
 
-| Tool | Purpose | Decision |
-|---|---|---|
-| Taste Skill | Frontend design guidance | Optional; choose one design system rather than stacking conflicting design agents |
-| 21st.dev Magic | UI component discovery/generation | Optional; may require an API key and must be reviewed before use |
-| Skill UI | Extract design tokens/patterns from a reference URL | Evaluate only with permission to inspect the reference; do not copy proprietary assets |
-| Founder Skill | Simulated customer discovery and business critique | Optional planning aid only; simulated customers are not market validation |
+Use the verified alternatives in the catalog and installation guide. Do not stack overlapping tools without a concrete reason.
 
-## Related platform tools
-
-- Supabase: use only if the product architecture selects Supabase; do not create a database or credentials speculatively.
-- Claude Code model routing (for example, opusplan): a local editor/CLI preference, not a repository dependency. Configure per developer environment and verify current provider support.
-- Anthropic skills: https://github.com/anthropics/skills
-
-## Safe setup commands (run from a local project checkout)
-
-These are reference commands, not commands executed by this GitHub integration:
-
-```bash
-# Discover/install skills from the skills.sh ecosystem (review each result first)
-npx skills --help
-
-# Context7 MCP (configure in the coding agent's MCP settings)
-npx -y @upstash/context7-mcp --help
-
-# Playwright package (only after confirming a Node.js web project)
-npm install -D @playwright/test
-npx playwright install
-
-# Graphify (optional; install in an isolated Python environment)
-uv tool install graphifyy
-```
-
-For Superpowers, follow the upstream repository's current installation instructions rather than pinning an unverified command here. For Strix and Cloudflare's audit skill, review upstream documentation and permissions before execution.
-
-## Installation status
-
-- Added to this repository: project operating rules and this reviewed tooling plan.
-- Not installed: external CLIs, MCP servers, npm/Python dependencies, browser binaries, or editor plugins. This GitHub-only session cannot execute commands in a developer workstation or inspect a local runtime.
-- Pending: inspect the real application source and select compatible versions, then add only the required dependencies and CI checks.
+## Key distinction
+A GitHub repository can distribute documentation and skills. It cannot install a CLI/MCP server into a developer device or activate a plugin in Codex/Claude Code by itself. Report only verified installation and test states.
