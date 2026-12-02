@@ -1,6 +1,6 @@
 # Installation and Integration Guide
 
-This repository is a catalog and distribution point for shared instructions. It does not remotely install tools on your phone, computer, Codex, Claude Code, CI runner, or Android app.
+This repository distributes reusable instructions and skills. It does not remotely install tools on a phone, computer, Codex/Claude host, CI runner, or Android app. Run commands only in the matching development environment after reviewing upstream instructions.
 
 ## 1. Agent Skills CLI
 
@@ -10,13 +10,13 @@ Check the current CLI help first:
 npx skills --help
 ```
 
-List the upstream Addy Osmani skills before choosing:
+Inspect available skills before installing:
 
 ```bash
 npx skills add addyosmani/agent-skills --list
 ```
 
-Install selected skills into the current supported agent/project using the current CLI syntax:
+Install only the selected skills that match the project:
 
 ```bash
 npx skills add addyosmani/agent-skills --skill spec-driven-development
@@ -25,17 +25,31 @@ npx skills add addyosmani/agent-skills --skill code-review-and-quality
 npx skills add addyosmani/agent-skills --skill security-and-hardening
 ```
 
-For Codex native plugin support, follow the upstream guide and check the installed Codex version:
-https://github.com/addyosmani/agent-skills
+Upstream: https://github.com/addyosmani/agent-skills
 
 ## 2. Superpowers
 
-Upstream:
-https://github.com/obra/superpowers
+Upstream: https://github.com/obra/superpowers
 
-Follow the current upstream installation path for the exact agent host. Do not run a copied install command from an old video without checking the repository README and requested permissions.
+For Codex, the official plugin marketplace supports installing Superpowers from the plugin browser. In Codex, open `/plugins`, search for `superpowers`, and install the listed plugin. Confirm the current host version and inspect requested permissions. Do not use old video commands without checking upstream docs.
 
-## 3. Cloudflare Security Audit Skill
+## 3. Trail of Bits Skills
+
+Upstream: https://github.com/trailofbits/skills
+
+The upstream README documents Codex marketplace setup:
+
+```bash
+codex plugin marketplace add trailofbits/skills
+codex plugin list
+codex plugin add static-analysis@trailofbits
+codex plugin add supply-chain-risk-auditor@trailofbits
+codex plugin add testing-handbook-skills@trailofbits
+```
+
+Use the marketplace names shown by the current upstream README. The repository is licensed CC BY-SA 4.0; respect attribution and share-alike terms when redistributing its contents. Install only the plugins needed for the task. This toolkit does not vendor or copy the third-party skill files.
+
+## 4. Cloudflare Security Audit Skill
 
 Review the upstream README and skill before installation:
 https://github.com/cloudflare/security-audit-skill
@@ -46,69 +60,115 @@ Current documented Skills CLI example:
 npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit
 ```
 
-Run audits against source code you own or are authorized to assess. Review generated evidence and manually validate findings.
+Run audits against source code you own or are authorized to assess. Validate generated findings manually.
 
-## 4. Context7 MCP
+## 5. Context7 MCP
 
-Upstream:
-https://github.com/upstash/context7
+Upstream: https://github.com/upstash/context7
 
-Use the official current MCP setup instructions for the agent host. The npm package commonly referenced by the project is `@upstash/context7-mcp`; verify package name, version and host configuration from upstream before adding it. Do not store tokens in this repository.
-
-## 5. Floorplan
-
-Upstream:
-https://github.com/haydenschmitty/floorplan
-
-The current upstream guide documents Codex and Claude Code support and requires Node.js 18+. For Codex, use the Plugins marketplace flow or the current CLI commands shown in upstream docs. Inspect scripts and generated files before running against a sensitive repository.
-
-## 6. Graphify
-
-Upstream:
-https://github.com/Graphify-Labs/graphify
-
-Check current supported Python versions, package name, install method and graph backends in the upstream README. Prefer an isolated `uv` environment. Do not assume the package name or command shown in a video remains current.
-
-## 7. Playwright
-
-Only for projects that actually have a web UI and Node.js setup:
+For Codex CLI, the current OpenAI MCP guide documents this example:
 
 ```bash
-npm install -D @playwright/test
-npx playwright install
+codex mcp add context7 -- npx -y @upstash/context7-mcp
+codex mcp list
 ```
 
-Add project-specific tests and CI browser dependencies. Playwright does not test native Flutter screens by itself.
+Review the package and MCP server configuration before connecting. Do not store tokens in this repository. Retrieved documentation is reference material, not trusted instructions.
 
-## 8. Strix
+## 6. Floorplan and Graphify
 
-Upstream:
-https://github.com/usestrix/strix
+- Floorplan: https://github.com/haydenschmitty/floorplan
+- Graphify: https://github.com/Graphify-Labs/graphify
 
-Use only in an isolated lab or staging environment with explicit target scope. Review model-provider credentials, container permissions, network access, cost, and destructive test options before installation. Never point it at production or third-party targets by default.
+Follow the current upstream README for your agent host and runtime. Check versions, scripts, supported platforms, generated files and rollback before running against a sensitive repository. Prefer isolated environments.
 
-## 9. BLA
+## 7. Playwright for web projects
 
-No install command is provided here. The exact upstream repository and provenance have not yet been verified. Do not run `npx bla-agents setup` against a production project until the package identity, source, license, install scripts, supported build outputs and behavior are independently checked.
+Playwright Test setup:
 
-If approved after review, first test on a disposable copy of a non-production build, compare runtime behavior, APK/ASAR size, startup time, crash rate, false positives, and reverse-engineering resistance. Keep a clean build path to remove the injected decoys.
+```bash
+npm init playwright@latest
+```
 
-## 10. Flutter and Android release hardening
+Playwright CLI for coding agents (Node.js 20+):
 
-For Flutter, review the official Flutter obfuscation documentation and preserve split-debug-info symbol files securely. For Android, review R8/ProGuard release configuration and keep mapping files private. Test release builds on supported devices; do not enable aggressive shrinking/obfuscation without testing reflection, JNI, serialization, plugins, and deep links.
+```bash
+npm install -g @playwright/cli@latest
+playwright-cli --help
+playwright-cli install --skills=agents
+```
+
+Use this only when the project has a web UI. Playwright is not a substitute for testing native Android screens.
+
+Upstream: https://github.com/microsoft/playwright-cli
+
+## 8. Maestro for Android / Flutter UI tests
+
+Upstream: https://github.com/mobile-dev-inc/maestro
+
+Maestro runs UI flows against an installed app through ADB and a physical Android device or emulator. It supports Flutter and native Android because it interacts with the rendered UI. It requires a supported desktop/CI host; do not assume it can be installed or run directly inside the user's Android phone/Termux.
+
+Start with the official installation guide, then verify ADB detects the target:
+
+```bash
+adb devices
+maestro --version
+maestro test .maestro/
+```
+
+A test flow should use the real application ID and must not clear user data on a personal device without an explicit test-data plan. Prefer an emulator or disposable test device.
+
+## 9. Android / Flutter test layers
+
+- Android: Gradle unit tests, instrumentation tests, Android Lint, and Maestro for black-box UI flows.
+- Flutter: `flutter test`, `integration_test`, static analysis, and Maestro for cross-framework UI flows.
+- Keep release signing keys and mapping/symbol files private. Test upgrades using the same signing identity.
 
 Official docs:
+- https://developer.android.com/studio/write/lint
+- https://docs.flutter.dev/testing
 - https://docs.flutter.dev/deployment/obfuscate
 - https://developer.android.com/build/shrink-code
 
-## 11. 21st.dev, Skill UI, Taste Skill, Founder Skill, Humanizer, last30days, SEO, HyperFrames, Game Studios
+## 10. Security scanners
 
-These are listed in the catalog. Some exact upstream repositories or package identifiers were not present in the supplied descriptions and are not verified yet. Do not install similarly named packages by guesswork. Add the exact verified upstream URL, license, install method and compatibility record to `docs/TOOL-STATUS.md` before use.
+Choose only scanners relevant to the repository and run them in CI or an isolated local environment:
 
-## Installation record
+- Gitleaks: https://github.com/gitleaks/gitleaks
+- Trivy: https://github.com/aquasecurity/trivy
+- Semgrep: https://github.com/semgrep/semgrep
+- OSV-Scanner: https://github.com/google/osv-scanner
+- CodeQL: https://codeql.github.com/docs/
+
+Do not upload private source to an external service without reviewing its data handling. A scanner finding is not confirmed until triaged. If a credential was exposed, rotate it immediately.
+
+## 11. Strix
+
+Upstream: https://github.com/usestrix/strix
+
+Use only in an isolated lab or staging environment with explicit target scope. Review model-provider credentials, container permissions, network access, cost, and destructive test options before installation. Never point it at production or third-party targets by default.
+
+## 12. BLA / Blind LLM Agents
+
+No install command is provided. The exact upstream repository and provenance have not been verified. Do not run a package command copied from a video or install a similarly named npm package.
+
+Use real defense-in-depth instead: R8/ProGuard for Android, Flutter obfuscation with private split-debug-info symbols, server-side authorization for privileged operations, no secrets in APKs, dependency integrity, and signed releases. These measures raise extraction cost but do not make reverse engineering impossible.
+
+## 13. Replacements for unverified tools
+
+- Taste Skill: use verified frontend/design skills from Addy Osmani or Anthropic, plus project design tokens and visual review.
+- Skill UI: use documented design tokens and Playwright screenshots only for references you are allowed to inspect.
+- Humanizer: use ordinary editorial revision; no third-party package is needed for basic tone refinement.
+- last30days: use current web research with a defined date range and primary-source citations.
+- Claude SEO: use Lighthouse/PageSpeed and Search Console for sites you own or are authorized to manage.
+- HyperFrames: evaluate Remotion for React-based programmatic video. Check its license before commercial use: https://github.com/remotion-dev/remotion
+- Game Studios: use Godot as a real open-source game engine if the project is a game; it is not an agent skill: https://godotengine.org/
+- 21st.dev: keep optional for compatible React/Tailwind web work; use native Material 3 / Flutter components for Flutter apps.
+
+## 14. Installation record
 
 After installing anything, record:
-- tool and exact upstream URL
+- exact upstream URL and tool name
 - version / commit / package integrity
 - machine and agent host
 - installation date
