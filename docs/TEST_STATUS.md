@@ -10,7 +10,7 @@ This repository contains shared instructions, skills, templates, catalog documen
 | Check | Status | Evidence / limitation |
 |---|---|---|
 | GitHub PR metadata | Reviewed | PR #1 remains open and draft; no merge performed. |
-| Changed-file inventory | Reviewed | 14 changed files reported by GitHub at the last inventory check; refresh before merge. |
+| Changed-file inventory | Reviewed | 17 changed files reported by GitHub at the last inventory check; refresh before merge. |
 | Upstream references | Partially reviewed | Official setup/license references checked for Trail of Bits Skills, Playwright CLI, Maestro Android docs and Remotion. Other catalog entries require project-specific review before installation. |
 | Python link-checker syntax | Reviewed | Script content inspected; not yet executed against a complete local checkout. |
 | Markdown relative-link validation | Pending | Added .github/workflows/docs-check.yml; no workflow run was visible at the last check. |
