@@ -25,6 +25,8 @@ The owner explicitly authorized adding all previously discussed tools and skills
 - Added replacements for unknown tools: frontend design skills, manual design-token extraction, dated web research, Lighthouse/Search Console, and Godot where relevant.
 - Added two reusable skills: mobile test engineering and supply-chain security.
 - Added a local Markdown link checker and GitHub Actions workflow for documentation quality.
+- Updated project agent and bootstrap templates with the required workflow, security, performance, and mobile test standards.
+- Added `docs/TEST_STATUS.md` to track checks and evidence.
 - No third-party CLI/MCP/plugin was installed on the user's phone or agent host by these GitHub repository edits.
 - No app runtime or APK was modified; no penetration test or production scan was run.
 
