@@ -14,28 +14,30 @@ Central reusable engineering toolkit for all Dictator applications. Application 
 - `SECURITY.md`
 
 ## Approved expansion scope
-The owner explicitly authorized adding all tools and skills mentioned in the supplied messages, with broad repository-editing permission. Scope includes catalog entries, installation instructions, integration guidance, security controls, and status tracking.
+The owner explicitly authorized adding all previously discussed tools and skills, suitable alternatives, and additional recommendations, with broad repository-editing permission. This does not authorize installing software into an inaccessible personal device, granting external OAuth permissions, spending money, or testing third-party systems.
 
 ## Changes in this branch
-- Expanded README navigation and repository boundaries.
-- Added a detailed tool catalog separating agent skills, MCP servers, CLIs, services, UI tools, security tools and local model preferences.
-- Added installation guidance that distinguishes documentation from actual installation.
-- Added Android, Flutter, embedded-code and BLA evaluation guidance.
-- Added tool status ledger; unknown upstream identities remain explicitly unverified.
-- No third-party tool was installed on the user's phone or agent host by these repository edits.
-- No external security scan or penetration test was run.
-- No application runtime or APK was modified.
+- Expanded the tool catalog and installation guide with verified alternatives and clearer host/framework boundaries.
+- Added Trail of Bits security/testing skills as an upstream marketplace option.
+- Added Playwright CLI for web automation and Maestro for Android/Flutter UI testing.
+- Added security tool candidates: Gitleaks, Trivy, Semgrep, OSV-Scanner, CodeQL, and MCP Inspector.
+- Added Remotion as a verified alternative for React-based programmatic video work, with license review required.
+- Added replacements for unknown tools: frontend design skills, manual design-token extraction, dated web research, Lighthouse/Search Console, and Godot where relevant.
+- Added two reusable skills: mobile test engineering and supply-chain security.
+- Added a local Markdown link checker and GitHub Actions workflow for documentation quality.
+- No third-party CLI/MCP/plugin was installed on the user's phone or agent host by these GitHub repository edits.
+- No app runtime or APK was modified; no penetration test or production scan was run.
 
 ## Safety decisions
-- BLA remains blocked pending upstream provenance, license, script review and measurable isolated testing.
-- Strix remains limited to authorized isolated targets.
-- Playwright is web-project-only.
-- Supabase is conditional on product architecture.
-- Candidate tools with no exact upstream URL are documented but not installed by guesswork.
-- No credentials or secrets are stored here.
+- BLA remains blocked pending exact upstream provenance, license, script review and measurable isolated testing.
+- Strix remains limited to explicitly scoped authorized isolated targets.
+- Maestro must run from a supported host with ADB/emulator or device; do not assume Termux on the user's phone is a supported host.
+- Playwright is for web UI; Maestro and native/Flutter test layers cover mobile apps.
+- Supabase and paid/hosted services remain conditional on architecture and explicit cost approval.
+- No credentials, signing keys, or secrets are stored here.
 
 ## Verification still required
-- Review all changed Markdown files and links.
-- Run markdown/link validation in a local checkout or CI.
-- Install and smoke-test each selected tool in the intended agent host.
+- Review all changed Markdown files and local links.
+- Confirm the docs-check workflow passes after GitHub Actions runs.
+- Install and smoke-test selected tools in their actual agent/CI environments.
 - Create project-specific adoption records when tools are integrated into an application.
