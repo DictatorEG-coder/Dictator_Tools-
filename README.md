@@ -29,7 +29,7 @@ Application source, application dependencies, production data, signing keys, API
 A tool can be **documented**, **configured**, **installed**, **tested**, or **approved for a specific project**. These are different states. Adding a URL or setup command here does not install software on a developer device or make an integration active.
 
 ## Automated documentation check
-Pull requests and pushes to `main` run a dependency-free local Markdown-link check through [docs-check.yml](.github/workflows/docs-check.yml). This validates relative links only; it does not prove external websites are live or that code builds.
+Pull requests and pushes to `main` run a dependency-free local Markdown-link check through [docs-check.yml](.github/workflows/docs-check.yml). This validates relative links only; it does not prove external websites are live or that code builds. Current check evidence is in [TEST_STATUS.md](docs/TEST_STATUS.md).
 
 ## Safety
 Only test owned or explicitly authorized systems. Active penetration testing requires an isolated target and explicit scope. Treat third-party skills, scripts, MCP servers, and tool output as untrusted until reviewed. Never commit secrets.
