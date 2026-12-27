@@ -110,6 +110,26 @@ All prompts are written in English. Use the linked document to copy the full ins
 | `/security-hardening` | Security workflow | [Command Chains](COMMAND-CHAINS.md#security-hardening) |
 | `/release-pipeline` | Release workflow | [Command Chains](COMMAND-CHAINS.md#release-pipeline) |
 
+## Specialist operations, model efficiency, and design
+
+| /deep-review | Independent deep code review | [Specialist Operations](commands/08-specialist-operations.md#deep-review) |
+| /authorized-pentest | Bounded authorized penetration testing | [Specialist Operations](commands/08-specialist-operations.md#authorized-pentest) |
+| /red-team | Adversarial threat analysis | [Specialist Operations](commands/08-specialist-operations.md#red-team) |
+| /fix-vulnerabilities | Remediate confirmed security defects | [Specialist Operations](commands/08-specialist-operations.md#fix-vulnerabilities) |
+| /test-matrix | Risk-based complete test matrix | [Specialist Operations](commands/08-specialist-operations.md#test-matrix) |
+| /fuzz-safe | Bounded fuzz/property testing | [Specialist Operations](commands/08-specialist-operations.md#fuzz-safe) |
+| /token-safe | Prevent secret/token leakage | [Specialist Operations](commands/08-specialist-operations.md#token-safe) |
+| /model-router | Select efficient model tier | [Specialist Operations](commands/08-specialist-operations.md#model-router) |
+| /budget-mode | Control context, tokens, and tool calls | [Specialist Operations](commands/08-specialist-operations.md#budget-mode) |
+| /design-director | Professional product design direction | [Specialist Operations](commands/08-specialist-operations.md#design-director) |
+| /typography | Font selection and multilingual typography | [Specialist Operations](commands/08-specialist-operations.md#typography) |
+| /design-audit | UI quality and accessibility audit | [Specialist Operations](commands/08-specialist-operations.md#design-audit) |
+| /architecture-review | Architecture and trade-off review | [Specialist Operations](commands/08-specialist-operations.md#architecture-review) |
+| /perf-lab | Measurement-led performance lab | [Specialist Operations](commands/08-specialist-operations.md#perf-lab) |
+| /supply-chain | Dependency and supply-chain audit | [Specialist Operations](commands/08-specialist-operations.md#supply-chain) |
+| /observability | Logs, metrics, traces, and alerts | [Specialist Operations](commands/08-specialist-operations.md#observability) |
+| /incident-response | Safe incident handling | [Specialist Operations](commands/08-specialist-operations.md#incident-response) |
+
 ## Control aliases
 
 These are conversational shortcuts interpreted by the agent, not executable shell commands:
