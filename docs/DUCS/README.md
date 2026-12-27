@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.0.0  
+**Version:** 1.1.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design, testing, and delivery.
@@ -27,6 +27,12 @@ DUCS is a reusable prompt-command library. Slash names such as `/analyze` are li
 - [UI/UX, Accessibility & Product](commands/06-design-product.md)
 - [Performance, Documentation & Release](commands/07-performance-release.md)
 - [Command Generator & Chains](COMMAND-CHAINS.md)
+- [Specialist Operations](commands/08-specialist-operations.md) — security testing, code review, token safety, model routing, and design leadership.
+- [Model, Budget & Design Operations](commands/09-model-budget-design.md) — efficient model selection, context/token budgets, secret protection, and typography.
+- [Security Engineering Playbooks](commands/10-security-playbooks.md)
+- [Testing & Quality Engineering](commands/11-testing-quality-engineering.md)
+- [Product Design & Typography System](commands/12-design-system.md)
+- Agent skills under [ .agents/skills ](../../.agents/skills/) provide reusable focused workflows for compatible coding agents.
 
 ## Universal lifecycle
 
