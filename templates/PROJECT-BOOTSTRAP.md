@@ -7,6 +7,7 @@ Use this checklist when creating a new application repository.
 - [ ] Copy `PROJECT-AGENTS.md` to the app root as `AGENTS.md`.
 - [ ] Record the product goal, target users, constraints, and acceptance criteria.
 - [ ] Identify language, framework, runtime, package manager, deployment target, and supported platforms from actual project files.
+- [ ] Select relevant prompts from the central [DUCS command library](https://github.com/DictatorEG-coder/Dictator_Tools-/tree/main/docs/DUCS); do not apply unrelated commands.
 
 ## 2. Inspect before installing
 - [ ] Inventory existing dependencies, scripts, tests, CI, and environment configuration.
@@ -29,5 +30,5 @@ Use this checklist when creating a new application repository.
 
 ## 5. Keep boundaries clear
 - [ ] App source, app dependencies, app data, and app secrets remain in the app repository/environment.
-- [ ] Shared skills, templates, standards, and tool evaluations remain in the central toolkit.
+- [ ] Shared skills, templates, standards, DUCS prompts, and tool evaluations remain in the central toolkit.
 - [ ] Never run active security tests against production or third-party systems without explicit authorization.
