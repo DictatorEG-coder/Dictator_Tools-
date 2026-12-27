@@ -25,7 +25,8 @@ This repository is the **central, reusable engineering toolkit** for all current
 - `AGENTS.md`: rules for maintaining this central toolkit.
 - `.agents/skills/dictator-project-workflow/SKILL.md`: reusable inspect-plan-implement-test-security workflow.
 - `.agents/skills/ducs-command-system/SKILL.md`: routes tasks through the DUCS command library.
-- `docs/DUCS/`: master prompt, command index, specialized prompts, command chains, and command generator.
+- `.agents/skills/ducs-*/SKILL.md`: focused code review, authorized security testing, QA, secret protection, model/budget routing, design, architecture/performance, and supply-chain/observability skills.
+- `docs/DUCS/`: master prompt, command index, specialist playbooks, security/testing/design systems, command chains, and command generator.
 - `templates/`: starter instructions to copy into each application repository.
 - `docs/TOOLING-STACK.md`: evaluated tools, prerequisites, and honest installation status.
 - `SECURITY.md`: security testing and disclosure boundaries.
