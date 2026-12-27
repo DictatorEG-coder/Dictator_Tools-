@@ -52,6 +52,26 @@ Use before production readiness reviews. Active testing requires authorization.
 
 Use to prepare a controlled release. Publishing remains a separately authorized action.
 
+## /full-security-review
+`/threat-model → /deep-review → /security-audit → /dependency-audit → /test-matrix → /fix-vulnerabilities → /test-all → /final-review`
+
+Use for a defensive review of an owned codebase. Active penetration testing is a separate gated activity and requires explicit authorization.
+
+## /safe-pentest-fix
+`/authorized-pentest → /red-team → /fix-vulnerabilities → /test-matrix → /deep-review`
+
+Use only after the target scope and written authorization are confirmed. Prefer isolated staging and synthetic data.
+
+## /premium-product-ui
+`/analyze → /design-director → /design-system → /typography → /rtl → /accessibility → /design-audit`
+
+Use when creating or upgrading a coherent professional interface. Validate fonts, licenses, and target-device rendering.
+
+## /efficient-engineering
+`/model-router → /budget-mode → /architecture-review → /build → /test-matrix → /deep-review`
+
+Use the efficient model for routine work and escalate selectively for complex or high-risk reasoning. Never claim an unavailable model switch.
+
 ## /create-command
 **Use when:** a reusable capability is missing from the library.
 
