@@ -16,6 +16,20 @@ Read the relevant files in `docs/DUCS/`:
 - The relevant file under `commands/` for the complete prompt.
 - `COMMAND-CHAINS.md` for workflows and command generation.
 
+## Specialized skills
+
+When the task matches a focused domain, load its dedicated skill if available:
+- Code review: .agents/skills/ducs-code-reviewer/SKILL.md
+- Authorized security testing: .agents/skills/ducs-authorized-security-testing/SKILL.md
+- Testing and QA: .agents/skills/ducs-test-engineer/SKILL.md
+- Secret protection: .agents/skills/ducs-secret-guardian/SKILL.md
+- Model/context/token budget: .agents/skills/ducs-model-budget-router/SKILL.md
+- Product design and typography: .agents/skills/ducs-design-director/SKILL.md
+- Architecture and performance: .agents/skills/ducs-architecture-performance/SKILL.md
+- Supply chain and observability: .agents/skills/ducs-supply-chain-observability/SKILL.md
+
+Load only the skills needed for the task; do not consume context by loading every skill into every request.
+
 ## Routing procedure
 
 1. Resolve the user's requested outcome and command alias.
