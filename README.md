@@ -7,8 +7,9 @@ This repository is the **central, reusable engineering toolkit** for all current
 1. Start each new application in its own repository.
 2. Bring the shared rules into that application using `templates/PROJECT-AGENTS.md` and `templates/PROJECT-BOOTSTRAP.md`.
 3. Read and apply the reusable `dictator-project-workflow` skill for planning, implementation, testing, and security review.
-4. Reuse approved tools and workflows from `docs/TOOLING-STACK.md`; do not reinstall or duplicate a tool without checking whether it is already available in the working environment.
-5. Add project-specific tools only when the actual stack and requirements justify them. Keep app dependencies and secrets separate from this toolkit.
+4. Use the **Dictator Ultimate Command System (DUCS)** for reusable, domain-specific AI engineering prompts. Start at [docs/DUCS/README.md](docs/DUCS/README.md).
+5. Reuse approved tools and workflows from `docs/TOOLING-STACK.md`; do not reinstall or duplicate a tool without checking whether it is already available in the working environment.
+6. Add project-specific tools only when the actual stack and requirements justify them. Keep app dependencies and secrets separate from this toolkit.
 
 ## Core working principles
 
@@ -22,14 +23,16 @@ This repository is the **central, reusable engineering toolkit** for all current
 ## Toolkit contents
 
 - `AGENTS.md`: rules for maintaining this central toolkit.
-- `.agents/skills/dictator-project-workflow/SKILL.md`: reusable workflow skill.
+- `.agents/skills/dictator-project-workflow/SKILL.md`: reusable inspect-plan-implement-test-security workflow.
+- `.agents/skills/ducs-command-system/SKILL.md`: routes tasks through the DUCS command library.
+- `docs/DUCS/`: master prompt, command index, specialized prompts, command chains, and command generator.
 - `templates/`: starter instructions to copy into each application repository.
 - `docs/TOOLING-STACK.md`: evaluated tools, prerequisites, and honest installation status.
 - `SECURITY.md`: security testing and disclosure boundaries.
 
 ## Current installation status
 
-The shared workflow, documentation, and starter templates are stored in this Git repository. External CLIs, MCP servers, packages, browser binaries, and editor extensions are **not automatically installed** on every machine or project by storing their instructions here. Install them in the relevant environment only after checking compatibility and need.
+The shared workflow, DUCS documentation, and starter templates are stored in this Git repository. External CLIs, MCP servers, packages, browser binaries, and editor extensions are **not automatically installed** on every machine or project by storing their instructions here. Install them in the relevant environment only after checking compatibility and need.
 
 ## Security boundary
 
