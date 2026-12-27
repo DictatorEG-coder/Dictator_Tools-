@@ -1,0 +1,122 @@
+# DUCS Command Index
+
+All prompts are written in English. Use the linked document to copy the full instruction text.
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/analyze` | Technical audit | [Project & Software](commands/01-project-software.md#analyze) |
+| `/reverse-engineer` | Understand unfamiliar code | [Project & Software](commands/01-project-software.md#reverse-engineer) |
+| `/spec` | Requirements specification | [Project & Software](commands/01-project-software.md#spec) |
+| `/plan` | Implementation plan | [Project & Software](commands/01-project-software.md#plan) |
+| `/architecture` | System architecture | [Project & Software](commands/01-project-software.md#architecture) |
+| `/build` | Implement approved work | [Project & Software](commands/01-project-software.md#build) |
+| `/continue` | Resume from project state | [Project & Software](commands/01-project-software.md#continue) |
+| `/status` | Progress report | [Project & Software](commands/01-project-software.md#status) |
+| `/refactor` | Safe refactoring | [Project & Software](commands/01-project-software.md#refactor) |
+| `/migration` | Controlled migration | [Project & Software](commands/01-project-software.md#migration) |
+| `/frontend` | Frontend engineering | [Project & Software](commands/01-project-software.md#frontend) |
+| `/backend` | Backend engineering | [Project & Software](commands/01-project-software.md#backend) |
+| `/api-design` | API contracts | [Project & Software](commands/01-project-software.md#api-design) |
+| `/android` | Android applications | [Project & Software](commands/01-project-software.md#android) |
+| `/ios` | iOS applications | [Project & Software](commands/01-project-software.md#ios) |
+| `/desktop` | Desktop applications | [Project & Software](commands/01-project-software.md#desktop) |
+| `/webapp` | Full-stack web apps | [Project & Software](commands/01-project-software.md#webapp) |
+| `/pwa` | Progressive web apps | [Project & Software](commands/01-project-software.md#pwa) |
+| `/cli` | Command-line tools | [Project & Software](commands/01-project-software.md#cli) |
+| `/plugin-system` | Extensible plugins | [Project & Software](commands/01-project-software.md#plugin-system) |
+| `/game-design` | Game design document | [Games & Graphics](commands/02-games-graphics.md#game-design) |
+| `/game-engine` | Game engine architecture | [Games & Graphics](commands/02-games-graphics.md#game-engine) |
+| `/rendering` | Rendering pipeline | [Games & Graphics](commands/02-games-graphics.md#rendering) |
+| `/ray-tracing` | Ray tracing | [Games & Graphics](commands/02-games-graphics.md#ray-tracing) |
+| `/physics` | Physics simulation | [Games & Graphics](commands/02-games-graphics.md#physics) |
+| `/fluid-simulation` | Fluid simulation | [Games & Graphics](commands/02-games-graphics.md#fluid-simulation) |
+| `/terrain` | Procedural terrain | [Games & Graphics](commands/02-games-graphics.md#terrain) |
+| `/world-generation` | Procedural worlds | [Games & Graphics](commands/02-games-graphics.md#world-generation) |
+| `/game-ai` | Game agent behavior | [Games & Graphics](commands/02-games-graphics.md#game-ai) |
+| `/pathfinding` | Navigation algorithms | [Games & Graphics](commands/02-games-graphics.md#pathfinding) |
+| `/animation` | Character animation | [Games & Graphics](commands/02-games-graphics.md#animation) |
+| `/destruction` | Destructible environments | [Games & Graphics](commands/02-games-graphics.md#destruction) |
+| `/multiplayer` | Multiplayer architecture | [Games & Graphics](commands/02-games-graphics.md#multiplayer) |
+| `/level-design` | Playable level design | [Games & Graphics](commands/02-games-graphics.md#level-design) |
+| `/audio-engine` | Spatial/game audio | [Games & Graphics](commands/02-games-graphics.md#audio-engine) |
+| `/pbr` | Physically based materials | [Games & Graphics](commands/02-games-graphics.md#pbr) |
+| `/procedural-materials` | Procedural surfaces | [Games & Graphics](commands/02-games-graphics.md#procedural-materials) |
+| `/volumetrics` | Fog and atmosphere | [Games & Graphics](commands/02-games-graphics.md#volumetrics) |
+| `/water-rendering` | Real-time water | [Games & Graphics](commands/02-games-graphics.md#water-rendering) |
+| `/particles` | Particle effects | [Games & Graphics](commands/02-games-graphics.md#particles) |
+| `/shaders` | Shader development | [Games & Graphics](commands/02-games-graphics.md#shaders) |
+| `/3d-modeling` | 3D asset pipeline | [Games & Graphics](commands/02-games-graphics.md#3d-modeling) |
+| `/ai-architecture` | AI system design | [AI, Data & Storage](commands/03-ai-data-storage.md#ai-architecture) |
+| `/llm` | LLM integration | [AI, Data & Storage](commands/03-ai-data-storage.md#llm) |
+| `/rag` | Retrieval augmented generation | [AI, Data & Storage](commands/03-ai-data-storage.md#rag) |
+| `/ai-agents` | Tool-using agents | [AI, Data & Storage](commands/03-ai-data-storage.md#ai-agents) |
+| `/computer-vision` | Vision systems | [AI, Data & Storage](commands/03-ai-data-storage.md#computer-vision) |
+| `/machine-learning` | ML pipelines | [AI, Data & Storage](commands/03-ai-data-storage.md#machine-learning) |
+| `/speech-ai` | Speech processing | [AI, Data & Storage](commands/03-ai-data-storage.md#speech-ai) |
+| `/database` | Database design | [AI, Data & Storage](commands/03-ai-data-storage.md#database) |
+| `/database-optimization` | Query optimization | [AI, Data & Storage](commands/03-ai-data-storage.md#database-optimization) |
+| `/distributed-storage` | Distributed storage | [AI, Data & Storage](commands/03-ai-data-storage.md#distributed-storage) |
+| `/file-sharing` | Secure sharing | [AI, Data & Storage](commands/03-ai-data-storage.md#file-sharing) |
+| `/caching` | Cache architecture | [AI, Data & Storage](commands/03-ai-data-storage.md#caching) |
+| `/backup` | Backup and restore | [AI, Data & Storage](commands/03-ai-data-storage.md#backup) |
+| `/networking` | Network protocols | [Networking & DevOps](commands/04-networking-cloud-devops.md#networking) |
+| `/realtime` | Real-time communication | [Networking & DevOps](commands/04-networking-cloud-devops.md#realtime) |
+| `/cloud` | Cloud architecture | [Networking & DevOps](commands/04-networking-cloud-devops.md#cloud) |
+| `/devops` | Delivery operations | [Networking & DevOps](commands/04-networking-cloud-devops.md#devops) |
+| `/ci-cd` | Automated delivery | [Networking & DevOps](commands/04-networking-cloud-devops.md#ci-cd) |
+| `/docker` | Containerization | [Networking & DevOps](commands/04-networking-cloud-devops.md#docker) |
+| `/monitoring` | Observability | [Networking & DevOps](commands/04-networking-cloud-devops.md#monitoring) |
+| `/security-audit` | Security assessment | [Security & QA](commands/05-security-testing-reliability.md#security-audit) |
+| `/threat-model` | Threat analysis | [Security & QA](commands/05-security-testing-reliability.md#threat-model) |
+| `/encryption` | Cryptographic design | [Security & QA](commands/05-security-testing-reliability.md#encryption) |
+| `/auth` | Authentication | [Security & QA](commands/05-security-testing-reliability.md#auth) |
+| `/privacy` | Privacy review | [Security & QA](commands/05-security-testing-reliability.md#privacy) |
+| `/dependency-audit` | Supply-chain review | [Security & QA](commands/05-security-testing-reliability.md#dependency-audit) |
+| `/test-all` | Full verification | [Security & QA](commands/05-security-testing-reliability.md#test-all) |
+| `/unit-test` | Unit tests | [Security & QA](commands/05-security-testing-reliability.md#unit-test) |
+| `/integration-test` | Integration tests | [Security & QA](commands/05-security-testing-reliability.md#integration-test) |
+| `/e2e` | End-to-end tests | [Security & QA](commands/05-security-testing-reliability.md#e2e) |
+| `/stress-test` | Load and stress tests | [Security & QA](commands/05-security-testing-reliability.md#stress-test) |
+| `/debug` | Root-cause debugging | [Security & QA](commands/05-security-testing-reliability.md#debug) |
+| `/code-review` | Independent review | [Security & QA](commands/05-security-testing-reliability.md#code-review) |
+| `/design-system` | Design tokens and components | [Design & Product](commands/06-design-product.md#design-system) |
+| `/premium-ui` | High-quality UI | [Design & Product](commands/06-design-product.md#premium-ui) |
+| `/responsive` | Responsive layouts | [Design & Product](commands/06-design-product.md#responsive) |
+| `/rtl` | RTL/LTR localization | [Design & Product](commands/06-design-product.md#rtl) |
+| `/accessibility` | Accessibility audit | [Design & Product](commands/06-design-product.md#accessibility) |
+| `/motion-design` | Interaction motion | [Design & Product](commands/06-design-product.md#motion-design) |
+| `/usability-audit` | UX evaluation | [Design & Product](commands/06-design-product.md#usability-audit) |
+| `/profile` | Performance profiling | [Performance & Release](commands/07-performance-release.md#profile) |
+| `/optimize` | Evidence-based optimization | [Performance & Release](commands/07-performance-release.md#optimize) |
+| `/memory` | Memory analysis | [Performance & Release](commands/07-performance-release.md#memory) |
+| `/gpu` | GPU profiling | [Performance & Release](commands/07-performance-release.md#gpu) |
+| `/battery` | Energy efficiency | [Performance & Release](commands/07-performance-release.md#battery) |
+| `/documentation` | Technical docs | [Performance & Release](commands/07-performance-release.md#documentation) |
+| `/readme` | Project README | [Performance & Release](commands/07-performance-release.md#readme) |
+| `/changelog` | Change history | [Performance & Release](commands/07-performance-release.md#changelog) |
+| `/release` | Release preparation | [Performance & Release](commands/07-performance-release.md#release) |
+| `/rollback-plan` | Recovery planning | [Performance & Release](commands/07-performance-release.md#rollback-plan) |
+| `/final-review` | Requirements sign-off | [Performance & Release](commands/07-performance-release.md#final-review) |
+| `/ship` | Delivery package | [Performance & Release](commands/07-performance-release.md#ship) |
+| `/create-command` | Generate a new DUCS command | [Command Chains](COMMAND-CHAINS.md#create-command) |
+| `/full-project` | Full project workflow | [Command Chains](COMMAND-CHAINS.md#full-project) |
+| `/game-production` | Game workflow | [Command Chains](COMMAND-CHAINS.md#game-production) |
+| `/android-production` | Android workflow | [Command Chains](COMMAND-CHAINS.md#android-production) |
+| `/ai-product` | AI product workflow | [Command Chains](COMMAND-CHAINS.md#ai-product) |
+| `/storage-platform` | Storage product workflow | [Command Chains](COMMAND-CHAINS.md#storage-platform) |
+| `/multiplayer-production` | Multiplayer workflow | [Command Chains](COMMAND-CHAINS.md#multiplayer-production) |
+| `/quality-recovery` | Bug recovery workflow | [Command Chains](COMMAND-CHAINS.md#quality-recovery) |
+| `/performance-recovery` | Performance workflow | [Command Chains](COMMAND-CHAINS.md#performance-recovery) |
+| `/security-hardening` | Security workflow | [Command Chains](COMMAND-CHAINS.md#security-hardening) |
+| `/release-pipeline` | Release workflow | [Command Chains](COMMAND-CHAINS.md#release-pipeline) |
+
+## Control aliases
+
+These are conversational shortcuts interpreted by the agent, not executable shell commands:
+
+- `/stop`: stop making changes and report the current state.
+- `/explain`: explain the proposed change before implementation.
+- `/fix-only`: fix confirmed defects; do not add features.
+- `/no-refactor`: avoid unrelated refactoring.
+- `/preserve`: prioritize existing behavior and visual identity.
+- `/compare`: compare implementation with approved requirements.
