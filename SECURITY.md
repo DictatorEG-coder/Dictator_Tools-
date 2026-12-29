@@ -1,7 +1,7 @@
 # Security policy
 
 ## Scope
-This policy applies to Dictator_App source code and infrastructure that the project owner controls or has explicitly authorized the team to assess.
+This policy applies to Dictator project source code and infrastructure that the project owner controls or has explicitly authorized the team to assess.
 
 ## Reporting
 Do not publish credentials, exploit details affecting users, or personal data in public issues. Report suspected vulnerabilities privately to the repository owner.

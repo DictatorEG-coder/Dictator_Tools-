@@ -1,6 +1,6 @@
-# Dictator_App tooling stack
+# Dictator projects tooling stack
 
-Status is intentionally conservative because the repository currently contains no application source, package manifest, or framework configuration. A GitHub documentation commit is not the same as installing a tool on a developer machine.
+Status is intentionally conservative because this toolkit repository contains no application source, package manifest, or framework configuration. A GitHub documentation commit is not the same as installing a tool on a developer machine.
 
 ## Adopt first (low-risk workflow tools)
 

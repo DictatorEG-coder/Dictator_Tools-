@@ -19,6 +19,9 @@ Read the relevant files in `docs/DUCS/`:
 ## Specialized skills
 
 When the task matches a focused domain, load its dedicated skill if available:
+- Making a game: .agents/skills/ducs-game-studio/SKILL.md
+- Making an app, website, bot or tool: .agents/skills/ducs-product-builder/SKILL.md
+- Saving tokens: .agents/skills/ducs-token-saver/SKILL.md
 - Code review: .agents/skills/ducs-code-reviewer/SKILL.md
 - Authorized security testing: .agents/skills/ducs-authorized-security-testing/SKILL.md
 - Testing and QA: .agents/skills/ducs-test-engineer/SKILL.md

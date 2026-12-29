@@ -140,3 +140,36 @@ These are conversational shortcuts interpreted by the agent, not executable shel
 - `/no-refactor`: avoid unrelated refactoring.
 - `/preserve`: prioritize existing behavior and visual identity.
 - `/compare`: compare implementation with approved requirements.
+| `/deep-review` | Deep review | [Specialist Operations](commands/08-specialist-operations.md#deep-review) |
+| `/authorized-pentest` | Authorized pentest | [Specialist Operations](commands/08-specialist-operations.md#authorized-pentest) |
+| `/red-team` | Red team | [Specialist Operations](commands/08-specialist-operations.md#red-team) |
+| `/fix-vulnerabilities` | Fix vulnerabilities | [Specialist Operations](commands/08-specialist-operations.md#fix-vulnerabilities) |
+| `/test-matrix` | Test matrix | [Specialist Operations](commands/08-specialist-operations.md#test-matrix) |
+| `/fuzz-safe` | Fuzz safe | [Specialist Operations](commands/08-specialist-operations.md#fuzz-safe) |
+| `/token-safe` | Token safe | [Specialist Operations](commands/08-specialist-operations.md#token-safe) |
+| `/model-router` | Model router | [Specialist Operations](commands/08-specialist-operations.md#model-router) |
+| `/budget-mode` | Budget mode | [Specialist Operations](commands/08-specialist-operations.md#budget-mode) |
+| `/design-director` | Design director | [Specialist Operations](commands/08-specialist-operations.md#design-director) |
+| `/typography` | Typography | [Specialist Operations](commands/08-specialist-operations.md#typography) |
+| `/design-audit` | Design audit | [Specialist Operations](commands/08-specialist-operations.md#design-audit) |
+| `/architecture-review` | Architecture review | [Specialist Operations](commands/08-specialist-operations.md#architecture-review) |
+| `/perf-lab` | Perf lab | [Specialist Operations](commands/08-specialist-operations.md#perf-lab) |
+| `/supply-chain` | Supply chain | [Specialist Operations](commands/08-specialist-operations.md#supply-chain) |
+| `/observability` | Observability | [Specialist Operations](commands/08-specialist-operations.md#observability) |
+| `/incident-response` | Incident response | [Specialist Operations](commands/08-specialist-operations.md#incident-response) |
+| `/make-game` | You have a game idea and want a finished game | [Game Production](commands/13-game-production.md#make-game) |
+| `/game-brief` | The idea is still vague | [Game Production](commands/13-game-production.md#game-brief) |
+| `/art-direction` | The game looks plain or inconsistent | [Game Production](commands/13-game-production.md#art-direction) |
+| `/vertical-slice` | The core loop works and needs to prove final quality | [Game Production](commands/13-game-production.md#vertical-slice) |
+| `/game-feel` | The game works but feels stiff or boring | [Game Production](commands/13-game-production.md#game-feel) |
+| `/game-ui` | Menus and hud need work | [Game Production](commands/13-game-production.md#game-ui) |
+| `/content-pass` | The game is too short or repetitive | [Game Production](commands/13-game-production.md#content-pass) |
+| `/playtest` | Before release or when players get stuck | [Game Production](commands/13-game-production.md#playtest) |
+| `/publish-game` | The gate passes and you want to share it | [Game Production](commands/13-game-production.md#publish-game) |
+| `/make-app` | You want a finished mobile or desktop app | [Build Anything](commands/14-build-anything.md#make-app) |
+| `/make-website` | You want a finished website or web app | [Build Anything](commands/14-build-anything.md#make-website) |
+| `/make-bot` | You want a telegram or discord bot | [Build Anything](commands/14-build-anything.md#make-bot) |
+| `/make-tool` | You want a script or command-line tool | [Build Anything](commands/14-build-anything.md#make-tool) |
+| `/match-my-idea` | The result does not look like what you imagined | [Build Anything](commands/14-build-anything.md#match-my-idea) |
+| `/quality-gate` | Something claims to be finished | [Build Anything](commands/14-build-anything.md#quality-gate) |
+| `/handoff` | Ending a session or passing work to someone else | [Build Anything](commands/14-build-anything.md#handoff) |

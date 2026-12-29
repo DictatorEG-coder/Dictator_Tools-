@@ -12,6 +12,11 @@ Use for a new or substantially redesigned product. Pause for approval after spec
 
 Use for game projects. Select only relevant subsystems.
 
+## /make-game-chain
+`/game-brief → /art-direction → /vertical-slice → /content-pass → /game-feel → /playtest → /quality-gate → /publish-game`
+
+Use for a new game. Approve the brief first. `/make-game` runs this flow as one request.
+
 ## /android-production
 `/analyze → /android → /premium-ui → /backend → /security-audit → /profile → /test-all → /release`
 

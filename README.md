@@ -26,6 +26,9 @@ This repository is the **central, reusable engineering toolkit** for all current
 - `.agents/skills/dictator-project-workflow/SKILL.md`: reusable inspect-plan-implement-test-security workflow.
 - `.agents/skills/ducs-command-system/SKILL.md`: routes tasks through the DUCS command library.
 - `.agents/skills/ducs-*/SKILL.md`: focused code review, authorized security testing, QA, secret protection, model/budget routing, design, architecture/performance, and supply-chain/observability skills.
+- `.claude/skills/`: generated copy of `.agents/skills/` so Claude Code finds the skills. Edit the originals, then run `python3 scripts/sync_skills.py`.
+- `scripts/`: `install.py` adds the toolkit to a project; `check.py` validates it.
+- [docs/START-AR.md](docs/START-AR.md): دليل البداية بالعربي.
 - `docs/DUCS/`: master prompt, command index, specialist playbooks, security/testing/design systems, command chains, and command generator.
 - `templates/`: starter instructions to copy into each application repository.
 - `docs/TOOLING-STACK.md`: evaluated tools, prerequisites, and honest installation status.

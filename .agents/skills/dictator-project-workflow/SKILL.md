@@ -14,7 +14,7 @@ Use this skill whenever planning, implementing, reviewing, or testing software i
 3. For reusable task prompts, consult `docs/DUCS/README.md`, resolve the relevant alias in `docs/DUCS/COMMAND-INDEX.md`, and load only the matching command prompt.
 4. Reuse tools already available in the current environment. Do not assume a tool is installed merely because it appears in the central toolkit.
 5. Route focused work to relevant DUCS skills: code reviewer, authorized security testing, test engineer, secret guardian, model/budget router, design director, architecture/performance, and supply-chain/observability. Load only the skills needed.
-5. Keep application code, dependencies, environment configuration, data, and secrets in that application's own repository/environment. The central toolkit stores reusable standards and workflows, not app-specific secrets or production data.
+6. Keep application code, dependencies, environment configuration, data, and secrets in that application's own repository/environment. The central toolkit stores reusable standards and workflows, not app-specific secrets or production data.
 
 ## Workflow
 

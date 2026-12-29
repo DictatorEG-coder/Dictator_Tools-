@@ -32,6 +32,8 @@ DUCS is a reusable prompt-command library. Slash names such as `/analyze` are li
 - [Security Engineering Playbooks](commands/10-security-playbooks.md)
 - [Testing & Quality Engineering](commands/11-testing-quality-engineering.md)
 - [Product Design & Typography System](commands/12-design-system.md)
+- [Game Production](commands/13-game-production.md) — from idea to publishable game.
+- [Build Anything](commands/14-build-anything.md) — apps, websites, bots and tools.
 - Agent skills under [ .agents/skills ](../../.agents/skills/) provide reusable focused workflows for compatible coding agents.
 
 ## Universal lifecycle
