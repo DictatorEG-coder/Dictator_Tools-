@@ -1,42 +1,47 @@
-# New Dictator application — bootstrap checklist
+# New application — bootstrap checklist
 
-Use this checklist when creating a new application repository.
+Use this when creating a new Dictator application or adopting the shared toolkit in another project.
 
 ## 1. Establish the project
-- [ ] Create a separate repository for the application.
-- [ ] Copy `PROJECT-AGENTS.md` to the app root as `AGENTS.md`.
-- [ ] Record the product goal, target users, constraints, and acceptance criteria.
-- [ ] Identify language, framework, runtime, package manager, deployment target, and supported platforms from actual project files.
-- [ ] Select relevant prompts from the central [DUCS command library](https://github.com/DictatorEG-coder/Dictator_Tools-/tree/main/docs/DUCS); do not apply unrelated commands.
+- [ ] Create a separate repository for application source.
+- [ ] Copy PROJECT-AGENTS.md to the app root as AGENTS.md.
+- [ ] Record product goal, target users, constraints and acceptance criteria.
+- [ ] Identify actual language, framework, runtime, package manager, platforms and deployment target.
+- [ ] Create PROJECT_STATE.md and docs/TEST_STATUS.md.
 
-## 2. Inspect before installing
-- [ ] Inventory existing dependencies, scripts, tests, CI, and environment configuration.
-- [ ] Check whether recommended tools are already available.
-- [ ] Select only tools that fit the confirmed stack and workflow.
-- [ ] Keep credentials in environment secrets or a managed secret store; never in Git.
+## 2. Select skills and tools
+- [ ] Browse the central Dictator Tools Skills Catalog.
+- [ ] Select only relevant skills; do not load the entire library for every task.
+- [ ] Read DUCS command index when reusable prompts are useful.
+- [ ] Verify external tool identity, license, version, permissions and install scripts.
+- [ ] Check whether tools are already installed in the actual environment.
+- [ ] Keep credentials in environment secrets or a managed secret store.
 
-## 3. Implement with the shared workflow
-- [ ] Inspect → plan → implement → test → security review → report.
-- [ ] Keep changes small and reviewable.
-- [ ] Add tests alongside behavior changes.
-- [ ] Use browser automation only when a runnable web UI exists.
-- [ ] Use database/backend services only when the architecture requires them.
+## 3. Work through the lifecycle
+- [ ] Inspect the real codebase and reproduce existing defects.
+- [ ] Write SPEC and acceptance criteria.
+- [ ] Write PLAN with scope, non-goals, risks, files and verification.
+- [ ] Obtain required approval before implementation.
+- [ ] Implement the smallest reversible change.
+- [ ] Add regression tests and run relevant quality/security checks.
+- [ ] Review the diff and report evidence, limitations and unrun checks.
 
-## 4. Apply specialist skills when relevant
-- [ ] Independent code review of important changes.
-- [ ] Risk-based automated test matrix and regression tests.
-- [ ] Secret/token leakage prevention and dependency supply-chain review.
-- [ ] Authorized security testing only after scope approval.
-- [ ] Professional design tokens, font licensing, Arabic/Latin coverage, RTL/LTR, and accessibility checks where applicable.
-- [ ] Use efficient model/reasoning settings for routine work; escalate only for complex/high-risk tasks.
+## 4. Platform checks
+- [ ] Web: responsive layout, keyboard/accessibility, browser tests and performance.
+- [ ] Android/Flutter: fresh install, signed upgrade, permissions, offline recovery, persistence and migrations.
+- [ ] Backend: authentication, object-level authorization, validation, rate limits and safe retries.
+- [ ] Database: indexes, query plans, migration/rollback and access-policy tests.
+- [ ] Arabic/multilingual: RTL/LTR, mixed-script content, font coverage and locale formatting.
+- [ ] Games: target-device profiling, save compatibility and multiplayer authority where relevant.
 
 ## 5. Verify and document
-- [ ] Run lint, type checks, unit/integration tests, and build where available.
-- [ ] Document commands and any checks that could not be run.
-- [ ] Review permissions, data handling, authentication, and deployment configuration.
-- [ ] Record new reusable tools or lessons in the central `Dictator_Tools-` repository so other projects can benefit.
+- [ ] Run lint, type checks, unit/integration tests and build where available.
+- [ ] Review secret/dependency scan findings manually.
+- [ ] Record exact commands and environment in docs/TEST_STATUS.md.
+- [ ] Update PROJECT_STATE.md and relevant user/developer docs.
+- [ ] Keep planned checks separate from completed checks.
 
-## 6. Keep boundaries clear
-- [ ] App source, app dependencies, app data, and app secrets remain in the app repository/environment.
-- [ ] Shared skills, templates, standards, DUCS prompts, and tool evaluations remain in the central toolkit.
-- [ ] Never run active security tests against production or third-party systems without explicit authorization.
+## 6. Boundaries
+- [ ] App source, app dependencies, app data and app secrets stay in the app repository/environment.
+- [ ] Shared skills, templates, standards and tool evaluations stay in the central toolkit.
+- [ ] No paid service, external permission, production mutation, destructive test or public release without required approval.
