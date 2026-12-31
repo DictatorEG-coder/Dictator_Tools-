@@ -1,30 +1,32 @@
-# Dictator_Tools- Test Status
+# Dictator Tools — Test Status
 
-Last updated: 2026-12-02
+Last updated: 2026-12-31.
 
 ## Scope
-This repository contains shared instructions, skills, templates, catalog documentation and a Markdown-link validation script. It is not an application runtime and has no Android APK to build.
+This is a documentation/Agent Skills repository, not an application runtime. There is no APK or application service to build here.
 
-## Checks
+## Checks and evidence
 
 | Check | Status | Evidence / limitation |
 |---|---|---|
-| GitHub PR metadata | Reviewed | PR #1 remains open and draft; no merge performed. |
-| Changed-file inventory | Reviewed | 17 changed files reported by GitHub at the last inventory check; refresh before merge. |
-| Upstream references | Partially reviewed | Official setup/license references checked for Trail of Bits Skills, Playwright CLI, Maestro Android docs and Remotion. Other catalog entries require project-specific review before installation. |
-| Python link-checker syntax | Reviewed | Script content inspected; not yet executed against a complete local checkout. |
-| Markdown relative-link validation | Pending | Added .github/workflows/docs-check.yml; no workflow run was visible at the last check. |
-| External URL availability | Not tested | The local checker intentionally does not make network requests. |
-| Android/Flutter build | Not applicable here | Run in each application repository. |
-| Third-party tool installation | Pending | No local agent-host/device installation environment was available in this GitHub repository workflow. |
-| Security / penetration testing | Not run | No application source or authorized test target was in scope. |
+| Main branch baseline | Reviewed | Existing DUCS library and specialist skills retained as the base. |
+| New skills | Added | 26 skill directories are expected after this change; CI validator checks metadata/name uniqueness. |
+| Skill catalog and usage docs | Added | Cross-links are checked by the Markdown link checker. |
+| Tool catalog and install guide | Included | External install status remains uninstalled unless separately evidenced. |
+| Relative Markdown link validation | CI configured | Workflow runs .github/scripts/check_markdown_links.py; awaiting GitHub Actions result for this branch/PR. |
+| Agent Skill metadata validation | CI configured | Workflow runs .github/scripts/validate_skills.py; awaiting GitHub Actions result. |
+| Local script execution | Not run | No checked-out working tree was available in this GitHub-only editing session. |
+| External URL availability | Not tested | Local checker intentionally does not make network requests. |
+| Agent-host installation tests | Not run | No Codex/Claude/Copilot/Cursor workstation install was performed. |
+| Android/Flutter build | Not applicable | Run in each app repository. |
+| Security / penetration testing | Not run | No application source or authorized target was in scope. |
 
 ## Required before merge
-- [ ] Run the documentation workflow and confirm it passes.
-- [ ] Run the link checker in a full local checkout.
-- [ ] Review the full PR diff and verify every internal link.
-- [ ] Confirm the final tool status ledger is accurate.
-- [ ] Keep third-party tools marked uninstalled until their target-host smoke tests pass.
+- [ ] GitHub Actions documentation/skill workflow passes.
+- [ ] Review the PR diff and any CI findings.
+- [ ] Verify the tool-status ledger and license notes.
+- [ ] Confirm the repository-wide license decision before inviting redistribution or derivative works.
+- [ ] Keep all third-party tools marked uninstalled until target-host smoke tests pass.
 
 ## Reporting rule
-Do not treat a documentation commit, CI configuration, or successful GitHub commit as proof that a tool is installed, an app builds, or runtime behavior is correct.
+A successful GitHub commit, documentation check or skill metadata check does not prove that a third-party tool is installed, an app builds, or runtime behavior is correct.
