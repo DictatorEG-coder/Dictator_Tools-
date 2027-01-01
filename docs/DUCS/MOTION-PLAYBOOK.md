@@ -71,3 +71,14 @@ Loading animation must not imply progress that the system cannot measure. Always
 - Existing DUCS references to Godot, Blender, WinUI/Fluent, and platform SDKs remain the first choice for their native environments.
 
 Open-source runtime code does not make every animation asset, font, editor feature, export service, or hosted tool open source. Verify each asset and service independently.
+
+
+## Spatial motion, immersive interaction, and audio-reactive visuals
+
+For XR, use spatial motion sparingly and preserve a stable user-controlled viewpoint. Prefer object-relative transitions, subtle focus/selection cues, direct manipulation feedback, and clear depth/occlusion cues. Avoid forced camera movement, rapid acceleration, large unexpected parallax, or animation that competes with vestibular cues. Provide seated/standing options, comfort settings, and a reduced-motion mode; validate comfort on representative hardware.
+
+For digital twins, animate only meaningful state transitions. Distinguish live, delayed, inferred, simulated, and alarm states with redundant visual cues (shape, label, icon, and color), not color alone. Keep critical status readable when animation is paused or reduced.
+
+For audio-reactive interfaces, separate the audio clock from the UI frame clock. Smooth and downsample analysis data for visualization without adding latency to the audio path. Provide non-audio alternatives such as captions, visual meters, and user-controlled motion intensity.
+
+Verification additions: test tracking loss/relocalization, camera recentering, frame-rate drops, thermal throttling, comfort settings, audio-device changes, muted playback, and reduced-motion behavior. Do not infer physical state or user attention from animation alone.
