@@ -1,9 +1,9 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.9.0  
+**Version:** 1.10.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
-**Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, testing, and delivery.
+**Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
 
 DUCS is a reusable prompt-command library. Slash names such as `/analyze` are library aliases, not native commands built into Claude, ChatGPT, Codex, or another agent. To use one, copy its complete prompt into the target agent. The DUCS skill can help an agent route and apply commands when the skill has been installed or loaded.
 
@@ -79,3 +79,11 @@ Prompts are starting templates. Replace bracketed placeholders with project fact
 ## Relationship to the central toolkit
 
 DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does not install external CLIs, packages, MCP servers, browser binaries, or editor extensions. Follow the repository's existing tooling and project-independence rules.
+
+
+## Developer platforms and toolchains
+
+- [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md) — IDE architecture, LSP, indexing, parsers, debugging, terminals, extensions, workspace trust, remote development, and editor performance.
+- [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md) — language semantics, parsing, IR, type systems, ownership, optimization, code generation, runtimes, and conformance.
+- [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md) — kernels, scheduling, memory, filesystems, drivers, ABI/IPC, boot, services, sandboxing, and diagnostics.
+- [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md) — reproducible builds, dependency resolution, caching, cross-compilation, registries, SBOM, provenance, CI, and release integrity.
