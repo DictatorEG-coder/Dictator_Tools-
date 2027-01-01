@@ -192,6 +192,30 @@ All prompts are written in English. Use the linked document to copy the full ins
 | `/release-engineering` | Controlled build and release | [Production Product Engineering](commands/14-production-product-engineering.md#release-engineering) |
 | `/design-system-governance` | Design system at scale | [Production Product Engineering](commands/14-production-product-engineering.md#design-system-governance) |
 
+## Software engineering excellence and verification
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/principal-architecture-review` | Principal architecture and trade-offs | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#principal-architecture-review) |
+| `/senior-engineer` | End-to-end senior engineering | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#senior-engineer) |
+| `/code-review-deep` | Independent deep code review | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#code-review-deep) |
+| `/debug-root-cause` | Evidence-based root-cause debugging | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#debug-root-cause) |
+| `/safe-refactor` | Behavior-preserving refactoring | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#safe-refactor) |
+| `/test-strategy` | Risk-based test strategy | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#test-strategy) |
+| `/test-automation` | Maintainable automated testing | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#test-automation) |
+| `/mutation-testing` | Test-suite strength and mutation checks | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#mutation-testing) |
+| `/api-contract-testing` | API compatibility and contract tests | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#api-contract-testing) |
+| `/performance-audit` | Measured performance audit | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#performance-audit) |
+| `/accessibility-audit` | Accessibility verification | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#accessibility-audit) |
+| `/frontend-quality` | Production frontend polish | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#frontend-quality) |
+| `/backend-quality` | Backend correctness and security | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#backend-quality) |
+| `/database-integrity-review` | Database integrity and migration safety | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#database-integrity-review) |
+| `/mobile-release-audit` | Android/iOS release verification | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#mobile-release-audit) |
+| `/bot-engineering` | Production chat and automation bots | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#bot-engineering) |
+| `/reliability-review` | Reliability and recovery engineering | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#reliability-review) |
+| `/documentation-handoff` | Verified technical documentation | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#documentation-handoff) |
+| `/final-product-audit` | Independent whole-product readiness audit | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#final-product-audit) |
+
 ## Control aliases
 
 These are conversational shortcuts interpreted by the agent, not executable shell commands:
