@@ -13,7 +13,7 @@ Read the relevant files in `docs/DUCS/`:
 - `README.md` for navigation and policy.
 - `MASTER-SYSTEM.md` for global operating rules.
 - `COMMAND-INDEX.md` to resolve aliases.
-- The relevant file under `commands/` for the complete prompt, including `13-interface-patterns.md` and `14-production-product-engineering.md` for focused product surfaces and production engineering.
+- The relevant file under `commands/` for the complete prompt, including `13-interface-patterns.md`, `14-production-product-engineering.md`, and `15-software-engineering-excellence.md` for product surfaces, AI engineering, software engineering, and verification.
 - `COMMAND-CHAINS.md` for workflows and command generation.
 
 ## Specialized skills
@@ -29,6 +29,16 @@ When the task matches a focused domain, load its dedicated skill if available:
 - Production product engineering: .agents/skills/ducs-production-product-engineer/SKILL.md
 - Agentic AI engineering: .agents/skills/ducs-agentic-ai-engineer/SKILL.md
 - Supply chain and observability: .agents/skills/ducs-supply-chain-observability/SKILL.md
+- Principal architecture: .agents/skills/ducs-principal-architect/SKILL.md
+- Senior implementation: .agents/skills/ducs-senior-software-engineer/SKILL.md
+- Root-cause debugging: .agents/skills/ducs-debugging-specialist/SKILL.md
+- Frontend quality: .agents/skills/ducs-frontend-quality-engineer/SKILL.md
+- Backend/platform: .agents/skills/ducs-backend-platform-engineer/SKILL.md
+- Mobile engineering: .agents/skills/ducs-mobile-engineer/SKILL.md
+- Bot engineering: .agents/skills/ducs-bot-engineer/SKILL.md
+- Reliability: .agents/skills/ducs-reliability-engineer/SKILL.md
+- Accessibility: .agents/skills/ducs-accessibility-specialist/SKILL.md
+- Documentation: .agents/skills/ducs-documentation-maintainer/SKILL.md
 
 Load only the skills needed for the task; do not consume context by loading every skill into every request.
 
@@ -39,6 +49,10 @@ Load `.agents/skills/ducs-production-product-engineer/SKILL.md` for complete pro
 ## Production product and AI engineering
 
 For product surfaces, select the narrowest matching alias from `14-production-product-engineering.md` (for example `/video-player`, `/file-manager`, `/ai-chat-interface`, or `/offline-sync-ui`). For agentic AI work, load `/agent-harness` and `/ai-evaluation` when relevant; enforce application-side permissions, bounded tools, human approval at risk boundaries, and evaluation gates. For release work, use `/production-readiness`, `/observability-design`, `/database-migration`, and `/release-engineering` only as needed. Do not apply every command to every task.
+
+## Software engineering and verification routing
+
+Use `15-software-engineering-excellence.md` to select focused commands. Load the principal architect for system boundaries and major trade-offs; senior engineer for end-to-end implementation; test engineer for risk-based verification; code reviewer for independent diff review; debugging specialist for reproducible defects; frontend/backend/mobile/bot specialists for their respective platforms; reliability and accessibility specialists for non-functional quality. Use `/final-product-audit` before a release decision. Do not assume every skill is installed in the target AI platform; provide the actual SKILL.md and prompt text when portability is required.
 
 ## Routing procedure
 
