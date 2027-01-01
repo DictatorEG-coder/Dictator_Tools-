@@ -222,3 +222,23 @@ For every candidate repository:
 - ROS 2 is an ecosystem of separately versioned packages. A repository-level license does not guarantee every package, model, mesh, or dependency has the same terms.
 - Scientific solver results require verification and validation. Numerical convergence, a low residual, or a visually smooth field does not establish physical truth.
 - Robot simulation must model relevant actuator delays, sensor noise, friction, calibration, and communication faults before sim-to-real claims. Real hardware tests require risk controls and qualified supervision.
+
+
+## Developer environments, compiler infrastructure, and operating systems
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | Modular compiler infrastructure, LLVM IR, optimization, code generation, Clang tooling, and compiler diagnostics | /ast-hir-mir-ir-design, /compiler-optimization-passes, /code-generation-and-abi | Apache-2.0 WITH LLVM-exception; verify each subproject and bundled dependency. The LLVM project documents its license framework and IR/toolchain scope. |
+| [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter) | Incremental concrete syntax trees, grammar generation, error tolerance, and editor-time parsing | /ast-cst-parser-engineering, /code-indexing-symbol-graph | MIT; grammar repositories and generated parser packages may have their own notices. |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | Editor workbench, language services, command model, debugging, extension contributions, and workspace UX | /ide-architecture, /ide-extension-api, /language-server-protocol | Code-OSS source is MIT. The branded Visual Studio Code distribution includes Microsoft-specific customizations, assets, services, and product terms; do not equate the full distribution or every extension with MIT. |
+| [eclipse-theia/theia](https://github.com/eclipse-theia/theia) | Modular IDE platform, extensibility, product-level customization, and web/desktop composition | /ide-architecture, /ide-extension-api | EPL-2.0; review EPL obligations and every dependency/extension before redistribution. |
+| [redox-os/redox](https://github.com/redox-os/redox) | Rust-based OS architecture, system interfaces, drivers, and userspace ecosystem | /os-architecture, /syscalls-abi-and-ipc | MIT for the repository's stated license; inspect individual components and third-party crates/assets. |
+
+### Toolchain and platform reference cautions
+
+- LLVM is a family of modular projects, not a one-size-fits-all compiler backend. Choose frontends, IR, targets, and runtime components by measured needs.
+- Tree-sitter is excellent for incremental syntax tooling, but a CST is not a substitute for compiler-grade type resolution or semantic analysis.
+- VS Code's MIT-licensed Code-OSS source and Microsoft's branded distribution are distinct licensing subjects. Marketplace extensions also have independent licenses and permissions.
+- IDE extensions and repository tasks are executable supply-chain inputs. Study permission boundaries and trust prompts, not only visual features.
+- OS repositories may include separately licensed packages, firmware blobs, drivers, and assets. Verify exact components before reuse.
+- Build tools such as Bazel, Ninja, Meson, and CMake solve different scale and workflow problems. Compare hermeticity, language support, developer iteration, and operational cost instead of declaring a universal winner.
