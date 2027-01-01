@@ -307,3 +307,24 @@ For every candidate repository:
 - Search product editions may mix permissive and source-available licenses. Verify the exact files, feature tier, and deployment use before choosing.
 - Automated accessibility tools cannot evaluate every cognitive, interaction, screen-reader, or usability issue. Pair them with manual testing by people using assistive technologies.
 - Analytics events are product data contracts. Version them, validate them, document consent and identity behavior, and make deletion propagate to downstream systems.
+
+
+## Embedded, real-time, geospatial, identity, and document references
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) | Scalable RTOS, device drivers, board support, power management, and embedded security | /embedded-system-architecture, /rtos-task-and-scheduling-design, /firmware-update-and-rollback | Apache-2.0 for Zephyr itself; imported components and modules can carry separate licenses listed through REUSE metadata. |
+| [eclipse-mosquitto/mosquitto](https://github.com/eclipse-mosquitto/mosquitto) | MQTT broker behavior, persistence, authentication, and IoT messaging operations | /mqtt-and-device-messaging, /edge-network-resilience | EPL-2.0 OR BSD-3-Clause (EDL-1.0); inspect bundled libraries and exact distribution obligations. |
+| [livekit/livekit](https://github.com/livekit/livekit) | WebRTC SFU, real-time media sessions, server architecture, and client ecosystem | /realtime-media-system-architecture, /audio-video-quality-and-congestion-control | Apache-2.0 for the server repository; SDKs and integrations should be reviewed independently. |
+| [yjs/yjs](https://github.com/yjs/yjs) | CRDT shared data types, incremental synchronization, offline collaboration, and awareness | /collaborative-document-sync, /collaboration-conflict-resolution | MIT for Yjs; persistence providers and editor bindings have their own versions and dependency licenses. |
+| [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) | GPU-accelerated vector maps, camera interaction, style layers, and tile rendering | /map-rendering-and-camera-interaction, /vector-and-raster-tile-pipelines | BSD-3-Clause; map data, styles, fonts, glyphs, and tile services have separate attribution and terms. |
+| [keycloak/keycloak](https://github.com/keycloak/keycloak) | Identity provider, federation, realm/client model, SSO, and account management | /identity-system-architecture, /oauth2-oidc-and-federation, /multi-tenant-identity-isolation | Apache-2.0 for Keycloak; extensions, themes, and integrations require separate review. |
+| [ProseMirror/prosemirror-state](https://github.com/ProseMirror/prosemirror-state) | Structured editor state, selections, transactions, and plugin architecture | /document-model-and-schema-architecture, /rich-text-editor-engineering | MIT for this module; ProseMirror is modular, so verify each package and extension. |
+
+### Embedded, real-time, geospatial, identity, and document cautions
+
+- Firmware repositories often contain board files, modules, and imported components with different licensing and hardware support. Verify the exact target and bill of materials.
+- WebRTC quality depends on TURN reachability, NAT, codecs, network path, and device lifecycle; local demos do not establish global reliability.
+- Map rendering libraries do not grant rights to map data, tiles, styles, fonts, or geocoding services. Preserve attribution and provider terms.
+- Identity providers are infrastructure, not a substitute for application authorization checks or secure account recovery design.
+- Editor frameworks and document formats differ in schema and conversion fidelity. Test round trips with real documents and report unsupported features.
