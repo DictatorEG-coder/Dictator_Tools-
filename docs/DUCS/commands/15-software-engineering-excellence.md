@@ -317,3 +317,16 @@ or important claims remain unverified.
 7. `/final-product-audit` — walk the actual user experience before release.
 
 Do not blindly run every command. Select by product type, risk, changed surface, and available tools.
+
+## Living engineering references
+
+Re-check these sources before adopting tools or claiming compliance; platform behavior and standards evolve.
+- [OWASP Secure Coding with AI](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html) — agent permissions, prompt injection, dependency hallucination, diff scope, and test tampering.
+- [OWASP Secure Agent Playbook](https://owasp.github.io/secure-agent-playbook/) — repeatable security procedures for code, APIs, mobile, dependencies, and AI agents.
+- [OWASP SAMM: AI-Assisted Development](https://owaspsamm.org/docs/guides/ai-assisted-development/) — risk-based security review and deterministic guardrails.
+- [GitHub Copilot Code Review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review) — repository-specific review instructions and skill-aware review workflows.
+- [VS Code Agent Skills](https://code.visualstudio.com/docs/agent-customization/agent-skills) — skill structure and testing workflow examples.
+- [Australian Government Software Engineering Standard](https://architecture.digital.gov.au/standard/software-engineering-standard) — independent verification, static analysis, testing, mutation testing, and fuzzing.
+- [Google Cloud: Vulnerability management with AI](https://docs.cloud.google.com/docs/security/vuln-management-ai) — specialized agents, independent review, and security guardrails.
+
+These are reference materials, not bundled dependencies. DUCS does not automatically install tools or guarantee every target AI platform supports every skill format.
