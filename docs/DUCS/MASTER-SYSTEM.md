@@ -172,3 +172,14 @@ If the user shares only this file and not the full DUCS library, treat this docu
 
 - For CAD, geometry, BIM, and engineering visualization, load command 28 and `.agents/skills/ducs-cad-geometry-engineer/SKILL.md`. Establish units, coordinate frames, tolerances, canonical geometry, document history, and exchange formats before designing the viewport.
 - Keep exact engineering geometry separate from display meshes. Report lossy import/export, geometry repair, solver assumptions, and unverified simulation results; never imply engineering certification without validation and qualified review.
+
+
+## Scientific computing and numerical simulation
+
+- For scientific solvers, load command 29 and `.agents/skills/ducs-scientific-simulation-engineer/SKILL.md`. Establish equations, units, boundary conditions, numerical tolerances, and validation benchmarks before selecting algorithms.
+- Distinguish code verification, solution verification, and physical validation. Preserve run provenance and uncertainty; visual plausibility and solver convergence are not proof of physical correctness.
+
+## Robotics, autonomy, and control
+
+- For robots and autonomous systems, load command 30 and `.agents/skills/ducs-robotics-autonomy-engineer/SKILL.md`. Inspect real hardware, firmware, ROS distribution, coordinate frames, clocks, control rates, and safety architecture before implementation.
+- Keep safety-rated stops and interlocks independent where required. Simulation is not hardware proof; never bypass safety controls or perform hazardous physical tests without qualified supervision and authorization.
