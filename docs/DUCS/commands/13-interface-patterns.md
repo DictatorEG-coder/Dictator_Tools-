@@ -349,3 +349,8 @@ A pattern is ready only when:
 - Whole product refinement: `/product-polish` + only the focused component commands needed.
 
 Do not load every command for every task. Select the smallest set that covers the actual work.
+
+
+## Motion and animated interaction requirements
+
+For every interactive pattern, specify its idle, hover/focus, pressed, selected, disabled, loading, success, error, and exit states where applicable. Animate state changes only when they clarify causality or provide feedback. Define duration/easing tokens, avoid layout shifts, support keyboard/focus continuity, honor reduced motion, and test rapid repeated input and interruption. Loading indicators must communicate progress honestly; never use fake progress animation to imply completed work.
