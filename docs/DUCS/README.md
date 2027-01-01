@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.18.0  
+**Version:** 1.19.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
@@ -160,3 +160,10 @@ DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does 
 - [Digital Twins and Engineering Simulation Platforms](commands/70-digital-twins-and-engineering-simulation-platforms.md) — telemetry, 3D alignment, simulation, state estimation, safety boundaries, and operator workflows.
 - [Audio DSP, Synthesis, and Interactive Sound Engineering](commands/71-audio-dsp-synthesis-and-interactive-sound-engineering.md) — DSP, synthesis, effects, spatial audio, real-time scheduling, recording, and audio-reactive interfaces.
 - [Privacy Engineering and Data Protection Platforms](commands/72-privacy-engineering-and-data-protection-platforms.md) — data mapping, minimization, consent, retention, differential privacy, portability, and incident response.
+
+
+## Ledger, learning, and industrial control engineering
+
+- [Ledger, Accounting, and Financial Reconciliation Engineering](commands/73-ledger-accounting-and-financial-reconciliation-engineering.md) — immutable double-entry records, posting invariants, reconciliation, multi-currency, audit, and recovery.
+- [Learning Platforms, LMS, and Assessment Engineering](commands/74-learning-platforms-lms-and-assessment-engineering.md) — course delivery, assessments, learner progress, LTI, credentials, localization, and accessible learning.
+- [Industrial Control and Operational Technology Engineering](commands/75-industrial-control-and-operational-technology-engineering.md) — OT segmentation, PLC/SCADA lifecycle, industrial protocols, safety interlocks, HMI, and incident response.
