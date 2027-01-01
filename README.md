@@ -17,7 +17,7 @@ Inspect the actual project and stack before changing anything. For meaningful wo
 ## What's included
 - DUCS: master system, command index, domain prompts, specialist playbooks and command chains.
 - Core Agent Skills: project workflow, skill routing and DUCS command routing.
-- Specialist Skills: code review, security, secret protection, supply chain, QA, mobile, frontend, backend/API, database, web testing, accessibility/RTL, Godot, privacy, documentation, releases and incident response.
+- 101 Agent Skills: core workflow and routing plus focused specialists across software, mobile, desktop, web, AI, security, data, databases, networking, 3D, CAD, robotics, simulation, media, accessibility, privacy, commerce, notifications, APIs and more. See the complete [Skills Catalog](docs/SKILLS-CATALOG.md).
 - Tooling: evaluated skills, MCP servers, CLIs, scanners, test tools and conditional services.
 - Templates: project agent instructions and new-project bootstrap checklist.
 - Quality checks: local Markdown link validation and Agent Skill metadata validation in GitHub Actions.
@@ -35,3 +35,8 @@ Never commit secrets, signing keys or production data. Only test systems you own
 No repository-wide license is declared yet. Until an explicit LICENSE file is added, do not assume others have permission to redistribute or create derivative works from the repository contents. Third-party tools and linked skills remain governed by their own licenses.
 
 See [SECURITY.md](SECURITY.md), [Skill Authoring](docs/SKILL-AUTHORING.md), [Testing Status](docs/TEST_STATUS.md) and [Project State](PROJECT_STATE.md).
+
+
+## Current DUCS release
+- DUCS **1.20.0** includes 78 command domains and 953 indexed aliases.
+- Browse the [DUCS command index](docs/DUCS/COMMAND-INDEX.md), [Master System](docs/DUCS/MASTER-SYSTEM.md), and [Motion Playbook](docs/DUCS/MOTION-PLAYBOOK.md).
