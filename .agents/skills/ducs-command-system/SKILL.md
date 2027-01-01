@@ -1,6 +1,6 @@
 ---
 name: ducs-command-system
-description: Route software, game, graphics, AI, data, infrastructure, security, UI/UX, testing, performance, and release tasks through the Dictator Ultimate Command System command library.
+description: Route software, game, graphics, AI, data, infrastructure, security, UI/UX, production product systems, agent engineering, testing, performance, and release tasks through the Dictator Ultimate Command System command library.
 ---
 
 # DUCS Command System
@@ -13,7 +13,7 @@ Read the relevant files in `docs/DUCS/`:
 - `README.md` for navigation and policy.
 - `MASTER-SYSTEM.md` for global operating rules.
 - `COMMAND-INDEX.md` to resolve aliases.
-- The relevant file under `commands/` for the complete prompt.
+- The relevant file under `commands/` for the complete prompt, including `13-interface-patterns.md` and `14-production-product-engineering.md` for focused product surfaces and production engineering.
 - `COMMAND-CHAINS.md` for workflows and command generation.
 
 ## Specialized skills
@@ -29,6 +29,10 @@ When the task matches a focused domain, load its dedicated skill if available:
 - Supply chain and observability: .agents/skills/ducs-supply-chain-observability/SKILL.md
 
 Load only the skills needed for the task; do not consume context by loading every skill into every request.
+
+## Production product and AI engineering
+
+For product surfaces, select the narrowest matching alias from `14-production-product-engineering.md` (for example `/video-player`, `/file-manager`, `/ai-chat-interface`, or `/offline-sync-ui`). For agentic AI work, load `/agent-harness` and `/ai-evaluation` when relevant; enforce application-side permissions, bounded tools, human approval at risk boundaries, and evaluation gates. For release work, use `/production-readiness`, `/observability-design`, `/database-migration`, and `/release-engineering` only as needed. Do not apply every command to every task.
 
 ## Routing procedure
 
