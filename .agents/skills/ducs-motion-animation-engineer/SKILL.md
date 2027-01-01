@@ -18,3 +18,8 @@ description: Design and implement polished, accessible, performant motion system
 - Test interruption, rapid repeated input, background/resume, variable refresh, low frame rate, and reduced-motion behavior.
 - Use deterministic screenshot/frame tests with controlled clocks; review temporal artifacts and avoid brittle wall-clock assertions.
 - Record exact runtime/library versions and license terms. Motion (formerly Framer Motion) is MIT-licensed and supports React, JavaScript, and Vue; do not assume it fits native apps or game runtimes.
+
+
+## Runtime selection reference
+
+Before selecting a library, consult docs/DUCS/MOTION-PLAYBOOK.md. Use platform-native animation systems for native Android/iOS/Windows and engine-native systems for Godot/Blender/game projects. Motion is MIT for React/JavaScript/Vue; Lottie runtime is MIT but assets are separately licensed; Rive official runtimes are MIT while editor/export terms are separate. Check actual project compatibility and avoid paid dependencies unless explicitly approved.
