@@ -83,3 +83,8 @@ Use `15-software-engineering-excellence.md` to select focused commands. Load the
 ## Reporting
 
 State what changed, what was tested, what passed or failed, what remains unverified, and what requires user approval.
+
+
+## Data, security, web, and real-product UI routing
+
+Use command 21 with the data/distributed systems architect for schemas, PostgreSQL, queues, consistency, search, and recovery. Use command 22 with the security/privacy engineer for defensive application security, API authorization, privacy, secrets, and supply chain. Use command 23 with the web/cloud/SRE engineer for rendering, web performance, PWA, IaC, deployment, and reliability. Use command 24 with the real-world interface researcher to study actual Windows shell mods, Fluent apps, media players, file managers, and utilities; record source/license/version and turn findings into an original interface spec. Do not treat screenshots or popularity as proof of quality.
