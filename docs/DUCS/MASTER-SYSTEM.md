@@ -256,3 +256,29 @@ If the user shares only this file and not the full DUCS library, treat this docu
 ## Cross-product motion quality standard
 
 Motion is a first-class part of product engineering wherever it improves comprehension, feedback, continuity, or spatial orientation. Before adding animation, define its user purpose and state transitions. Use shared semantic tokens for duration, easing, spring behavior, distance, opacity, and stagger; keep interaction interruptible and responsive. Prefer subtle transform/opacity motion for interface feedback, and avoid decorative motion that delays tasks or competes with content. Respect reduced-motion preferences and platform accessibility settings, preserve focus and screen-reader state, provide pause/disable controls for persistent motion, and profile frame pacing, memory, and battery on representative low-end devices. Choose platform-native animation APIs for native apps and engine-native animation systems for games/3D; do not impose a web-only dependency across unrelated runtimes. Use command 40 and the motion-animation skill for implementation and verification.
+
+
+## Cloud-native platform engineering
+
+- Use command 44 with .agents/skills/ducs-cloud-native-platform-engineer/SKILL.md for Kubernetes, platform engineering, IaC, container hardening, service mesh, secrets, progressive delivery, capacity, cost, and disaster recovery.
+- Require reviewed plans, least privilege, immutable artifacts, health-gated rollout, explicit rollback, and tested restore procedures. Do not add Kubernetes or a service mesh where a simpler architecture meets the workload.
+
+## Search and discovery systems
+
+- Use command 45 with .agents/skills/ducs-search-relevance-engineer/SKILL.md for full-text and hybrid search, ranking, facets, autocomplete, indexing freshness, recommendations, access control, and relevance evaluation.
+- Evaluate search with representative judged queries and measured quality/latency. Enforce document authorization before returning results; never treat client-side filtering as a security boundary.
+
+## Accessibility and localization engineering
+
+- Use command 46 with .agents/skills/ducs-accessibility-localization-engineer/SKILL.md for keyboard/focus, screen readers, contrast, reduced motion, accessible media/forms, RTL/bidi, localization, and international formatting.
+- Combine automated checks with manual assistive-technology testing. Accessibility scanners do not establish conformance; test mixed-script, text scaling, and real platform behavior.
+
+## Software verification and test automation
+
+- Use command 47 with .agents/skills/ducs-verification-engineer/SKILL.md for risk-based test design, contract/visual/mutation/property tests, E2E stability, load/fault injection, device matrices, and release evidence.
+- Never hide flaky tests with blind retries or weaken assertions to obtain green CI. Report exact suites, failures, skips, environment, and coverage limits.
+
+## Data engineering and analytics governance
+
+- Use command 48 with .agents/skills/ducs-data-engineering-architect/SKILL.md for pipelines, streaming, warehouses/lakehouses, quality, lineage, instrumentation, analytics, experimentation, privacy, retention, and cost.
+- Define metric contracts and data freshness. Do not infer business outcomes from incomplete ingestion, unvalidated tracking, biased experiments, or undocumented metric definitions.
