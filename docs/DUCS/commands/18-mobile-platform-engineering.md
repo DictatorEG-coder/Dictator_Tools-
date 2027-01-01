@@ -148,3 +148,8 @@ technology used.
 Verify supported OS versions, real devices, lifecycle/process death, offline recovery, permission
 revocation, accessibility, localization, release signing, and resource usage. Mark simulator-only
 and untested device behavior honestly.
+
+
+## Motion for mobile platforms
+
+Use native motion primitives appropriate to Android/iOS and respect system animation scale/reduced-motion settings. Keep transitions short, interruptible, lifecycle-safe, and responsive to touch; avoid blocking navigation or delaying primary actions. Profile dropped frames, GPU overdraw, memory churn, and battery on representative physical devices. Verify behavior during rotation, background/resume, low-power mode, and accessibility settings. Do not add a web animation framework to a native app unless the project already uses a compatible web runtime.
