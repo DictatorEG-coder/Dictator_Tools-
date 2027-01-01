@@ -162,3 +162,8 @@ all important states, actual interactions, narrow and wide layouts, target OS co
 Arabic shaping and mixed RTL/LTR when relevant, keyboard/touch/screen-reader use, reduced motion,
 theme changes, and performance on representative hardware. Keep design evidence and implementation
 truth separate. Record what was actually rendered and tested.
+
+
+## Motion in design intelligence and native experiences
+
+Treat motion as part of the design language alongside color, typography, spacing, and component behavior. Inspect reference products for transition intent, timing, easing, gesture response, and interruption—not just screenshots. Translate observations into original motion tokens and state diagrams. Prefer native platform conventions and APIs, support reduced motion, and use visual/frame regression to detect unintended changes. Use command 40 for the full motion engineering workflow.
