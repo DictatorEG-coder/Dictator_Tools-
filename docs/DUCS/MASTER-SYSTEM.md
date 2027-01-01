@@ -204,3 +204,24 @@ If the user shares only this file and not the full DUCS library, treat this docu
 
 - For build infrastructure, package management, and release toolchains, load command 34 and `.agents/skills/ducs-build-toolchain-engineer/SKILL.md`. Pin inputs, define cache trust, capture provenance, and verify clean builds before claiming reproducibility.
 - Keep artifacts immutable through promotion. SBOMs and green CI are useful evidence but do not independently prove safety or reproducibility.
+
+
+## Networking and protocol engineering
+
+- Use command 35 with `.agents/skills/ducs-network-protocol-engineer/SKILL.md` for transport, APIs, realtime messaging, DNS, TLS, gateways, segmentation, diagnostics, capacity, and network fault testing.
+- Define protocol contracts, retry budgets, idempotency, timeouts, and backpressure. Transport reliability is not application-level exactly-once delivery. Never disable certificate validation to bypass TLS failures.
+
+## Database internals and storage engines
+
+- Use command 36 with `.agents/skills/ducs-database-storage-engineer/SKILL.md` for query planners, indexes, transactions, WAL, migrations, pooling, replication, sharding, database security, and restore validation.
+- State isolation and durability guarantees explicitly. Never run destructive migrations or recovery experiments on live user data; prove backups through timed restore drills.
+
+## Storage and data lifecycle
+
+- Use command 37 with `.agents/skills/ducs-storage-lifecycle-engineer/SKILL.md` for object/file storage, filesystem portability, resumable transfers, caches, sync conflicts, retention, encryption, and integrity.
+- Keep cache separate from durable user data. Distinguish backup, replication, synchronization, and archival; verify exports and restores.
+
+## Distributed systems and consistency
+
+- Use command 38 with `.agents/skills/ducs-distributed-systems-engineer/SKILL.md` for consensus, messaging, idempotency, sagas, clocks, distributed caches, multi-region failover, queues, rate limits, tracing, and chaos engineering.
+- Assume partial failure, duplicate delivery, reordering, and clock drift. Do not claim exactly-once semantics or seamless failover without a precise mechanism and measured evidence. Production chaos experiments require explicit approval.
