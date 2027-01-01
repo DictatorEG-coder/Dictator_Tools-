@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.17.0  
+**Version:** 1.18.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
@@ -152,3 +152,11 @@ DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does 
 - [Browser Extension and Web Platform Engineering](commands/66-browser-extension-and-web-platform-engineering.md) — extension manifests, permissions, content scripts, storage, side panels, service workers, CSP, cross-browser compatibility, and store policy.
 - [Plugin SDK and Extensibility Platforms](commands/67-plugin-sdk-and-extensibility-platform-engineering.md) — plugin APIs, capability permissions, sandboxing, signing, marketplaces, lifecycle, compatibility, resource governance, and supply-chain review.
 - [Content Management and Publishing Platforms](commands/68-content-management-publishing-and-digital-asset-engineering.md) — content models, headless CMS, editorial workflow, digital assets, image/video transforms, localization, publishing, search, SEO, and retention.
+
+
+## Spatial, simulation, audio, and privacy engineering
+
+- [Spatial Computing, XR, and Immersive Experience Engineering](commands/69-spatial-computing-xr-and-immersive-experience-engineering.md) — OpenXR/WebXR, tracking, comfort, spatial UI, rendering, and device validation.
+- [Digital Twins and Engineering Simulation Platforms](commands/70-digital-twins-and-engineering-simulation-platforms.md) — telemetry, 3D alignment, simulation, state estimation, safety boundaries, and operator workflows.
+- [Audio DSP, Synthesis, and Interactive Sound Engineering](commands/71-audio-dsp-synthesis-and-interactive-sound-engineering.md) — DSP, synthesis, effects, spatial audio, real-time scheduling, recording, and audio-reactive interfaces.
+- [Privacy Engineering and Data Protection Platforms](commands/72-privacy-engineering-and-data-protection-platforms.md) — data mapping, minimization, consent, retention, differential privacy, portability, and incident response.
