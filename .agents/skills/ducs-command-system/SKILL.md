@@ -38,7 +38,11 @@ When the task matches a focused domain, load its dedicated skill if available:
 - Bot engineering: .agents/skills/ducs-bot-engineer/SKILL.md
 - Reliability: .agents/skills/ducs-reliability-engineer/SKILL.md
 - Accessibility: .agents/skills/ducs-accessibility-specialist/SKILL.md
-- Documentation: .agents/skills/ducs-documentation-maintainer/SKILL.md\n- Design intelligence: .agents/skills/ducs-design-intelligence-director/SKILL.md\n- Native desktop UX: .agents/skills/ducs-native-desktop-experience/SKILL.md\n- Real-time 3D/game art: .agents/skills/ducs-realtime-3d-art-director/SKILL.md\n- Creative tools UX: .agents/skills/ducs-creative-tool-ux-engineer/SKILL.md
+- Documentation: .agents/skills/ducs-documentation-maintainer/SKILL.md
+- Design intelligence: .agents/skills/ducs-design-intelligence-director/SKILL.md
+- Native desktop UX: .agents/skills/ducs-native-desktop-experience/SKILL.md
+- Real-time 3D/game art: .agents/skills/ducs-realtime-3d-art-director/SKILL.md
+- Creative tools UX: .agents/skills/ducs-creative-tool-ux-engineer/SKILL.md
 - Mobile platform architecture: .agents/skills/ducs-mobile-platform-architect/SKILL.md
 - Media systems: .agents/skills/ducs-media-systems-engineer/SKILL.md
 - Generative UI/on-device AI: .agents/skills/ducs-generative-ui-ai-runtime/SKILL.md
