@@ -123,3 +123,14 @@ Use command 31 with `.agents/skills/ducs-ide-tooling-engineer/SKILL.md` for IDE 
 ## Networking, database, storage, and distributed-systems routing
 
 Use command 35 with `.agents/skills/ducs-network-protocol-engineer/SKILL.md` for transport, HTTP, realtime protocols, DNS, TLS, gateways, diagnostics, and network resilience. Use command 36 with `.agents/skills/ducs-database-storage-engineer/SKILL.md` for query execution, indexes, transactions, WAL, migrations, replication, sharding, and database recovery. Use command 37 with `.agents/skills/ducs-storage-lifecycle-engineer/SKILL.md` for filesystems, object storage, resumable transfer, sync conflicts, backups, retention, encryption, and portability. Use command 38 with `.agents/skills/ducs-distributed-systems-engineer/SKILL.md` for consensus, event delivery, idempotency, sagas, queues, multi-region systems, SLOs, and controlled resilience experiments. Select only the commands relevant to the actual failure model and workload; never infer durability, exactly-once delivery, or restore readiness without tests.
+
+
+## AI/ML, motion, security, automation, and rendering routing
+
+- Command 39: load .agents/skills/ducs-ai-ml-systems-engineer/SKILL.md for serving, quantization, retrieval, fine-tuning, multimodal and on-device inference, evaluation, and governance.
+- Command 40: load .agents/skills/ducs-motion-animation-engineer/SKILL.md for motion systems, microinteractions, UI transitions, gestures, character animation, timelines, reduced motion, and performance.
+- Command 41: load .agents/skills/ducs-defensive-security-engineer/SKILL.md for threat modeling, defensive audits, fuzzing, identity, authorization, supply-chain security, privacy, and incident readiness.
+- Command 42: load .agents/skills/ducs-automation-orchestration-engineer/SKILL.md for durable workflows, browser/desktop/mobile automation, retries, approvals, secrets, and recovery.
+- Command 43: load .agents/skills/ducs-rendering-gpu-engineer/SKILL.md for GPU architecture, shaders, rendering, resource lifetime, visual effects, cross-platform graphics, and image validation.
+
+Motion is a first-class product quality concern, not decoration: select the platform-native animation system where appropriate, define shared tokens and interruption semantics, respect reduced-motion settings, and test frame pacing on target hardware. Do not introduce a web animation dependency into native or game projects without compatibility evidence.
