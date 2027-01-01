@@ -464,3 +464,57 @@ These are conversational shortcuts interpreted by the agent, not executable shel
 | `/robot-hardware-integration` | Robot hardware integration | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-hardware-integration) |
 | `/robot-safety-engineering` | Robot safety engineering | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-safety-engineering) |
 | `/robot-fleet-and-telemetry` | Robot fleet and telemetry | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-fleet-and-telemetry) |
+
+## Developer tooling, compilers, operating systems, and build toolchains
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/ide-architecture` | IDE architecture | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#ide-architecture) |
+| `/language-server-protocol` | LSP and language intelligence | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#language-server-protocol) |
+| `/code-indexing-symbol-graph` | Code indexing and symbol graphs | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#code-indexing-symbol-graph) |
+| `/ast-cst-parser-engineering` | AST/CST parser engineering | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#ast-cst-parser-engineering) |
+| `/debugger-and-profiling-tools` | Debugger and profiling tools | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#debugger-and-profiling-tools) |
+| `/integrated-terminal-task-runner` | Integrated terminal and task runner | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#integrated-terminal-task-runner) |
+| `/ide-extension-api` | IDE extension APIs | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#ide-extension-api) |
+| `/workspace-trust-and-sandbox` | Workspace trust and sandboxing | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#workspace-trust-and-sandbox) |
+| `/remote-development-architecture` | Remote development | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#remote-development-architecture) |
+| `/editor-performance-and-memory` | Editor performance and memory | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#editor-performance-and-memory) |
+| `/code-navigation-refactoring` | Code navigation and safe refactoring | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#code-navigation-refactoring) |
+| `/developer-tooling-compatibility` | Developer tooling compatibility | [Developer Tooling and IDE Engineering](commands/31-developer-tooling-and-ide-engineering.md#developer-tooling-compatibility) |
+| `/language-design-semantics` | Language design and semantics | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#language-design-semantics) |
+| `/lexer-parser-grammar` | Lexer, parser, and grammar | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#lexer-parser-grammar) |
+| `/ast-hir-mir-ir-design` | AST/HIR/MIR/IR design | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#ast-hir-mir-ir-design) |
+| `/type-system-and-inference` | Type systems and inference | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#type-system-and-inference) |
+| `/ownership-borrowing-lifetimes` | Ownership, borrowing, and lifetimes | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#ownership-borrowing-lifetimes) |
+| `/compiler-optimization-passes` | Compiler optimization passes | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#compiler-optimization-passes) |
+| `/code-generation-and-abi` | Code generation and ABI | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#code-generation-and-abi) |
+| `/interpreter-vm-runtime` | Interpreter and VM runtime | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#interpreter-vm-runtime) |
+| `/jit-aot-compilation` | JIT and AOT compilation | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#jit-aot-compilation) |
+| `/linker-loader-and-packaging` | Linker, loader, and packaging | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#linker-loader-and-packaging) |
+| `/compiler-diagnostics-and-tooling` | Compiler diagnostics and tooling | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#compiler-diagnostics-and-tooling) |
+| `/language-conformance-and-regression` | Language conformance and regression | [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md#language-conformance-and-regression) |
+| `/os-architecture` | OS architecture | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#os-architecture) |
+| `/kernel-subsystem-engineering` | Kernel subsystem engineering | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#kernel-subsystem-engineering) |
+| `/process-thread-scheduling` | Process and thread scheduling | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#process-thread-scheduling) |
+| `/virtual-memory-and-memory-safety` | Virtual memory and memory safety | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#virtual-memory-and-memory-safety) |
+| `/filesystem-and-storage-engine` | Filesystem and storage engine | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#filesystem-and-storage-engine) |
+| `/drivers-and-hardware-abstraction` | Drivers and hardware abstraction | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#drivers-and-hardware-abstraction) |
+| `/syscalls-abi-and-ipc` | Syscalls, ABI, and IPC | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#syscalls-abi-and-ipc) |
+| `/boot-chain-and-firmware-interface` | Boot chain and firmware interface | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#boot-chain-and-firmware-interface) |
+| `/service-manager-and-system-daemons` | Service manager and system daemons | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#service-manager-and-system-daemons) |
+| `/sandboxing-and-capability-security` | Sandboxing and capability security | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#sandboxing-and-capability-security) |
+| `/os-observability-and-diagnostics` | OS observability and diagnostics | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#os-observability-and-diagnostics) |
+| `/os-compatibility-and-platform-testing` | OS compatibility and platform testing | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#os-compatibility-and-platform-testing) |
+| `/runtime-and-standard-library-engineering` | Runtime and standard library engineering | [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md#runtime-and-standard-library-engineering) |
+| `/build-system-architecture` | Build system architecture | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#build-system-architecture) |
+| `/dependency-resolution-and-lockfiles` | Dependency resolution and lockfiles | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#dependency-resolution-and-lockfiles) |
+| `/hermetic-and-reproducible-builds` | Hermetic and reproducible builds | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#hermetic-and-reproducible-builds) |
+| `/incremental-build-cache` | Incremental build cache | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#incremental-build-cache) |
+| `/cross-compilation-toolchain` | Cross-compilation toolchains | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#cross-compilation-toolchain) |
+| `/package-manager-and-registry` | Package managers and registries | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#package-manager-and-registry) |
+| `/sbom-and-artifact-provenance` | SBOM and artifact provenance | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#sbom-and-artifact-provenance) |
+| `/compiler-toolchain-bootstrap` | Compiler toolchain bootstrap | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#compiler-toolchain-bootstrap) |
+| `/ci-build-matrix-and-artifact-promotion` | CI build matrix and artifact promotion | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#ci-build-matrix-and-artifact-promotion) |
+| `/release-signing-and-update-integrity` | Release signing and update integrity | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#release-signing-and-update-integrity) |
+| `/supply-chain-policy-and-dependency-governance` | Supply-chain policy and dependency governance | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#supply-chain-policy-and-dependency-governance) |
+| `/build-performance-and-diagnostics` | Build performance and diagnostics | [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md#build-performance-and-diagnostics) |
