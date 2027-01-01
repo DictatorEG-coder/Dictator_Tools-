@@ -354,3 +354,20 @@ Animation runtime selection must consider platform, asset licensing, authoring w
 - GStreamer plugin availability and license vary by module. Codec patent pools, encoder implementations, and distribution jurisdictions may add obligations beyond source-code licenses.
 - Media containers and codecs are different layers. Confirm target hardware support, profile/level limits, and fallback paths before committing to a delivery format.
 - Signed update infrastructure requires protected signing keys, verified metadata, rollback strategy, and tested recovery; an auto-updater feature alone does not guarantee secure updates.
+
+
+## Offline-first, notifications, and operational references
+
+| Repository / resource | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [sqlite/sqlite](https://github.com/sqlite/sqlite) | Embedded relational storage, transactions, durability, and local data modeling | /local-database-and-replica-design, /offline-first-application-architecture | SQLite is public domain; verify amalgamation/build options and any separately bundled extensions. |
+| [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) | Push notification service architecture, topic delivery, access controls, and self-hosting | /notification-system-architecture, /notification-provider-fallback-and-portability | Apache-2.0; hosted service terms and any external integrations remain separate. |
+| [mkdocs/mkdocs](https://github.com/mkdocs/mkdocs) | Documentation-as-code, static site generation, navigation, and extensible publishing | /documentation-architecture-and-information-design, /code-example-validation-and-docs-ci | BSD-2-Clause for MkDocs; themes and plugins may carry different licenses. |
+
+### Offline, notification, and operations cautions
+
+- Embedded database durability does not solve multi-device conflict semantics; sync protocols and authorization need separate design.
+- Push and email providers do not guarantee display or user attention. Model delivery stages precisely and respect platform/user settings.
+- Commerce integrations have provider-specific state machines, dispute windows, and legal requirements. Never equate a client success screen with confirmed settlement.
+- Observability data can contain credentials and personal information. Redact at collection, limit retention, and restrict access.
+- Documentation generators do not guarantee correctness. Run code examples and review generated references against released contracts.
