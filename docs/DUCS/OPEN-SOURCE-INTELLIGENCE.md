@@ -242,3 +242,25 @@ For every candidate repository:
 - IDE extensions and repository tasks are executable supply-chain inputs. Study permission boundaries and trust prompts, not only visual features.
 - OS repositories may include separately licensed packages, firmware blobs, drivers, and assets. Verify exact components before reuse.
 - Build tools such as Bazel, Ninja, Meson, and CMake solve different scale and workflow problems. Compare hermeticity, language support, developer iteration, and operational cost instead of declaring a universal winner.
+
+
+## Networking, databases, and storage reference projects
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [postgres/postgres](https://github.com/postgres/postgres) | Query planning, MVCC, WAL, indexes, extensions, and operational tooling | /query-planner-and-execution-engine, /transaction-and-isolation-engineering, /write-ahead-log-and-crash-recovery | PostgreSQL License; extensions and bundled components may have separate terms. |
+| [etcd-io/etcd](https://github.com/etcd-io/etcd) | Strongly consistent key-value storage, leases, watches, and cluster coordination | /consensus-and-leader-election, /service-discovery-and-control-plane | Apache-2.0; study quorum and operational requirements rather than treating it as a general-purpose database. |
+| [nats-io/nats-server](https://github.com/nats-io/nats-server) | Messaging, pub/sub, request/reply, streaming patterns, and operational simplicity | /event-driven-and-message-delivery, /queue-stream-and-backpressure | Apache-2.0 for the server repository; verify clients, modules, and dependencies separately. |
+| [grpc/grpc](https://github.com/grpc/grpc) | RPC contracts, generated clients, streaming, deadlines, and interoperability | /http-api-and-protocol-design, /protocol-serialization-and-schema-evolution | Apache-2.0; language implementations and dependencies have separate release and license details. |
+| [envoyproxy/envoy](https://github.com/envoyproxy/envoy) | L7 proxy architecture, service mesh data plane, filters, routing, and observability | /network-proxy-gateway-and-load-balancing, /network-performance-and-capacity | Apache-2.0; extensions and third-party filters require independent review. |
+| [restic/restic](https://github.com/restic/restic) | Encrypted deduplicated backups, repository design, snapshots, and restore workflows | /backup-archival-and-retention, /database-backup-restore-and-dr-validation | BSD-2-Clause; validate backend compatibility and restore semantics for the chosen deployment. |
+| [rclone/rclone](https://github.com/rclone/rclone) | Storage backend abstraction, transfer retries, checksums, sync, and cloud interoperability | /object-storage-and-content-addressing, /file-transfer-resume-and-integrity | MIT; individual backend services and their terms are independent of rclone's source license. |
+
+### Networking and data infrastructure cautions
+
+- PostgreSQL is a relational database with specific MVCC, WAL, planner, and extension behavior; do not assume every SQL database has identical semantics.
+- etcd is designed for coordination and strongly consistent metadata workloads, not arbitrary high-volume blob storage.
+- Messaging systems differ in persistence, ordering scope, replay, consumer semantics, and operational model. Validate the exact server/client versions and failure guarantees.
+- Proxies and service meshes add latency and operational complexity. Introduce them to solve measured requirements, not as default decoration.
+- Backup software does not prove the application can restore. Test decryption, metadata, permissions, object completeness, and application-level consistency.
+- Repository licenses do not grant rights to hosted services, trademarks, logos, bundled assets, or unrelated dependencies. Verify the exact revision and all notices before reuse.
