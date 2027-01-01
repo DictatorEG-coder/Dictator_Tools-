@@ -30,3 +30,8 @@ Convert research into an original spec: user problem, principles, component inve
 Create a matrix across OS builds, scaling, themes, localization, accessibility, and app versions. Add screenshot/interaction tests, feature detection, graceful fallback, version gates, and recovery for upstream changes.
 
 For every reference record canonical URL, maintainer/license, last release/commit, supported platform, observed feature, source inspected, transferable/non-transferable principle, risks, DUCS mapping, review date, and revisit trigger.
+
+
+## Motion research in shipped products
+
+When examining a reference app, record motion states and interaction timing in addition to static layouts: navigation transitions, menu opening, hover/focus feedback, drag/drop, loading, progress, and dismissal. Distinguish platform-native motion from product-specific behavior. Recreate interaction principles with original assets and code, respect license boundaries, and verify reduced-motion behavior and performance rather than copying animations blindly.
