@@ -405,3 +405,18 @@ Animation runtime selection must consider platform, asset licensing, authoring w
 - A digital twin is not automatically safe for control. Separate monitoring from actuation and require independent safety engineering for physical systems.
 - Differential privacy is a formal guarantee with explicit assumptions and privacy-budget accounting; merely adding random noise is not sufficient.
 - Audio libraries, codecs, plugin formats, and patents can have independent obligations. Review the exact build configuration and distribution jurisdiction.
+
+
+## Ledger, learning, and industrial control references
+
+| Repository / resource | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [beancount/beancount](https://github.com/beancount/beancount) | Double-entry accounting model, transaction validation, reporting, and reproducible ledger data | /double-entry-ledger-domain-modeling, /ledger-balancing-and-invariant-enforcement, /financial-period-close-and-audit-trails | GPL-2.0-only. Study architecture and formats; do not copy or link code into differently licensed products without compatibility review. |
+| [Open edX](https://github.com/openedx) | LMS and course-authoring platform architecture, content delivery, learner workflows, and integrations | /learning-platform-domain-and-course-modeling, /learning-content-authoring-and-packaging, /lms-integration-and-lti-security | Mixed licensing across repositories: core platform generally AGPLv3; APIs and developer tools may be Apache-2.0. Inspect each repository's license independently. |
+| [eclipse-milo/milo](https://github.com/eclipse-milo/milo) | OPC UA client/server stack, industrial data modeling, secure communication, and integration testing | /industrial-protocol-and-gateway-design, /industrial-telemetry-and-historian-systems, /ot-identity-and-remote-access-security | EPL-2.0 at repository/project level; verify file headers and third-party dependencies. |
+
+### Ledger, learning, and OT cautions
+
+- Ledger examples are architectural references, not accounting, tax, banking, or investment advice. Preserve immutable history and independent reconciliation.
+- Open edX is a multi-repository project with differing licenses; never assume the whole organization shares one license. Hosting and maintenance costs remain separate from software licensing.
+- Industrial control work is safety-critical. Prefer passive monitoring, offline simulation, approved change windows, and qualified site operators. Do not experiment on live equipment.
