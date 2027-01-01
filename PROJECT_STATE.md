@@ -10,12 +10,12 @@ Last updated: 2027-01-01.
 - Indexed command aliases: **953**, with **953 unique** and zero duplicate aliases in the audited index.
 - Existing Agent Skill directories: **101**, now extended by the portable `dictator-tools` entry skill on the publication branch.
 
-## New publication package (branch: feature/portable-agent-skill-mit)
+## New publication package (published in PR #4)
 - Added a portable entry skill at `.agents/skills/dictator-tools/SKILL.md` for direct installation and sharing.
 - Added the repository-wide MIT License and documented fork/modify/redistribute permissions.
 - Added `docs/QUICK-START-SHARE.md` with one-command Skills CLI installation, manual installation guidance, and fork workflow.
 - Added `CONTRIBUTING.md` and updated README/catalog/license references.
-- Pull request [#4](https://github.com/DictatorEG-coder/Dictator_Tools-/pull/4) is open against `main`; it is not yet merged.
+- Pull request [#4](https://github.com/DictatorEG-coder/Dictator_Tools-/pull/4) is merged into `main` (squash commit `7440b839ad5880f8d02a9d1a87347c8ae9fc9861`).
 
 ## Included work
 - DUCS master system, command index, domain command packs, specialist playbooks, motion/animation playbook, and license-aware open-source intelligence catalog.
@@ -34,7 +34,7 @@ Last updated: 2027-01-01.
 
 ## Verification status
 - Previous 101-skill release candidate passed Markdown link validation and Agent Skill metadata validation in GitHub Actions.
-- The new 102-skill candidate also passed both checks in [workflow run #13](https://github.com/DictatorEG-coder/Dictator_Tools-/actions/runs/53202097152).
+- The new 102-skill candidate passed both checks in [workflow run #13](https://github.com/DictatorEG-coder/Dictator_Tools-/actions/runs/53202097152); post-merge workflow run [#16](https://github.com/DictatorEG-coder/Dictator_Tools-/actions/runs/53202343698) was triggered on the squash commit.
 - DUCS index audit found 953 unique aliases and no duplicates; all 39 aliases in commands 76–78 are indexed.
 - Pull request [#4 workflow run #13](https://github.com/DictatorEG-coder/Dictator_Tools-/actions/runs/53202097152) passed both relative Markdown link validation and Agent Skill metadata validation.
 - Host-specific skill installation/discovery and external tool smoke tests have not been run.
