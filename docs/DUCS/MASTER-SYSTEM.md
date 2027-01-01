@@ -308,3 +308,9 @@ Motion is a first-class part of product engineering wherever it improves compreh
 
 - Use command 53 with .agents/skills/ducs-document-platform-engineer/SKILL.md for structured document models, rich-text editing, collaboration, import/export, PDF, annotations, sharing, and accessibility.
 - Preserve semantic structure, undo/redo, autosave, recovery, format fidelity, fonts, and user permissions. Report lossy conversion and test large, RTL, and embedded-asset documents.
+
+
+## Cross-platform motion playbook
+
+- Use docs/DUCS/MOTION-PLAYBOOK.md as the practical runtime-selection and quality reference alongside command 40. It maps Motion, Lottie, Rive runtimes, Android, iOS, Windows/Fluent, Godot, and Blender to appropriate use cases and licensing boundaries.
+- Do not assume the Rive editor/export product or every animation asset is free merely because official runtimes are MIT. Lottie runtime code and authored animation assets have separate licenses. Prefer native APIs where the target platform provides them.
