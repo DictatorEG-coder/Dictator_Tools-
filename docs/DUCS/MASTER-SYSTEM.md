@@ -282,3 +282,29 @@ Motion is a first-class part of product engineering wherever it improves compreh
 
 - Use command 48 with .agents/skills/ducs-data-engineering-architect/SKILL.md for pipelines, streaming, warehouses/lakehouses, quality, lineage, instrumentation, analytics, experimentation, privacy, retention, and cost.
 - Define metric contracts and data freshness. Do not infer business outcomes from incomplete ingestion, unvalidated tracking, biased experiments, or undocumented metric definitions.
+
+
+## Embedded, IoT, and edge engineering
+
+- Use command 49 with .agents/skills/ducs-embedded-edge-engineer/SKILL.md for RTOS, firmware, drivers, device identity, MQTT, edge inference, signed updates, power, sensors, HIL testing, and fleet management.
+- Validate exact board revisions, timing, power, memory, secure boot, update recovery, and hardware-in-loop behavior. Simulation or emulator success is not hardware certification.
+
+## Real-time communication and collaboration
+
+- Use command 50 with .agents/skills/ducs-realtime-collaboration-engineer/SKILL.md for WebRTC, media QoE, presence, messaging, collaborative editing, event replay, room management, and cross-platform clients.
+- Model packet loss, jitter, NAT, reconnects, mobile lifecycle, duplicate delivery, offline merges, authorization, and recording consent. Measure real network conditions.
+
+## Geospatial and location systems
+
+- Use command 51 with .agents/skills/ducs-geospatial-engineer/SKILL.md for coordinate systems, maps, tiles, geocoding, routing, spatial queries, GPS, offline maps, and location-aware UX.
+- Preserve CRS/units/precision, attribute data sources, enforce provider terms, and treat precise location as sensitive. Provide accessible non-map alternatives and test offline behavior.
+
+## Identity and access architecture
+
+- Use command 52 with .agents/skills/ducs-identity-access-engineer/SKILL.md for OAuth/OIDC, passkeys, MFA, recovery, authorization policy, service identity, session/device lifecycle, and tenant isolation.
+- Enforce authorization on the server for every resource. Validate issuer/audience/state/nonce, use short-lived scoped credentials, and plan secure account recovery and migration.
+
+## Document and content-format platforms
+
+- Use command 53 with .agents/skills/ducs-document-platform-engineer/SKILL.md for structured document models, rich-text editing, collaboration, import/export, PDF, annotations, sharing, and accessibility.
+- Preserve semantic structure, undo/redo, autosave, recovery, format fidelity, fonts, and user permissions. Report lossy conversion and test large, RTL, and embedded-asset documents.
