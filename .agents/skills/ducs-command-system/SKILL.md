@@ -13,7 +13,7 @@ Read the relevant files in `docs/DUCS/`:
 - `README.md` for navigation and policy.
 - `MASTER-SYSTEM.md` for global operating rules.
 - `COMMAND-INDEX.md` to resolve aliases.
-- The relevant file under `commands/` for the complete prompt, including `13-interface-patterns.md`, `14-production-product-engineering.md`, and `15-software-engineering-excellence.md` for software engineering and verification; `16-design-intelligence-native-experience.md` for design research, DESIGN.md, Fluent/native desktop UX, motion, visual critique, and visual regression; `17-realtime-3d-game-art-pipeline.md` for Blender, game art, procedural geometry, VFX, creative tools, and rendering tiers; `18-mobile-platform-engineering.md` for Android/iOS architecture, lifecycle, permissions, offline-first, and mobile releases; `19-media-audio-video-engineering.md` for playback, streaming, transcoding, audio, and media diagnosis; `20-generative-ui-and-ondevice-ai.md` for schema-driven generative UI, local models, and agent permission boundaries; `21-data-and-distributed-systems.md` for data architecture, PostgreSQL, messaging, consistency, and recovery; `22-security-and-privacy-engineering.md` for defensive security and privacy; `23-web-cloud-and-sre-engineering.md` for web platforms, cloud delivery, and SRE; `24-real-world-interface-reference-lab.md` for research into shipped desktop apps, Windows mods, and media-player/file-manager UX. Use `OPEN-SOURCE-INTELLIGENCE.md` as a curated research map, not as a source to copy blindly.
+- The relevant file under `commands/` for the complete prompt, including `13-interface-patterns.md`, `14-production-product-engineering.md`, and `15-software-engineering-excellence.md` for software engineering and verification; `16-design-intelligence-native-experience.md` for design research, DESIGN.md, Fluent/native desktop UX, motion, visual critique, and visual regression; `17-realtime-3d-game-art-pipeline.md` for Blender, game art, procedural geometry, VFX, creative tools, and rendering tiers; `18-mobile-platform-engineering.md` for Android/iOS architecture, lifecycle, permissions, offline-first, and mobile releases; `19-media-audio-video-engineering.md` for playback, streaming, transcoding, audio, and media diagnosis; `20-generative-ui-and-ondevice-ai.md` for schema-driven generative UI, local models, and agent permission boundaries; `21-data-and-distributed-systems.md` for data architecture, PostgreSQL, messaging, consistency, and recovery; `22-security-and-privacy-engineering.md` for defensive security and privacy; `23-web-cloud-and-sre-engineering.md` for web platforms, cloud delivery, and SRE; `24-real-world-interface-reference-lab.md` for research into shipped desktop apps, Windows mods, and media-player/file-manager UX; `25-creative-production-interface-lab.md` for design, painting, image, video/audio, streaming, and creative-document workflows; `26-productivity-and-knowledge-workspaces.md` for notes, task/project tools, calendars, collaboration, search, and offline sync. Use `OPEN-SOURCE-INTELLIGENCE.md` as a curated research map, not as a source to copy blindly.
 - `COMMAND-CHAINS.md` for workflows and command generation.
 
 ## Specialized skills
@@ -50,6 +50,8 @@ When the task matches a focused domain, load its dedicated skill if available:
 - Security and privacy: .agents/skills/ducs-security-privacy-engineer/SKILL.md
 - Web, cloud, and SRE: .agents/skills/ducs-web-cloud-sre-engineer/SKILL.md
 - Real-world interface research: .agents/skills/ducs-real-world-interface-researcher/SKILL.md
+- Creative production systems: .agents/skills/ducs-creative-production-systems-engineer/SKILL.md
+- Productivity and knowledge systems: .agents/skills/ducs-productivity-knowledge-engineer/SKILL.md
 
 Load only the skills needed for the task; do not consume context by loading every skill into every request.
 
@@ -92,3 +94,8 @@ State what changed, what was tested, what passed or failed, what remains unverif
 ## Data, security, web, and real-product UI routing
 
 Use command 21 with the data/distributed systems architect for schemas, PostgreSQL, queues, consistency, search, and recovery. Use command 22 with the security/privacy engineer for defensive application security, API authorization, privacy, secrets, and supply chain. Use command 23 with the web/cloud/SRE engineer for rendering, web performance, PWA, IaC, deployment, and reliability. Use command 24 with the real-world interface researcher to study actual Windows shell mods, Fluent apps, media players, file managers, and utilities; record source/license/version and turn findings into an original interface spec. Do not treat screenshots or popularity as proof of quality.
+
+
+## Creative production and productivity routing
+
+Use command 25 with the creative production systems engineer for design tools, vector/raster editing, painting, timelines, audio, streaming, creative documents, plugins, and exports. Use command 26 with the productivity/knowledge engineer for notes, structured editors, tasks, calendars, collaboration, search, offline sync, and data portability. Inspect actual product workflows and licenses; keep durable document state separate from transient UI state; verify undo/redo, recovery, export, permissions, and accessibility.
