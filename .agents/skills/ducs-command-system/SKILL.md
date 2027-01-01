@@ -145,3 +145,14 @@ Motion is a first-class product quality concern, not decoration: select the plat
 - Command 48: load .agents/skills/ducs-data-engineering-architect/SKILL.md for pipelines, streaming, warehouses, lineage, analytics, experimentation, and data governance.
 
 Use only the relevant commands and specialists. Do not introduce heavyweight infrastructure or paid services without a demonstrated need; measure operational cost and preserve portability.
+
+
+## Embedded, real-time, geospatial, identity, and document routing
+
+- Command 49: load .agents/skills/ducs-embedded-edge-engineer/SKILL.md for firmware, RTOS, IoT, sensors, secure updates, and edge fleets.
+- Command 50: load .agents/skills/ducs-realtime-collaboration-engineer/SKILL.md for WebRTC, realtime media, presence, messaging, collaborative state, and network recovery.
+- Command 51: load .agents/skills/ducs-geospatial-engineer/SKILL.md for maps, coordinate systems, geocoding, routing, spatial data, location privacy, and offline maps.
+- Command 52: load .agents/skills/ducs-identity-access-engineer/SKILL.md for OAuth/OIDC, passkeys, MFA, authorization, account recovery, and identity lifecycle.
+- Command 53: load .agents/skills/ducs-document-platform-engineer/SKILL.md for document models, rich-text editors, collaboration, PDF, import/export, and sharing.
+
+Select specialists by actual platform and data sensitivity. Hardware, identity, location, media recording, and document-sharing work require explicit threat, privacy, lifecycle, and recovery reviews.
