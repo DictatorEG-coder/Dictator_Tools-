@@ -33,6 +33,7 @@ DUCS is a reusable prompt-command library. Slash names such as `/analyze` are li
 - [Testing & Quality Engineering](commands/11-testing-quality-engineering.md)
 - [Product Design & Typography System](commands/12-design-system.md)
 - [Interface Patterns & Product Experience](commands/13-interface-patterns.md) — focused commands for buttons, toggles, confirmation, tabs, loading, uploads, menus, search, sliders, forms, notifications, websites, dashboards, mobile apps, and product-wide polish.
+- [Production Interfaces & AI Engineering](commands/14-production-product-engineering.md) — production-grade tables, charts, media, files, scheduling, permissions, offline sync, AI chat/agents/evaluation, API contracts, observability, migrations, and releases.
 - Agent skills under [ .agents/skills ](../../.agents/skills/) provide reusable focused workflows for compatible coding agents.
 
 ## Universal lifecycle
