@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.10.0  
+**Version:** 1.11.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
@@ -87,3 +87,11 @@ DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does 
 - [Compiler and Programming Language Engineering](commands/32-compiler-and-programming-language-engineering.md) — language semantics, parsing, IR, type systems, ownership, optimization, code generation, runtimes, and conformance.
 - [Operating Systems and Runtime Engineering](commands/33-operating-systems-and-runtime-engineering.md) — kernels, scheduling, memory, filesystems, drivers, ABI/IPC, boot, services, sandboxing, and diagnostics.
 - [Build Systems, Package Management, and Toolchains](commands/34-build-systems-package-management-and-toolchains.md) — reproducible builds, dependency resolution, caching, cross-compilation, registries, SBOM, provenance, CI, and release integrity.
+
+
+## Networking, databases, storage, and distributed systems
+
+- [Networking and Protocol Engineering](commands/35-networking-and-protocol-engineering.md) — transport, HTTP APIs, realtime protocols, DNS, TLS, gateways, diagnostics, performance, and resilience.
+- [Database Internals and Storage Engine Engineering](commands/36-database-internals-and-storage-engines.md) — query planning, indexes, transactions, WAL, migrations, replication, sharding, security, and restore drills.
+- [Storage, Filesystems, and Data Lifecycle Engineering](commands/37-storage-filesystems-and-data-lifecycle.md) — object storage, filesystem portability, resumable transfers, sync, backup, encryption, and data integrity.
+- [Distributed Systems and Consistency Engineering](commands/38-distributed-systems-and-consistency-engineering.md) — consensus, event delivery, idempotency, sagas, clocks, multi-region, queues, SLOs, and chaos testing.
