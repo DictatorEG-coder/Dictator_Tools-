@@ -429,3 +429,19 @@ Motion is a first-class part of product engineering wherever it improves compreh
 
 - Use command 75 with .agents/skills/ducs-industrial-control-engineer/SKILL.md for OT architecture, PLC/SCADA, industrial protocols, operator interfaces, safety, remote access, and incident response.
 - Default to passive/read-only assessment. Never scan or modify live control systems without explicit written authorization, site coordination, a safe window, and qualified safety oversight.
+
+
+## Commerce platforms and order systems
+
+- Use command 76 with .agents/skills/ducs-commerce-platform-engineer/SKILL.md for catalog, pricing, cart, checkout, inventory reservation, fulfillment, marketplaces, returns, and storefront reliability.
+- Use exact monetary arithmetic, explicit order states, atomic inventory reservations, idempotent provider events, and independent reconciliation. Run tests against sandboxes only; do not initiate real charges or shipments.
+
+## Notification and messaging delivery
+
+- Use command 77 with .agents/skills/ducs-notification-platform-engineer/SKILL.md for email, push, SMS, in-app delivery, preference/consent, durable queues, provider failover, and observability.
+- Respect opt-outs and quiet hours, verify provider webhooks, protect tokens and recipient data, and use fake transports/sandboxes for tests.
+
+## API, SDK, and developer experience
+
+- Use command 78 with .agents/skills/ducs-api-sdk-engineer/SKILL.md for API resource models, OpenAPI contracts, versioning, auth scopes, pagination, webhooks, SDK generation, and developer portals.
+- Keep contracts and runtime aligned; enforce object-level authorization and make retries safe with idempotency keys and bounded backoff.
