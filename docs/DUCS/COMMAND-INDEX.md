@@ -394,3 +394,38 @@ These are conversational shortcuts interpreted by the agent, not executable shel
 | `/universal-search-experience` | Universal search experience | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#universal-search-experience) |
 | `/import-export-portability` | Import/export and data portability | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#import-export-portability) |
 | `/productivity-accessibility` | Productivity accessibility | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#productivity-accessibility) |
+
+
+## Gameplay systems and runtime engineering
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/ecs-gameplay-architecture` | ECS gameplay architecture | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#ecs-gameplay-architecture) |
+| `/deterministic-simulation` | Deterministic simulation | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#deterministic-simulation) |
+| `/multiplayer-netcode` | Multiplayer netcode | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#multiplayer-netcode) |
+| `/rollback-networking` | Rollback networking | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#rollback-networking) |
+| `/physics-collision-systems` | Physics and collision systems | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#physics-collision-systems) |
+| `/gameplay-ability-systems` | Gameplay ability systems | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#gameplay-ability-systems) |
+| `/game-ai-behavior` | Game AI behavior architecture | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#game-ai-behavior) |
+| `/navigation-world-partitioning` | Navigation and world partitioning | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#navigation-world-partitioning) |
+| `/save-replay-architecture` | Save and replay architecture | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#save-replay-architecture) |
+| `/gameplay-profiling-budgets` | Gameplay profiling and budgets | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#gameplay-profiling-budgets) |
+| `/gameplay-anti-cheat` | Gameplay anti-cheat architecture | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#gameplay-anti-cheat) |
+| `/game-modding-sandbox` | Safe game modding and sandboxing | [27-gameplay-systems-and-runtime-engineering.md](commands/27-gameplay-systems-and-runtime-engineering.md#game-modding-sandbox) |
+
+## CAD, geometry, and engineering visualization
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/parametric-cad-architecture` | Parametric CAD architecture | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#parametric-cad-architecture) |
+| `/sketch-constraint-solver` | Sketch constraint solver | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#sketch-constraint-solver) |
+| `/geometry-kernel-brep` | Geometry kernels and B-rep | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#geometry-kernel-brep) |
+| `/cad-assembly-model` | CAD assembly modeling | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#cad-assembly-model) |
+| `/technical-drawing-dimensioning` | Technical drawings and dimensioning | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#technical-drawing-dimensioning) |
+| `/engineering-simulation-workbench` | Engineering simulation workbench | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#engineering-simulation-workbench) |
+| `/cad-interoperability` | CAD interoperability | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#cad-interoperability) |
+| `/precision-viewport-interaction` | Precision viewport interaction | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#precision-viewport-interaction) |
+| `/large-model-performance` | Large model performance | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#large-model-performance) |
+| `/bim-ifc-engineering` | BIM and IFC engineering | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#bim-ifc-engineering) |
+| `/cad-validation-tolerances` | CAD validation and tolerances | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#cad-validation-tolerances) |
+| `/product-configurator-3d` | 3D product configurator | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#product-configurator-3d) |
