@@ -26,9 +26,15 @@ When the task matches a focused domain, load its dedicated skill if available:
 - Model/context/token budget: .agents/skills/ducs-model-budget-router/SKILL.md
 - Product design and typography: .agents/skills/ducs-design-director/SKILL.md
 - Architecture and performance: .agents/skills/ducs-architecture-performance/SKILL.md
+- Production product engineering: .agents/skills/ducs-production-product-engineer/SKILL.md
+- Agentic AI engineering: .agents/skills/ducs-agentic-ai-engineer/SKILL.md
 - Supply chain and observability: .agents/skills/ducs-supply-chain-observability/SKILL.md
 
 Load only the skills needed for the task; do not consume context by loading every skill into every request.
+
+## Focused production skills
+
+Load `.agents/skills/ducs-production-product-engineer/SKILL.md` for complete product features and `.agents/skills/ducs-agentic-ai-engineer/SKILL.md` for LLM, retrieval, and tool-using agent systems. Combine them with the narrow command prompts when useful; do not load unrelated skills.
 
 ## Production product and AI engineering
 
