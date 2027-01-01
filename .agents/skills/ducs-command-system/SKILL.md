@@ -183,3 +183,14 @@ Keep platform privileges, public API contracts, media licensing, experiment targ
 - Command 63: load .agents/skills/ducs-developer-documentation-engineer/SKILL.md for developer docs, API references, ADRs, runbooks, tutorials, docs CI, and localization.
 
 Financial side effects, payment-data handling, offline authorization, notification consent, production incidents, and public documentation changes require appropriate explicit review and approval.
+
+
+## Performance, modernization, browser, plugin, and content routing
+
+- Command 64: load .agents/skills/ducs-performance-optimization-engineer/SKILL.md for profiling, performance budgets, GPU/memory/network, and regression analysis.
+- Command 65: load .agents/skills/ducs-modernization-migration-engineer/SKILL.md for legacy assessment, compatibility, staged migration, reconciliation, and rollback.
+- Command 66: load .agents/skills/ducs-browser-extension-engineer/SKILL.md for extension manifests, permissions, content scripts, lifecycle, CSP, and cross-browser testing.
+- Command 67: load .agents/skills/ducs-plugin-platform-engineer/SKILL.md for plugin SDKs, capability security, sandboxing, signing, marketplaces, and lifecycle.
+- Command 68: load .agents/skills/ducs-content-platform-engineer/SKILL.md for CMS architecture, editorial workflows, digital assets, localization, publishing, and retention.
+
+Use measured evidence for performance claims; treat extensions/plugins as untrusted; keep migrations reversible; and enforce content licensing and publication permissions.
