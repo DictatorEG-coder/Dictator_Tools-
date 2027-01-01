@@ -1,9 +1,9 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.6.0  
+**Version:** 1.7.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
-**Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, testing, and delivery.
+**Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, testing, and delivery.
 
 DUCS is a reusable prompt-command library. Slash names such as `/analyze` are library aliases, not native commands built into Claude, ChatGPT, Codex, or another agent. To use one, copy its complete prompt into the target agent. The DUCS skill can help an agent route and apply commands when the skill has been installed or loaded.
 
@@ -30,6 +30,8 @@ DUCS is a reusable prompt-command library. Slash names such as `/analyze` are li
 - [Security and Privacy Engineering](commands/22-security-and-privacy-engineering.md)
 - [Web, Cloud and SRE Engineering](commands/23-web-cloud-and-sre-engineering.md)
 - [Real-World Interface Reference Lab](commands/24-real-world-interface-reference-lab.md)
+- [Creative Production Interface Lab](commands/25-creative-production-interface-lab.md)
+- [Productivity and Knowledge Workspaces](commands/26-productivity-and-knowledge-workspaces.md)
 - [Performance, Documentation & Release](commands/07-performance-release.md)
 - [Command Generator & Chains](COMMAND-CHAINS.md)
 - [Specialist Operations](commands/08-specialist-operations.md) — security testing, code review, token safety, model routing, and design leadership.
