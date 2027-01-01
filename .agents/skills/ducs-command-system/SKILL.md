@@ -13,7 +13,7 @@ Read the relevant files in `docs/DUCS/`:
 - `README.md` for navigation and policy.
 - `MASTER-SYSTEM.md` for global operating rules.
 - `COMMAND-INDEX.md` to resolve aliases.
-- The relevant file under `commands/` for the complete prompt, including `13-interface-patterns.md`, `14-production-product-engineering.md`, and `15-software-engineering-excellence.md` for software engineering and verification; `16-design-intelligence-native-experience.md` for design research, DESIGN.md, Fluent/native desktop UX, motion, visual critique, and visual regression; `17-realtime-3d-game-art-pipeline.md` for Blender, game art, procedural geometry, VFX, creative tools, and rendering tiers; `18-mobile-platform-engineering.md` for Android/iOS architecture, lifecycle, permissions, offline-first, and mobile releases; `19-media-audio-video-engineering.md` for playback, streaming, transcoding, audio, and media diagnosis; `20-generative-ui-and-ondevice-ai.md` for schema-driven generative UI, local models, and agent permission boundaries. Use `OPEN-SOURCE-INTELLIGENCE.md` as a curated research map, not as a source to copy blindly.
+- The relevant file under `commands/` for the complete prompt, including `13-interface-patterns.md`, `14-production-product-engineering.md`, and `15-software-engineering-excellence.md` for software engineering and verification; `16-design-intelligence-native-experience.md` for design research, DESIGN.md, Fluent/native desktop UX, motion, visual critique, and visual regression; `17-realtime-3d-game-art-pipeline.md` for Blender, game art, procedural geometry, VFX, creative tools, and rendering tiers; `18-mobile-platform-engineering.md` for Android/iOS architecture, lifecycle, permissions, offline-first, and mobile releases; `19-media-audio-video-engineering.md` for playback, streaming, transcoding, audio, and media diagnosis; `20-generative-ui-and-ondevice-ai.md` for schema-driven generative UI, local models, and agent permission boundaries; `21-data-and-distributed-systems.md` for data architecture, PostgreSQL, messaging, consistency, and recovery; `22-security-and-privacy-engineering.md` for defensive security and privacy; `23-web-cloud-and-sre-engineering.md` for web platforms, cloud delivery, and SRE; `24-real-world-interface-reference-lab.md` for research into shipped desktop apps, Windows mods, and media-player/file-manager UX. Use `OPEN-SOURCE-INTELLIGENCE.md` as a curated research map, not as a source to copy blindly.
 - `COMMAND-CHAINS.md` for workflows and command generation.
 
 ## Specialized skills
@@ -46,6 +46,10 @@ When the task matches a focused domain, load its dedicated skill if available:
 - Mobile platform architecture: .agents/skills/ducs-mobile-platform-architect/SKILL.md
 - Media systems: .agents/skills/ducs-media-systems-engineer/SKILL.md
 - Generative UI/on-device AI: .agents/skills/ducs-generative-ui-ai-runtime/SKILL.md
+- Data and distributed systems: .agents/skills/ducs-data-distributed-systems-architect/SKILL.md
+- Security and privacy: .agents/skills/ducs-security-privacy-engineer/SKILL.md
+- Web, cloud, and SRE: .agents/skills/ducs-web-cloud-sre-engineer/SKILL.md
+- Real-world interface research: .agents/skills/ducs-real-world-interface-researcher/SKILL.md
 
 Load only the skills needed for the task; do not consume context by loading every skill into every request.
 
