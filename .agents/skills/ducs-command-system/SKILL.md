@@ -194,3 +194,13 @@ Financial side effects, payment-data handling, offline authorization, notificati
 - Command 68: load .agents/skills/ducs-content-platform-engineer/SKILL.md for CMS architecture, editorial workflows, digital assets, localization, publishing, and retention.
 
 Use measured evidence for performance claims; treat extensions/plugins as untrusted; keep migrations reversible; and enforce content licensing and publication permissions.
+
+
+## Spatial computing, digital twins, audio, and privacy routing
+
+- Command 69: load .agents/skills/ducs-spatial-xr-engineer/SKILL.md for OpenXR/WebXR, tracking, spatial anchors, comfort, immersive UI, and device validation.
+- Command 70: load .agents/skills/ducs-digital-twin-engineer/SKILL.md for telemetry, 3D/CAD/BIM alignment, simulation, state estimation, and safe operational workflows.
+- Command 71: load .agents/skills/ducs-audio-dsp-engineer/SKILL.md for DSP, synthesis, effects, spatial audio, MIDI, recording, and interactive sound.
+- Command 72: load .agents/skills/ducs-privacy-engineering-specialist/SKILL.md for data mapping, minimization, consent, retention, portability, differential privacy, and privacy incidents.
+
+XR camera/room data and audio capture are sensitive. Digital-twin actuation can affect physical systems and must remain read-only unless separately authorized and safety-reviewed. Privacy controls must reflect actual data flows and must not be presented as legal certification.
