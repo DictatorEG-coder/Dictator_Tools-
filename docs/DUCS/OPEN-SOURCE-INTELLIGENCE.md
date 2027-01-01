@@ -85,3 +85,27 @@ For every candidate repository:
 - Prefer standards, official platform guidance, documented APIs, and maintained projects over trend-chasing.
 - Never force a repository's framework into a project that already has a suitable stack.
 - Distinguish reference research from implementation, and implementation from tested behavior.
+
+## Mobile applications, local-first products, and media
+
+| Repository | What to study | DUCS application |
+|---|---|---|
+| [fluttergems/awesome-open-source-flutter-apps](https://github.com/fluttergems/awesome-open-source-flutter-apps) | Cross-category real Flutter applications; discover product patterns by domain | Research index for mobile feature references |
+| [atj393/automatist-android](https://github.com/atj393/automatist-android) | Compose app structure, local automation, CI, unit tests, Android permissions, local/on-device AI | /android-platform-architecture, /android-lifecycle-resilience |
+| [memex-lab/memex](https://github.com/memex-lab/memex) | Local-first mobile AI, SQLite/Drift, multi-agent organization, privacy boundaries | /local-first-ai-data, /ondevice-ai-architecture |
+| [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | Typed generative UI protocol, native renderers, streaming, schema-enforced component boundaries | /generative-ui-architecture, /agent-ui-schema |
+| [immich-app/immich](https://github.com/immich-app/immich) | Large media library, mobile upload, metadata, asset identity, server/mobile boundaries | /media-library-management, /media-architecture |
+| [ente-io/ente](https://github.com/ente-io/ente) | Privacy-oriented media storage, encryption, sync and cross-platform clients | /local-first-ai-data, /media-security-and-rights |
+| [google/ExoPlayer](https://github.com/google/ExoPlayer) | Historical Android media playback implementation and API concepts; check current AndroidX Media3 migration guidance before new work | /video-player-engineering, /media-transport-diagnostics |
+| [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT) | On-device inference runtime and hardware acceleration | /ondevice-ai-architecture, /model-runtime-lifecycle |
+| [pytorch/executorch](https://github.com/pytorch/executorch) | Edge/mobile model execution and backend integration | /ondevice-ai-architecture |
+| [coil-kt/coil](https://github.com/coil-kt/coil) | Kotlin image loading, caching, lifecycle and Compose integration | /mobile-media-pipeline |
+| [Kotlin/kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines) | Structured concurrency, cancellation, dispatchers, flow and testing | /android-platform-architecture |
+
+### Mobile and AI reference cautions
+
+- The Flutter app list is a discovery directory, not a quality certification. Inspect each selected project's current maintenance, architecture, tests, and license.
+- ExoPlayer's repository is retained as a historical reference; for current Android implementations, verify the maintained AndroidX Media3 documentation and migration path.
+- Local inference is hardware-dependent. Benchmark actual target devices, model sizes, quantization, memory, thermal limits, and runtime delegates.
+- A2UI-style generative interfaces should be treated as typed data rendered by trusted native components, not as model-supplied executable code.
+- Local-first claims must be verified by inspecting network traffic and data flows; a README statement alone is not proof of privacy.
