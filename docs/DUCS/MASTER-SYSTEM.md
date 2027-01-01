@@ -366,3 +366,29 @@ Motion is a first-class part of product engineering wherever it improves compreh
 
 - Use command 63 with .agents/skills/ducs-developer-documentation-engineer/SKILL.md for information architecture, quickstarts, API docs, ADRs, runbooks, tutorials, docs CI, localization, and quality feedback.
 - Validate snippets and commands against supported versions. Keep documentation synchronized with releases and clearly label unverified assumptions.
+
+
+## Performance profiling and optimization
+
+- Use command 64 with .agents/skills/ducs-performance-optimization-engineer/SKILL.md for budgets, profiling, frontend/mobile/database/network/GPU, memory, concurrency, energy, and regression gates.
+- Measure representative workloads before optimizing. Preserve correctness, accessibility, maintainability, and security; report before/after evidence and platform limits.
+
+## Software modernization and migration
+
+- Use command 65 with .agents/skills/ducs-modernization-migration-engineer/SKILL.md for legacy assessment, incremental decomposition, schema/API migrations, runtime upgrades, vendor exits, compatibility, and rollback.
+- Prefer reversible staged migration over rewrite-by-default. Use expand-contract, reconciliation, consumer inventories, and explicit rollback feasibility.
+
+## Browser extension and web platform engineering
+
+- Use command 66 with .agents/skills/ducs-browser-extension-engineer/SKILL.md for browser extension architecture, permission minimization, content-script isolation, service-worker lifecycle, storage, CSP, and cross-browser tests.
+- Treat web pages and messages as untrusted. Request minimal permissions, avoid remote executable code, and test revocation, suspension, and store requirements.
+
+## Plugin SDK and extensibility platforms
+
+- Use command 67 with .agents/skills/ducs-plugin-platform-engineer/SKILL.md for plugin APIs, capabilities, sandboxing, signing, marketplaces, lifecycle, compatibility, and resource governance.
+- Treat plugins as untrusted code. Isolate execution, verify publisher/artifact integrity, scope permissions, and contain resource/failure impact.
+
+## Content management and publishing platforms
+
+- Use command 68 with .agents/skills/ducs-content-platform-engineer/SKILL.md for content models, headless CMS, editorial approval, assets, localization, scheduled publishing, search, SEO, and retention.
+- Protect drafts/previews, preserve asset attribution and licenses, and make scheduled publishing idempotent and timezone-aware.
