@@ -1,9 +1,9 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.3.0  
+**Version:** 1.4.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
-**Scope:** Software, games, graphics, AI, data, infrastructure, security, design, testing, and delivery.
+**Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, testing, and delivery.
 
 DUCS is a reusable prompt-command library. Slash names such as `/analyze` are library aliases, not native commands built into Claude, ChatGPT, Codex, or another agent. To use one, copy its complete prompt into the target agent. The DUCS skill can help an agent route and apply commands when the skill has been installed or loaded.
 
@@ -34,7 +34,7 @@ DUCS is a reusable prompt-command library. Slash names such as `/analyze` are li
 - [Product Design & Typography System](commands/12-design-system.md)
 - [Interface Patterns & Product Experience](commands/13-interface-patterns.md) — focused commands for buttons, toggles, confirmation, tabs, loading, uploads, menus, search, sliders, forms, notifications, websites, dashboards, mobile apps, and product-wide polish.
 - [Production Interfaces & AI Engineering](commands/14-production-product-engineering.md) — production-grade tables, charts, media, files, scheduling, permissions, offline sync, AI chat/agents/evaluation, API contracts, observability, migrations, and releases.
-- [Software Engineering Excellence](commands/15-software-engineering-excellence.md) — principal architecture, senior engineering, deep code review, root-cause debugging, safe refactoring, test strategy/automation/mutation testing, performance, accessibility, frontend/backend quality, mobile releases, bots, reliability, and final product audits.
+- [Software Engineering Excellence](commands/15-software-engineering-excellence.md) — principal architecture, senior engineering, deep code review, root-cause debugging, safe refactoring, test strategy/automation/mutation testing, performance, accessibility, frontend/backend quality, mobile releases, bots, reliability, and final product audits.\n- [Design Intelligence & Native Experience](commands/16-design-intelligence-native-experience.md) — reference extraction, portable DESIGN.md, visual critique, Fluent/Windows-inspired UX, native desktop patterns, microinteractions, visual regression, and design performance.\n- [Real-Time 3D & Game Art Pipeline](commands/17-realtime-3d-game-art-pipeline.md) — Blender production, procedural geometry, character animation, environment art, VFX, game HUD, creative-tool UX, and scalable rendering.\n- [Open-Source Engineering Intelligence](OPEN-SOURCE-INTELLIGENCE.md) — curated repositories across design systems, Windows/desktop, Blender/3D, games, testing, and AI agents, with a research and licensing protocol.
 - Agent skills under [ .agents/skills ](../../.agents/skills/) provide reusable focused workflows for compatible coding agents.
 
 ## Universal lifecycle
