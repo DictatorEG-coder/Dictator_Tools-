@@ -165,3 +165,8 @@ Verify the asset in the actual runtime, at intended camera distance and target q
 Check import warnings, shader compilation, color management, scale, collision, animation,
 LOD popping, texture memory, draw calls, overdraw, frame pacing, accessibility, and fallbacks.
 A Blender viewport render or editor screenshot is not proof of in-game performance.
+
+
+## Animation, rigging, and temporal quality gates
+
+Animation is not limited to character clips: include camera choreography, UI/HUD transitions, interaction feedback, procedural secondary motion, particles, environmental animation, and animation state transitions when they serve gameplay. Define rig/retargeting assumptions, root-motion ownership, blend conditions, deterministic behavior, animation compression, and CPU/GPU budgets. Validate motion at target frame rates and on low-end devices; avoid camera shake or effects that impair accessibility. Use command 40 for rig, timeline, procedural, and animation testing practices.
