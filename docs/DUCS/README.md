@@ -1,9 +1,9 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.5.0  
+**Version:** 1.6.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
-**Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, testing, and delivery.
+**Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, testing, and delivery.
 
 DUCS is a reusable prompt-command library. Slash names such as `/analyze` are library aliases, not native commands built into Claude, ChatGPT, Codex, or another agent. To use one, copy its complete prompt into the target agent. The DUCS skill can help an agent route and apply commands when the skill has been installed or loaded.
 
@@ -19,12 +19,17 @@ DUCS is a reusable prompt-command library. Slash names such as `/analyze` are li
 
 - [Master System](MASTER-SYSTEM.md) — role, global rules, routing, lifecycle, and project-state policy.
 - [Command Index](COMMAND-INDEX.md) — all command aliases, purpose, and links.
+- [Open-Source Intelligence](OPEN-SOURCE-INTELLIGENCE.md) — curated, license-aware references from real applications and engineering projects.
 - [Project & Software Engineering](commands/01-project-software.md)
 - [Games, Graphics & Simulation](commands/02-games-graphics.md)
 - [AI, Data & Storage](commands/03-ai-data-storage.md)
 - [Networking, Cloud & DevOps](commands/04-networking-cloud-devops.md)
 - [Security, Testing & Reliability](commands/05-security-testing-reliability.md)
 - [UI/UX, Accessibility & Product](commands/06-design-product.md)
+- [Data and Distributed Systems](commands/21-data-and-distributed-systems.md)
+- [Security and Privacy Engineering](commands/22-security-and-privacy-engineering.md)
+- [Web, Cloud and SRE Engineering](commands/23-web-cloud-and-sre-engineering.md)
+- [Real-World Interface Reference Lab](commands/24-real-world-interface-reference-lab.md)
 - [Performance, Documentation & Release](commands/07-performance-release.md)
 - [Command Generator & Chains](COMMAND-CHAINS.md)
 - [Specialist Operations](commands/08-specialist-operations.md) — security testing, code review, token safety, model routing, and design leadership.
