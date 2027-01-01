@@ -264,3 +264,26 @@ For every candidate repository:
 - Proxies and service meshes add latency and operational complexity. Introduce them to solve measured requirements, not as default decoration.
 - Backup software does not prove the application can restore. Test decryption, metadata, permissions, object completeness, and application-level consistency.
 - Repository licenses do not grant rights to hosted services, trademarks, logos, bundled assets, or unrelated dependencies. Verify the exact revision and all notices before reuse.
+
+
+## AI/ML, animation, automation, security, and rendering references
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [huggingface/transformers](https://github.com/huggingface/transformers) | Shared model definitions for text, vision, audio, video, training, and inference; architecture and tokenizer integration | /model-serving-architecture, /multimodal-ai-pipelines, /llm-finetuning-and-adapters | Apache-2.0 for the repository; individual model weights, datasets, and hosted assets have separate licenses and use restrictions. |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | High-throughput LLM serving, continuous batching, memory management, and production inference | /inference-performance-engineering, /kv-cache-and-continuous-batching | Apache-2.0; accelerator support and performance depend on exact versions, hardware, and model architecture. |
+| [ollama/ollama](https://github.com/ollama/ollama) | Local model lifecycle, model packaging, local APIs, and developer workflows | /on-device-model-runtime, /model-registry-and-versioning | MIT for the repository; downloaded model licenses and runtime platform requirements remain separate. |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | Declarative UI motion, gestures, springs, layout transitions, scroll-linked effects, and JavaScript animation | /motion-system-architecture, /microinteraction-engineering, /ui-transition-and-layout-animation | MIT. Current project name is Motion (formerly Framer Motion); verify framework/runtime compatibility and versioned documentation. |
+| [google/filament](https://github.com/google/filament) | Real-time physically based rendering, material system, lighting, and cross-platform renderer architecture | /rendering-engine-architecture, /shader-pipeline-and-material-systems, /lighting-shadow-and-global-illumination | Apache-2.0 for the repository; bundled assets and third-party components require separate review. |
+| [microsoft/DirectX-Graphics-Samples](https://github.com/microsoft/DirectX-Graphics-Samples) | Direct3D graphics techniques, resource management, ray tracing, and GPU samples | /gpu-api-and-command-submission, /real-time-rendering-profiling | MIT for the repository; samples target specific Windows/DirectX environments and are not portable abstractions by themselves. |
+| [assimp/assimp](https://github.com/assimp/assimp) | 3D asset import, scene conversion, format interoperability, and asset validation | /scene-graph-and-culling-engineering, /3d-animation-and-camera-choreography | Modified BSD-3-Clause for core library; test models and sample assets may have distinct licenses, including non-open assets. |
+| [temporalio/temporal](https://github.com/temporalio/temporal) | Durable workflow execution, retries, history, timers, and recovery semantics | /workflow-engine-architecture, /workflow-retries-and-idempotency | MIT for the server repository; SDKs and integrations should be checked independently. |
+| [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | Practical defensive application-security guidance mapped to common security standards | /application-threat-modeling, /authentication-session-and-recovery-security, /api-security-and-abuse-resistance | CC BY-SA 4.0; attribute and share adaptations under the same license where required. |
+
+### AI, motion, automation, and security research cautions
+
+- A framework license does not grant rights to model weights, training datasets, fonts, icons, animations, textures, sample scenes, or third-party assets. Audit each artifact and its intended use.
+- Benchmark inference on the target workload and hardware; published throughput figures are not portable guarantees.
+- Motion libraries are runtime-specific. A React/JavaScript library is not a drop-in replacement for native Android, iOS, desktop, or game-engine animation systems.
+- Browser and desktop automation must verify identity, permissions, and resulting state; a successful click is not proof that the intended action completed.
+- OWASP guidance is a starting point, not a substitute for a threat model, code review, or environment-specific validation.
