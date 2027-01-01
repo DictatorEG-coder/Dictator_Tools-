@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.11.0  
+**Version:** 1.12.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
@@ -95,3 +95,12 @@ DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does 
 - [Database Internals and Storage Engine Engineering](commands/36-database-internals-and-storage-engines.md) — query planning, indexes, transactions, WAL, migrations, replication, sharding, security, and restore drills.
 - [Storage, Filesystems, and Data Lifecycle Engineering](commands/37-storage-filesystems-and-data-lifecycle.md) — object storage, filesystem portability, resumable transfers, sync, backup, encryption, and data integrity.
 - [Distributed Systems and Consistency Engineering](commands/38-distributed-systems-and-consistency-engineering.md) — consensus, event delivery, idempotency, sagas, clocks, multi-region, queues, SLOs, and chaos testing.
+
+
+## AI/ML, motion, security, automation, and rendering
+
+- [AI Model Serving and ML Systems](commands/39-ai-model-serving-and-ml-systems.md) — model serving, inference optimization, quantization, KV cache, dataset governance, RAG, embeddings, fine-tuning, multimodal pipelines, on-device runtimes, and evaluation.
+- [Motion, Animation, and Interaction Engineering](commands/40-motion-animation-and-interaction-engineering.md) — motion systems, microinteractions, UI transitions, spring physics, gestures, character rigs, procedural animation, timelines, Lottie/Rive, 3D camera motion, accessibility, and frame pacing.
+- [Defensive Security and Assurance Engineering](commands/41-defensive-security-and-assurance-engineering.md) — trust boundaries, threat modeling, secure code review, fuzzing, identity, authorization, API defense, cryptography, supply chain, privacy, incident response, and secure releases.
+- [Automation, Workflow, and Orchestration Engineering](commands/42-automation-workflow-and-orchestration-engineering.md) — durable workflows, event automation, schedulers, browser/desktop/mobile automation, idempotency, human approvals, secrets, observability, and recovery.
+- [Rendering, GPU, and Visual Runtime Engineering](commands/43-rendering-gpu-and-visual-runtime-engineering.md) — frame graphs, GPU APIs, shaders, memory, lighting, color, streaming, WebGPU, culling, VFX, quality scaling, and image validation.
