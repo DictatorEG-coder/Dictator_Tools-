@@ -52,6 +52,8 @@ When the task matches a focused domain, load its dedicated skill if available:
 - Real-world interface research: .agents/skills/ducs-real-world-interface-researcher/SKILL.md
 - Creative production systems: .agents/skills/ducs-creative-production-systems-engineer/SKILL.md
 - Productivity and knowledge systems: .agents/skills/ducs-productivity-knowledge-engineer/SKILL.md
+- Gameplay runtime systems: .agents/skills/ducs-gameplay-systems-engineer/SKILL.md
+- CAD and geometry engineering: .agents/skills/ducs-cad-geometry-engineer/SKILL.md
 
 Load only the skills needed for the task; do not consume context by loading every skill into every request.
 
@@ -99,3 +101,8 @@ Use command 21 with the data/distributed systems architect for schemas, PostgreS
 ## Creative production and productivity routing
 
 Use command 25 with the creative production systems engineer for design tools, vector/raster editing, painting, timelines, audio, streaming, creative documents, plugins, and exports. Use command 26 with the productivity/knowledge engineer for notes, structured editors, tasks, calendars, collaboration, search, offline sync, and data portability. Inspect actual product workflows and licenses; keep durable document state separate from transient UI state; verify undo/redo, recovery, export, permissions, and accessibility.
+
+
+## Gameplay runtime and CAD routing
+
+Use command 27 with the gameplay systems engineer for simulation architecture, ECS, netcode, physics, gameplay AI, save/replay, runtime profiling, anti-cheat, and safe modding. Use command 28 with the CAD/geometry engineer for parametric history, sketch constraints, exact geometry, assemblies, technical drawings, engineering simulation workflows, format exchange, and BIM/IFC. Keep engine/kernel selection evidence-based; preserve project compatibility and report precision, licensing, and validation limits.
