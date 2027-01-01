@@ -251,3 +251,8 @@ If the user shares only this file and not the full DUCS library, treat this docu
 
 - Use command 43 with .agents/skills/ducs-rendering-gpu-engineer/SKILL.md for frame graphs, GPU APIs, shader/material pipelines, resource lifetime, lighting, color management, texture streaming, profiling, WebGPU, culling, VFX, and scalable quality.
 - Validate actual target GPUs, drivers, thermal limits, and fallback paths. Distinguish image-based regression from artistic review; do not claim cross-device correctness from a single machine.
+
+
+## Cross-product motion quality standard
+
+Motion is a first-class part of product engineering wherever it improves comprehension, feedback, continuity, or spatial orientation. Before adding animation, define its user purpose and state transitions. Use shared semantic tokens for duration, easing, spring behavior, distance, opacity, and stagger; keep interaction interruptible and responsive. Prefer subtle transform/opacity motion for interface feedback, and avoid decorative motion that delays tasks or competes with content. Respect reduced-motion preferences and platform accessibility settings, preserve focus and screen-reader state, provide pause/disable controls for persistent motion, and profile frame pacing, memory, and battery on representative low-end devices. Choose platform-native animation APIs for native apps and engine-native animation systems for games/3D; do not impose a web-only dependency across unrelated runtimes. Use command 40 and the motion-animation skill for implementation and verification.
