@@ -216,6 +216,40 @@ All prompts are written in English. Use the linked document to copy the full ins
 | `/documentation-handoff` | Verified technical documentation | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#documentation-handoff) |
 | `/final-product-audit` | Independent whole-product readiness audit | [Software Engineering Excellence](commands/15-software-engineering-excellence.md#final-product-audit) |
 
+
+## Design intelligence and native product experience
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/design-intelligence` | Distinctive product design direction | [Design Intelligence](commands/16-design-intelligence-native-experience.md#design-intelligence) |
+| `/design-reference-extraction` | Extract transferable principles from references | [Design Intelligence](commands/16-design-intelligence-native-experience.md#design-reference-extraction) |
+| `/design-md` | Portable project design contract | [Design Intelligence](commands/16-design-intelligence-native-experience.md#design-md) |
+| `/visual-critique` | Evidence-based interface critique | [Design Intelligence](commands/16-design-intelligence-native-experience.md#visual-critique) |
+| `/design-system-implementation` | Implement tokens and reusable components | [Design Intelligence](commands/16-design-intelligence-native-experience.md#design-system-implementation) |
+| `/native-desktop-ui` | Native desktop experience | [Design Intelligence](commands/16-design-intelligence-native-experience.md#native-desktop-ui) |
+| `/fluent-windows-experience` | Windows Fluent-inspired product UX | [Design Intelligence](commands/16-design-intelligence-native-experience.md#fluent-windows-experience) |
+| `/microinteraction-system` | Consistent lightweight motion | [Design Intelligence](commands/16-design-intelligence-native-experience.md#microinteraction-system) |
+| `/visual-regression` | Visual regression testing | [Design Intelligence](commands/16-design-intelligence-native-experience.md#visual-regression) |
+| `/design-performance` | UI performance on real devices | [Design Intelligence](commands/16-design-intelligence-native-experience.md#design-performance) |
+| `/design-system-governance` | Design system governance | [Design Intelligence](commands/16-design-intelligence-native-experience.md#design-system-governance) |
+
+## Real-time 3D, game art, and creative tools
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/game-art-direction` | Coherent game visual identity | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#game-art-direction) |
+| `/blender-production-pipeline` | Production Blender-to-engine workflow | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#blender-production-pipeline) |
+| `/procedural-geometry-nodes` | Procedural geometry and node workflows | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#procedural-geometry-nodes) |
+| `/3d-asset-quality` | 3D asset integration audit | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#3d-asset-quality) |
+| `/character-art-animation` | Character modeling, rigging, animation | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#character-art-animation) |
+| `/environment-world-art` | Game environment and world art | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#environment-world-art) |
+| `/realtime-vfx` | Gameplay-readable real-time effects | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#realtime-vfx) |
+| `/game-ui-hud` | In-game HUD and menus | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#game-ui-hud) |
+| `/creative-tool-ux` | Editors, node graphs, timelines, viewports | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#creative-tool-ux) |
+| `/rendering-quality-tiers` | Scalable GPU/device rendering presets | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#rendering-quality-tiers) |
+| `/gameplay-prototype-loop` | Validate mechanics with playable prototypes | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#gameplay-prototype-loop) |
+| `/asset-provenance` | Asset licensing and provenance audit | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#asset-provenance) |
+
 ## Control aliases
 
 These are conversational shortcuts interpreted by the agent, not executable shell commands:
