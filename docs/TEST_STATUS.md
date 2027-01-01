@@ -9,7 +9,7 @@ This repository is a documentation, prompt-library, Agent Skills, and tooling-gu
 
 | Check | Status | Evidence / limitation |
 |---|---|---|
-| Previous publication | Passed | PR [#3](https://github.com/DictatorEG-coder/Dictator_Tools-/pull/3) merged into `main`; merge commit `e29dff663b18bac95405cf142b9e08441f3cc198`. |
+| Publication | Passed | PR [#4](https://github.com/DictatorEG-coder/Dictator_Tools-/pull/4) merged into `main`; squash commit `7440b839ad5880f8d02a9d1a87347c8ae9fc9861`. Earlier baseline PR [#3](https://github.com/DictatorEG-coder/Dictator_Tools-/pull/3) is also merged. |
 | DUCS command index | Passed | 953 aliases; 953 unique; zero duplicate aliases in the audited index. |
 | Commands 76–78 indexing | Passed | All 39 aliases from the three latest domain packs are indexed. |
 | Existing Agent Skill inventory | Passed | 101 original `.agents/skills/*/SKILL.md` directories were present before this branch. |
