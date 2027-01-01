@@ -340,3 +340,29 @@ Motion is a first-class part of product engineering wherever it improves compreh
 
 - Use command 58 with .agents/skills/ducs-release-distribution-engineer/SKILL.md for packaging, signing, update manifests, rollback, release rings, SBOM/provenance, store compliance, and release review.
 - Promote immutable artifacts, verify signed metadata and payloads, test interrupted updates and rollback, and require explicit approval for signing-key, production, or public-release actions.
+
+
+## Offline-first and local-first applications
+
+- Use command 59 with .agents/skills/ducs-offline-first-systems-engineer/SKILL.md for local replicas, offline writes, sync protocols, conflict UX, durable outboxes, encryption, mobile background sync, and multi-device recovery.
+- Define authority and conflict semantics per data type. Test duplicate/reordered events, clock skew, device loss, storage exhaustion, process death, and authorization revocation.
+
+## Notification and messaging platforms
+
+- Use command 60 with .agents/skills/ducs-notification-platform-engineer/SKILL.md for push, email, in-app, real-time delivery, preferences, consent, localization, retries, and observability.
+- Distinguish queued, accepted, delivered, displayed, opened, and read. Respect user preferences and privacy; secure deep links and suppress abusive delivery.
+
+## Commerce, checkout, and subscriptions
+
+- Use command 61 with .agents/skills/ducs-commerce-platform-engineer/SKILL.md for cart/checkout, provider webhooks, subscriptions, entitlements, inventory, fulfillment, refunds, pricing, and reconciliation.
+- Use hosted/tokenized payment flows and minimize payment-data scope. Model state machines, verify webhooks, make operations idempotent, and reconcile provider state. Payment, tax, PCI, and consumer-law obligations require qualified review.
+
+## Observability and incident operations
+
+- Use command 62 with .agents/skills/ducs-incident-operations-engineer/SKILL.md for telemetry, SLOs, alerting, incident command, debugging, capacity, postmortems, and operational readiness.
+- Prioritize containment and user recovery during incidents. Use blameless reviews, measurable corrective actions, privacy-safe diagnostics, and rehearsed disaster recovery.
+
+## Developer documentation and communication
+
+- Use command 63 with .agents/skills/ducs-developer-documentation-engineer/SKILL.md for information architecture, quickstarts, API docs, ADRs, runbooks, tutorials, docs CI, localization, and quality feedback.
+- Validate snippets and commands against supported versions. Keep documentation synchronized with releases and clearly label unverified assumptions.
