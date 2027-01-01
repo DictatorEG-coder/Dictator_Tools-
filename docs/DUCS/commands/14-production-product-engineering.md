@@ -430,3 +430,13 @@ keyboard behavior, localization, and responsive rules. Track adoption and breaki
 - SaaS release: `/api-contract` + `/database-migration` + `/release-engineering` + `/production-readiness`.
 
 Do not load every command for every task. Use the smallest relevant combination.
+
+## Engineering foundations
+
+These prompts reflect current production-engineering practices rather than a single vendor framework:
+- [InfoQ — Software Architecture and Design Trends Report 2026](https://www.infoq.com/articles/architecture-trends-2026/) — agent harnesses, continuous AI evaluation, bounded production workflows, and architecture governance.
+- [IEEE Computer Society — Architecting the AI-First Software Lifecycle](https://www.computer.org/publications/tech-news/trends/engineering-ai-enterprise) — specification-led delivery, cross-functional agents, traceability, and operational controls.
+- [AWS — Secure development practices for agentic AI systems](https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-security/best-practices-dev-practices.html) — threat modeling, prompts as versioned artifacts, secure coding, and least privilege.
+- [Anthropic — 2026 Agentic Coding Trends](https://claude.com/resources/guides/2026-agentic-coding-trends-report/priorities-for-the-year-ahead) — human oversight, agent coordination, and security-first adoption.
+
+Treat these as evolving references. Re-check official guidance and the target platform's current documentation before adopting a tool, API, model, or dependency.
