@@ -74,7 +74,7 @@ Stable event keys, delivery attempts, provider idempotency, and duplicate window
 
 **Required workflow:** inspect the current domain model and integration boundaries; define measurable invariants and acceptance criteria; model lifecycle, failure, authorization, and recovery; implement in small reversible steps; add unit, contract, integration, and failure-path tests; review security, privacy, accessibility, performance, and licensing; report only verified evidence.
 
-## /notification-analytics-and-delivery-observability
+## /notification-delivery-analytics-and-provider-observability
 
 **Goal:** Notification analytics and delivery observability.
 
