@@ -169,3 +169,28 @@ For every candidate repository:
 - Treat stars and showcase screenshots as discovery signals only. Verify maintenance, release cadence, open issues, security advisories, supported platforms, and actual usability.
 - For large creative applications, inspect subsystem boundaries and focused workflows rather than attempting to ingest the entire repository into an agent context.
 - Capture observed behavior separately from inferred internals. Never claim that a screenshot proves a particular architecture.
+
+
+## Gameplay runtime, physics, and simulation
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [bevyengine/bevy](https://github.com/bevyengine/bevy) | Data-oriented ECS, scheduling, modular engine architecture, scenes, and cross-platform runtime | /ecs-gameplay-architecture, /gameplay-profiling-budgets | MIT OR Apache-2.0 for code; example assets may have separate terms. Bevy documents its early-stage status and breaking-change cadence; pin versions and review migration guides. |
+| [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | Multicore rigid-body physics, collision detection, constraints, and performance-oriented simulation | /physics-collision-systems, /gameplay-profiling-budgets | MIT; inspect bundled assets and integrations separately. |
+| [bulletphysics/bullet3](https://github.com/bulletphysics/bullet3) | Collision detection, rigid/soft body dynamics, constraints, vehicles, and robotics-oriented simulation | /physics-collision-systems | zlib for most source; Extras and third-party example directories may have distinct licenses. |
+
+## CAD, geometry kernels, and BIM interoperability
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Parametric feature history, sketch constraints, workbenches, technical drawings, and geometry-kernel integration | /parametric-cad-architecture, /sketch-constraint-solver, /technical-drawing-dimensioning | LGPL-2.1 for the application source; third-party libraries, workbenches, macros, and assets may have separate terms. |
+| [openscad/openscad](https://github.com/openscad/openscad) | Script-driven parametric modeling, constructive solid geometry, reproducible design, and export workflows | /parametric-cad-architecture, /product-configurator-3d | GPL-2.0; review its stated linking exception and bundled library terms before redistribution. |
+| [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | IFC parsing, geometry conversion, semantic building data, validation, and Blender/Bonsai workflows | /bim-ifc-engineering, /cad-interoperability | Mixed LGPL-3.0-or-later and GPL-3.0-or-later components; inspect the exact subproject and distribution path. |
+
+### Game and CAD reference cautions
+
+- Bevy is a useful ECS/runtime reference, not a blanket recommendation to replace a mature engine. Its own documentation warns that features and APIs are still evolving.
+- Physics engines have different solver behavior, licensing boundaries, target hardware assumptions, and integration costs. Benchmark the exact engine version and game workload.
+- FreeCAD's application license does not automatically cover every third-party dependency or workbench. OpenSCAD's source license and linking exception must be read together with bundled library notices.
+- IFC is semantic building data, not merely a mesh format. Preserve relationships, property sets, units, and schema version when transforming models.
+- Do not copy source code, artwork, sample models, fonts, or bundled assets solely because a repository is public. Review exact notices and attribution requirements.
