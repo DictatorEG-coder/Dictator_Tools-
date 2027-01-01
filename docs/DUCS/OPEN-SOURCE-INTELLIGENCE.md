@@ -194,3 +194,31 @@ For every candidate repository:
 - FreeCAD's application license does not automatically cover every third-party dependency or workbench. OpenSCAD's source license and linking exception must be read together with bundled library notices.
 - IFC is semantic building data, not merely a mesh format. Preserve relationships, property sets, units, and schema version when transforming models.
 - Do not copy source code, artwork, sample models, fonts, or bundled assets solely because a repository is public. Review exact notices and attribution requirements.
+
+
+## Scientific simulation and numerical computing references
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | Contact dynamics, articulated systems, model-based control, and reproducible physics simulation | /ode-pde-solver-engineering, /robot-simulation-and-sim-to-real | Apache-2.0; physics assumptions and contact approximations must be validated for each use. |
+| [RobotLocomotion/drake](https://github.com/RobotLocomotion/drake) | Multibody dynamics, optimization, control, planning, and mathematical modeling | /scientific-model-formulation, /robot-kinematics-dynamics, /robot-control-systems | BSD-3-Clause; inspect binary and dependency distribution requirements. |
+| [projectchrono/chrono](https://github.com/projectchrono/chrono) | Multibody dynamics, vehicle simulation, granular materials, and coupled physical systems | /multiphysics-coupling, /scientific-computing-performance | BSD-3-Clause; optional modules and third-party dependencies may carry separate terms. |
+
+## Robotics middleware, simulation, and autonomy references
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [ros2/ros2](https://github.com/ros2/ros2) | ROS 2 distribution structure, build/release conventions, middleware and package ecosystem | /ros2-system-architecture | Apache-2.0 for ROS 2 core packages; verify each package and dependency separately. |
+| [gazebosim/gz-sim](https://github.com/gazebosim/gz-sim) | Robot/world simulation, sensor systems, plugins, SDF, and ROS integration | /robot-simulation-and-sim-to-real, /robot-description-urdf-sdf | Apache-2.0; use modern Gazebo releases, not archived Gazebo Classic tutorials. |
+| [cyberbotics/webots](https://github.com/cyberbotics/webots) | Integrated robot simulation, sensors, controllers, world assets, and educational workflows | /robot-simulation-and-sim-to-real | Apache-2.0; check bundled robot models and assets individually. |
+| [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2) | ROS 2 navigation, behavior trees, costmaps, planners, controllers, and recovery | /autonomous-navigation | Apache-2.0; pin to a ROS distribution-compatible branch. |
+| [moveit/moveit2](https://github.com/moveit/moveit2) | Manipulator planning, planning scenes, kinematics plugins, trajectory execution, and ROS 2 integration | /robot-motion-planning, /robot-kinematics-dynamics | BSD-3-Clause; plugins and robot description packages can have independent licenses. |
+| [PX4/PX4-Autopilot](https://github.com/PX4/PX4-Autopilot) | Flight-control architecture, estimator/control integration, simulation, and hardware abstraction | /robot-control-systems, /robot-safety-engineering | BSD-3-Clause; flight software changes require hardware-specific safety validation. |
+
+### Scientific and robotics reference cautions
+
+- Simulator comparisons are workload-dependent. MuJoCo, Gazebo, and Webots serve different goals; choose by contact dynamics, ROS integration, sensor fidelity, hardware, and reproducibility, not a universal ranking.
+- Gazebo Classic is end-of-life; use current Gazebo (gz-sim) documentation and the release pairing appropriate to the chosen ROS 2 distribution.
+- ROS 2 is an ecosystem of separately versioned packages. A repository-level license does not guarantee every package, model, mesh, or dependency has the same terms.
+- Scientific solver results require verification and validation. Numerical convergence, a low residual, or a visually smooth field does not establish physical truth.
+- Robot simulation must model relevant actuator delays, sensor noise, friction, calibration, and communication faults before sim-to-real claims. Real hardware tests require risk controls and qualified supervision.
