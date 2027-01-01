@@ -429,3 +429,38 @@ These are conversational shortcuts interpreted by the agent, not executable shel
 | `/bim-ifc-engineering` | BIM and IFC engineering | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#bim-ifc-engineering) |
 | `/cad-validation-tolerances` | CAD validation and tolerances | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#cad-validation-tolerances) |
 | `/product-configurator-3d` | 3D product configurator | [28-cad-geometry-and-engineering-visualization.md](commands/28-cad-geometry-and-engineering-visualization.md#product-configurator-3d) |
+
+
+## Scientific computing and numerical simulation
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/scientific-model-formulation` | Scientific model formulation | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#scientific-model-formulation) |
+| `/numerical-method-selection` | Numerical method selection | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#numerical-method-selection) |
+| `/ode-pde-solver-engineering` | ODE/PDE solver engineering | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#ode-pde-solver-engineering) |
+| `/finite-element-method` | Finite element method | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#finite-element-method) |
+| `/computational-fluid-dynamics` | Computational fluid dynamics | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#computational-fluid-dynamics) |
+| `/multiphysics-coupling` | Multiphysics coupling | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#multiphysics-coupling) |
+| `/mesh-generation-and-quality` | Mesh generation and quality | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#mesh-generation-and-quality) |
+| `/scientific-computing-performance` | Scientific computing performance | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#scientific-computing-performance) |
+| `/uncertainty-quantification` | Uncertainty quantification | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#uncertainty-quantification) |
+| `/scientific-data-provenance` | Scientific data provenance | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#scientific-data-provenance) |
+| `/scientific-visualization` | Scientific visualization | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#scientific-visualization) |
+| `/simulation-verification-validation` | Simulation verification and validation | [29-scientific-computing-and-numerical-simulation.md](commands/29-scientific-computing-and-numerical-simulation.md#simulation-verification-validation) |
+
+## Robotics, autonomy, and control systems
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/ros2-system-architecture` | ROS 2 system architecture | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#ros2-system-architecture) |
+| `/robot-description-urdf-sdf` | Robot description: URDF and SDF | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-description-urdf-sdf) |
+| `/robot-kinematics-dynamics` | Robot kinematics and dynamics | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-kinematics-dynamics) |
+| `/robot-motion-planning` | Robot motion planning | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-motion-planning) |
+| `/robot-control-systems` | Robot control systems | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-control-systems) |
+| `/robot-sensor-fusion` | Robot sensor fusion | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-sensor-fusion) |
+| `/robot-perception-pipeline` | Robot perception pipeline | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-perception-pipeline) |
+| `/autonomous-navigation` | Autonomous navigation | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#autonomous-navigation) |
+| `/robot-simulation-and-sim-to-real` | Robot simulation and sim-to-real | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-simulation-and-sim-to-real) |
+| `/robot-hardware-integration` | Robot hardware integration | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-hardware-integration) |
+| `/robot-safety-engineering` | Robot safety engineering | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-safety-engineering) |
+| `/robot-fleet-and-telemetry` | Robot fleet and telemetry | [30-robotics-autonomy-and-control-systems.md](commands/30-robotics-autonomy-and-control-systems.md#robot-fleet-and-telemetry) |
