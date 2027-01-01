@@ -339,3 +339,18 @@ For every candidate repository:
 | [rive-app/rive-android](https://github.com/rive-app/rive-android) | Native Android runtime integration for interactive Rive assets | /lottie-rive-and-vector-animation, /motion-performance-and-frame-pacing | Official runtime is open source under MIT; validate current Android API support and asset export terms independently. |
 
 Animation runtime selection must consider platform, asset licensing, authoring workflow, file size, GPU behavior, accessibility, and maintenance—not just visual output.
+
+
+## Native desktop and media pipeline references
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | Cross-platform desktop/mobile shell, Rust backend, OS WebView, capability permissions, bundling, updater, tray, and native plugins | /native-desktop-architecture, /webview-native-bridge-security, /desktop-auto-update-and-code-signing | Apache-2.0 OR MIT for code; logos/assets and system WebView dependencies have separate terms. Verify the exact Tauri version and plugin compatibility. |
+| [GStreamer/gstreamer](https://github.com/GStreamer/gstreamer) | Modular media pipelines, demux/decode/filter/encode, streaming, plugins, and hardware acceleration integration | /media-pipeline-architecture, /hardware-accelerated-media-pipelines, /adaptive-bitrate-streaming-design | Core and plugin modules have differing license obligations; the repository contains multiple modules/subprojects. Audit the exact enabled plugins and dependencies rather than assuming one license covers every codec. |
+
+### Native desktop and media licensing cautions
+
+- Tauri's code license does not relicense platform WebViews, system runtimes, icons, application assets, or plugin dependencies. Its capability model still requires careful permission configuration.
+- GStreamer plugin availability and license vary by module. Codec patent pools, encoder implementations, and distribution jurisdictions may add obligations beyond source-code licenses.
+- Media containers and codecs are different layers. Confirm target hardware support, profile/level limits, and fallback paths before committing to a delivery format.
+- Signed update infrastructure requires protected signing keys, verified metadata, rollback strategy, and tested recovery; an auto-updater feature alone does not guarantee secure updates.
