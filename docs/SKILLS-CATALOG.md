@@ -137,3 +137,29 @@ The following complete index is generated from the current `.agents/skills/*/SKI
 | [`ducs-storage-lifecycle-engineer`](../.agents/skills/ducs-storage-lifecycle-engineer/SKILL.md) | Storage Lifecycle Engineer |
 | [`ducs-verification-engineer`](../.agents/skills/ducs-verification-engineer/SKILL.md) | Verification Engineer |
 | [`ducs-web-cloud-sre-engineer`](../.agents/skills/ducs-web-cloud-sre-engineer/SKILL.md) | Web Cloud Sre Engineer |
+| [`dictator-accessibility-rtl`](../.agents/skills/dictator-accessibility-rtl/SKILL.md) | Accessibility Rtl |
+| [`dictator-android-hardening`](../.agents/skills/dictator-android-hardening/SKILL.md) | Android Hardening |
+| [`dictator-backend-api-engineering`](../.agents/skills/dictator-backend-api-engineering/SKILL.md) | Backend Api Engineering |
+| [`dictator-data-privacy`](../.agents/skills/dictator-data-privacy/SKILL.md) | Data Privacy |
+| [`dictator-database-engineering`](../.agents/skills/dictator-database-engineering/SKILL.md) | Database Engineering |
+| [`dictator-frontend-engineering`](../.agents/skills/dictator-frontend-engineering/SKILL.md) | Frontend Engineering |
+| [`dictator-godot-game-development`](../.agents/skills/dictator-godot-game-development/SKILL.md) | Godot Game Development |
+| [`dictator-incident-response`](../.agents/skills/dictator-incident-response/SKILL.md) | Incident Response |
+| [`dictator-mobile-test-engineering`](../.agents/skills/dictator-mobile-test-engineering/SKILL.md) | Mobile Test Engineering |
+| [`dictator-project-workflow`](../.agents/skills/dictator-project-workflow/SKILL.md) | Project Workflow |
+| [`dictator-release-engineering`](../.agents/skills/dictator-release-engineering/SKILL.md) | Release Engineering |
+| [`dictator-security-review`](../.agents/skills/dictator-security-review/SKILL.md) | Security Review |
+| [`dictator-skill-router`](../.agents/skills/dictator-skill-router/SKILL.md) | Skill Router |
+| [`dictator-supply-chain-security`](../.agents/skills/dictator-supply-chain-security/SKILL.md) | Supply Chain Security |
+| [`dictator-technical-documentation`](../.agents/skills/dictator-technical-documentation/SKILL.md) | Technical Documentation |
+| [`dictator-tool-adoption`](../.agents/skills/dictator-tool-adoption/SKILL.md) | Tool Adoption |
+| [`dictator-web-testing`](../.agents/skills/dictator-web-testing/SKILL.md) | Web Testing |
+| [`ducs-architecture-performance`](../.agents/skills/ducs-architecture-performance/SKILL.md) | Architecture Performance |
+| [`ducs-authorized-security-testing`](../.agents/skills/ducs-authorized-security-testing/SKILL.md) | Authorized Security Testing |
+| [`ducs-code-reviewer`](../.agents/skills/ducs-code-reviewer/SKILL.md) | Code Reviewer |
+| [`ducs-command-system`](../.agents/skills/ducs-command-system/SKILL.md) | Command System |
+| [`ducs-design-director`](../.agents/skills/ducs-design-director/SKILL.md) | Design Director |
+| [`ducs-model-budget-router`](../.agents/skills/ducs-model-budget-router/SKILL.md) | Model Budget Router |
+| [`ducs-secret-guardian`](../.agents/skills/ducs-secret-guardian/SKILL.md) | Secret Guardian |
+| [`ducs-supply-chain-observability`](../.agents/skills/ducs-supply-chain-observability/SKILL.md) | Supply Chain Observability |
+| [`ducs-test-engineer`](../.agents/skills/ducs-test-engineer/SKILL.md) | Test Engineer |
