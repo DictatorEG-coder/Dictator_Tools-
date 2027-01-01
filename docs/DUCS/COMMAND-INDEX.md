@@ -361,3 +361,36 @@ These are conversational shortcuts interpreted by the agent, not executable shel
 | `/community-mod-analysis` | Community mod analysis | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#community-mod-analysis) |
 | `/reference-to-original-design` | Original design from references | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#reference-to-original-design) |
 | `/ui-compatibility-maintenance` | UI compatibility maintenance | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#ui-compatibility-maintenance) |
+
+## Creative production interface lab
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/design-tool-workbench` | Design tool workbench | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#design-tool-workbench) |
+| `/vector-editor-workflow` | Vector editing workflow | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#vector-editor-workflow) |
+| `/digital-painting-workflow` | Digital painting workflow | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#digital-painting-workflow) |
+| `/raster-photo-workflow` | Raster and RAW photo workflow | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#raster-photo-workflow) |
+| `/timeline-editor-ux` | Video timeline editor UX | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#timeline-editor-ux) |
+| `/audio-workstation-ux` | Audio workstation UX | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#audio-workstation-ux) |
+| `/streaming-scene-composer` | Streaming scene composition | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#streaming-scene-composer) |
+| `/knowledge-workspace-ux` | Knowledge workspace UX | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#knowledge-workspace-ux) |
+| `/whiteboard-diagram-ux` | Whiteboard and diagram UX | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#whiteboard-diagram-ux) |
+| `/creative-document-architecture` | Creative document architecture | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#creative-document-architecture) |
+| `/creative-input-latency` | Creative input latency | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#creative-input-latency) |
+| `/plugin-extension-architecture` | Plugin and extension architecture | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#plugin-extension-architecture) |
+| `/creative-export-pipeline` | Creative export pipeline | [25-creative-production-interface-lab.md](commands/25-creative-production-interface-lab.md#creative-export-pipeline) |
+
+## Productivity and knowledge workspaces
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/productivity-workflow-research` | Productivity workflow research | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#productivity-workflow-research) |
+| `/knowledge-base-architecture` | Knowledge base architecture | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#knowledge-base-architecture) |
+| `/block-editor-engineering` | Structured block editor engineering | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#block-editor-engineering) |
+| `/offline-sync-conflict-design` | Offline sync and conflict design | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#offline-sync-conflict-design) |
+| `/task-and-project-management-ux` | Task and project management UX | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#task-and-project-management-ux) |
+| `/calendar-scheduling-architecture` | Calendar and scheduling architecture | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#calendar-scheduling-architecture) |
+| `/document-collaboration` | Document collaboration and sharing | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#document-collaboration) |
+| `/universal-search-experience` | Universal search experience | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#universal-search-experience) |
+| `/import-export-portability` | Import/export and data portability | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#import-export-portability) |
+| `/productivity-accessibility` | Productivity accessibility | [26-productivity-and-knowledge-workspaces.md](commands/26-productivity-and-knowledge-workspaces.md#productivity-accessibility) |
