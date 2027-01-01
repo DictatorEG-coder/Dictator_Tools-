@@ -42,3 +42,8 @@ Design safe extension points for tools, brushes, effects, file formats, panels, 
 Build predictable export workflows with presets, format validation, color/audio/video profiles, metadata, transparency, resolution, batch queues, progress, cancellation, retries, and output verification. Preserve editable originals; never silently overwrite user work. Include deterministic export tests and explain lossy settings.
 
 Deliver a workflow map, interaction/state matrix, document model, performance budgets, accessibility plan, file-format policy, and representative end-to-end tests.
+
+
+## Motion in creative production tools
+
+Timeline scrubbing, keyframe editing, selection, transform handles, node graphs, canvas zoom/pan, playback, previews, and export status need immediate and predictable feedback. Preserve user control, deterministic playback, frame-accurate scrubbing, undo/redo, and interruption semantics. Separate animation authored by the creator from transient UI transitions. Test high-DPI, large projects, reduced motion, and GPU-constrained devices.
