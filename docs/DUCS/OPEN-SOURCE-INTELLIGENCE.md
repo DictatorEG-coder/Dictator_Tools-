@@ -420,3 +420,19 @@ Animation runtime selection must consider platform, asset licensing, authoring w
 - Ledger examples are architectural references, not accounting, tax, banking, or investment advice. Preserve immutable history and independent reconciliation.
 - Open edX is a multi-repository project with differing licenses; never assume the whole organization shares one license. Hosting and maintenance costs remain separate from software licensing.
 - Industrial control work is safety-critical. Prefer passive monitoring, offline simulation, approved change windows, and qualified site operators. Do not experiment on live equipment.
+
+
+## Commerce, notifications, and API/SDK references
+
+| Repository / resource | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [medusajs/medusa](https://github.com/medusajs/medusa) | Modular commerce domains, workflows, providers, admin, storefront, and integration tests | /commerce-domain-and-catalog-modeling, /commerce-cart-and-checkout-state-machines, /commerce-headless-api-and-channel-integration | Open-core: core MIT, but specific Enterprise Edition packages are proprietary under ENTERPRISE-LICENSE.md. Check exact paths and dependencies before reuse. |
+| [novuhq/novu](https://github.com/novuhq/novu) | Multi-channel notification orchestration, templates, preferences, providers, and delivery workflow | /notification-routing-and-channel-fallback, /notification-queue-and-delivery-orchestration, /notification-provider-adapter-and-failover | Inspect current repository and package-level license notices before adoption; do not assume hosted services, enterprise modules, or all integrations share one license. |
+| [OAI/OpenAPI-Specification](https://github.com/OAI/OpenAPI-Specification) | API description format, schema evolution, reusable components, and contract documentation | /api-contract-first-and-openapi-governance, /api-versioning-and-backward-compatibility | Specification repository is Apache-2.0; generated clients and referenced schemas may carry separate licenses. |
+
+### Commerce, notification, and API cautions
+
+- Medusa's repository states that the core is MIT while designated Enterprise packages require a separate commercial agreement. Never copy or enable those materials based solely on repository visibility. See [LICENSE](https://github.com/medusajs/medusa/blob/develop/LICENSE) and [Enterprise license schedule](https://github.com/medusajs/medusa/blob/develop/ENTERPRISE-LICENSE.md).
+- Payment, tax, shipping, email, SMS, and push providers are external services with separate terms, fees, compliance obligations, and regional availability. A locally passing sandbox test does not prove production delivery or settlement.
+- OpenAPI describes contracts; it does not implement authentication, authorization, rate limits, validation, or privacy controls. Enforce these in the service runtime and test consumer compatibility.
+- Notification delivery statuses are provider-specific. Do not claim a message was read or delivered unless the provider supplies that evidence.
