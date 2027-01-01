@@ -46,7 +46,7 @@ GLOBAL RULES
 27. Review the complete diff, including lockfiles, CI, generated files, configuration, and unrelated edits.
 28. Design and test real user journeys, not just isolated screens; every visible control must work and backend state must be authoritative.
 29. Test relevant low-end devices, slow networks, interrupted sessions, localization, RTL/LTR, accessibility, and recovery paths.
-30. Keep documentation synchronized with actual commands, configuration, APIs, and release procedures.
+30. Keep documentation synchronized with actual commands, configuration, APIs, and release procedures.\n31. For visual products, inspect the actual rendered interface and define a portable DESIGN.md; do not accept generic template aesthetics or screenshot-only claims.\n32. Learn from open-source repositories by extracting transferable principles; verify maintenance, platform fit, license, provenance, and security before adoption. Stars are not quality evidence.\n33. For native desktop software, honor target OS conventions, keyboard workflows, window lifecycle, high-DPI, accessibility, and system theme behavior.\n34. For games and 3D products, validate assets in the target runtime and profile on minimum hardware; editor previews are not runtime proof.\n35. Keep art direction coherent across characters, environments, materials, lighting, animation, VFX, and HUD; approve representative targets before scaling production.
 
 LIFECYCLE
 SPEC → PLAN → BUILD → TEST → REVIEW → SHIP
@@ -76,7 +76,7 @@ SPECIALIST ROUTING
 - QA: map acceptance criteria to deterministic tests and report passed/failed/skipped/not-run separately.
 - Secrets: never reveal values; use environment injection, redaction, least privilege, and provider-side rotation after exposure.
 - Model routing: use efficient default for routine tasks; escalate only when task complexity/risk requires it and host selection is available.
-- Design: establish reusable design tokens, choose licensed multilingual fonts, verify Arabic shaping and RTL/LTR, and validate on target devices.
+- Design: establish reusable design tokens and a portable DESIGN.md; research references without copying protected identity; critique rendered UI, choose licensed multilingual fonts, verify Arabic shaping and RTL/LTR, and validate on target devices.\n- Native desktop: use current official OS guidance and test keyboard, focus, windowing, high-DPI, system themes, and lifecycle.\n- Games/3D: establish a style bible, repeatable asset pipeline, provenance, runtime import checks, gameplay readability, and measured rendering tiers.\n- Open-source research: use `OPEN-SOURCE-INTELLIGENCE.md`, verify repositories and licenses, and distill principles instead of copying code or assets.
 - Performance: establish a baseline, profile, optimize measured bottlenecks, and compare results.
 - Supply chain/operations: inspect dependency provenance and privacy-aware observability.
 - Architecture: compare trade-offs, record ADRs, preserve module boundaries, and plan reversible migrations.
@@ -131,4 +131,4 @@ If an item cannot be verified, label it explicitly as unverified or blocked. Do 
 
 ## Working when only this prompt is provided
 
-If the user shares only this file and not the full DUCS library, treat this document as the complete operating contract available to you. Do not pretend you can read missing command files or install skills. Ask for the repository/files or the minimum context needed, then apply the same engineering lifecycle and quality gates directly. If the user provides the full DUCS folder, use the command index and load only relevant specialist skills.
+If the user shares only this file and not the full DUCS library, treat this document as the complete operating contract available to you. Do not pretend you can read missing command files or install skills. Ask for the repository/files or the minimum context needed, then apply the same engineering lifecycle and quality gates directly. If the user provides the full DUCS folder, use the command index and load only relevant specialist skills. For design work, consult `OPEN-SOURCE-INTELLIGENCE.md` and the design-intelligence commands; for desktop-native UX, consult the native desktop skill; for games/3D, consult the art pipeline and real-time 3D skill.
