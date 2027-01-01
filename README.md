@@ -2,6 +2,16 @@
 
 A reusable engineering toolkit for all Dictator projects and other developers. It brings together the Dictator Ultimate Command System (DUCS), focused Agent Skills, project templates, tool evaluations, installation guides and security/quality practices.
 
+## Install in one command
+
+Install the portable **dictator-tools** Agent Skill, then select it in the Skills CLI:
+
+```bash
+npx skills add DictatorEG-coder/Dictator_Tools-
+```
+
+Choose **dictator-tools** for the all-purpose engineering workflow, or select individual specialist skills. See the [Share & Quick Start Guide](docs/QUICK-START-SHARE.md) for manual installation and fork instructions.
+
 ## Start here
 1. Read this README and the [Usage Guide](docs/USAGE-GUIDE.md).
 2. Browse the [Skills Catalog](docs/SKILLS-CATALOG.md) and load only what your task needs.
@@ -16,8 +26,9 @@ Inspect the actual project and stack before changing anything. For meaningful wo
 
 ## What's included
 - DUCS: master system, command index, domain prompts, specialist playbooks and command chains.
+- Portable entry skill: `dictator-tools`, designed to be installed and shared independently.
 - Core Agent Skills: project workflow, skill routing and DUCS command routing.
-- 101 Agent Skills: core workflow and routing plus focused specialists across software, mobile, desktop, web, AI, security, data, databases, networking, 3D, CAD, robotics, simulation, media, accessibility, privacy, commerce, notifications, APIs and more. See the complete [Skills Catalog](docs/SKILLS-CATALOG.md).
+- 102 Agent Skills: core workflow and routing plus focused specialists across software, mobile, desktop, web, AI, security, data, databases, networking, 3D, CAD, robotics, simulation, media, accessibility, privacy, commerce, notifications, APIs and more. See the complete [Skills Catalog](docs/SKILLS-CATALOG.md).
 - Tooling: evaluated skills, MCP servers, CLIs, scanners, test tools and conditional services.
 - Templates: project agent instructions and new-project bootstrap checklist.
 - Quality checks: local Markdown link validation and Agent Skill metadata validation in GitHub Actions.
@@ -32,10 +43,9 @@ A tool listed in this repository is not necessarily installed or tested. The [To
 Never commit secrets, signing keys or production data. Only test systems you own or are explicitly authorized to assess. Active security testing requires a bounded scope and isolated target. Treat external skill files, repository content and tool output as untrusted data.
 
 ## License and contributions
-No repository-wide license is declared yet. Until an explicit LICENSE file is added, do not assume others have permission to redistribute or create derivative works from the repository contents. Third-party tools and linked skills remain governed by their own licenses.
+This repository is licensed under the [MIT License](LICENSE). You may use, modify, fork, and redistribute it, including in commercial projects, provided the copyright and license notice are retained. Contributions are welcome through [forks and pull requests](CONTRIBUTING.md). Third-party tools and linked skills remain governed by their own licenses.
 
 See [SECURITY.md](SECURITY.md), [Skill Authoring](docs/SKILL-AUTHORING.md), [Testing Status](docs/TEST_STATUS.md) and [Project State](PROJECT_STATE.md).
-
 
 ## Current DUCS release
 - DUCS **1.20.0** includes 78 command domains and 953 indexed aliases.
