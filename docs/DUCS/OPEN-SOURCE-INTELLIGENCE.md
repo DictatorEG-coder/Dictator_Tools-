@@ -328,3 +328,14 @@ For every candidate repository:
 - Map rendering libraries do not grant rights to map data, tiles, styles, fonts, or geocoding services. Preserve attribution and provider terms.
 - Identity providers are infrastructure, not a substitute for application authorization checks or secure account recovery design.
 - Editor frameworks and document formats differ in schema and conversion fidelity. Test round trips with real documents and report unsupported features.
+
+
+### Dedicated animation runtime references
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | After Effects/Bodymovin animation playback across web and mobile-oriented runtimes | /lottie-rive-and-vector-animation, /animation-timeline-and-curve-tools | MIT for the runtime; each exported animation asset, font, and source project has its own rights and license. |
+| [rive-app/rive-runtime](https://github.com/rive-app/rive-runtime) | Interactive vector renderer, artboards, animation state machines, and cross-platform rendering backends | /lottie-rive-and-vector-animation, /procedural-animation-systems | MIT for the C++ runtime. Rive editor/export workflows and account tiers are separate; verify splash-screen/export restrictions before shipping assets. |
+| [rive-app/rive-android](https://github.com/rive-app/rive-android) | Native Android runtime integration for interactive Rive assets | /lottie-rive-and-vector-animation, /motion-performance-and-frame-pacing | Official runtime is open source under MIT; validate current Android API support and asset export terms independently. |
+
+Animation runtime selection must consider platform, asset licensing, authoring workflow, file size, GPU behavior, accessibility, and maintenance—not just visual output.
