@@ -120,3 +120,8 @@ Test representative codecs/containers, malformed and oversized files, low-memory
 slow/interrupted networks, URL expiry, background/foreground transitions, audio focus, subtitles,
 and actual playback output. Measure quality; do not mark playback successful because a button
 responded or a player view opened.
+
+
+## Motion in media experiences
+
+Use animation to clarify playback state, buffering, seeking, captions, audio routing, fullscreen, picture-in-picture, and media-library transitions. Keep controls responsive during transitions, avoid masking playback failures with indefinite spinners, and ensure motion never delays pause/stop or accessibility controls. Respect reduced motion and profile overlays/transitions on low-end hardware; synchronize visual effects to media time only when drift and lifecycle behavior are tested.
