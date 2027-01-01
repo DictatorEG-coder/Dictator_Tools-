@@ -160,6 +160,38 @@ All prompts are written in English. Use the linked document to copy the full ins
 | `/product-polish` | Final product-wide refinement | [Interface Patterns](commands/13-interface-patterns.md#product-polish) |
 | `/motion-budget` | Coherent motion rules and limits | [Interface Patterns](commands/13-interface-patterns.md#motion-budget) |
 
+## Production interfaces, AI systems, and engineering
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/table-design` | Production data tables | [Production Product Engineering](commands/14-production-product-engineering.md#table-design) |
+| `/data-visualization` | Trustworthy charts and analytics | [Production Product Engineering](commands/14-production-product-engineering.md#data-visualization) |
+| `/video-player` | Production media playback | [Production Product Engineering](commands/14-production-product-engineering.md#video-player) |
+| `/rich-text-editor` | Document editing and persistence | [Production Product Engineering](commands/14-production-product-engineering.md#rich-text-editor) |
+| `/ai-chat-interface` | Production AI chat UX | [Production Product Engineering](commands/14-production-product-engineering.md#ai-chat-interface) |
+| `/agent-harness` | Bounded tool-using agent runtime | [Production Product Engineering](commands/14-production-product-engineering.md#agent-harness) |
+| `/ai-evaluation` | AI quality and regression evaluation | [Production Product Engineering](commands/14-production-product-engineering.md#ai-evaluation) |
+| `/file-manager` | File and folder management | [Production Product Engineering](commands/14-production-product-engineering.md#file-manager) |
+| `/media-gallery` | Media libraries and lightboxes | [Production Product Engineering](commands/14-production-product-engineering.md#media-gallery) |
+| `/calendar-scheduler` | Calendar and booking workflows | [Production Product Engineering](commands/14-production-product-engineering.md#calendar-scheduler) |
+| `/navigation-system` | Application navigation architecture | [Production Product Engineering](commands/14-production-product-engineering.md#navigation-system) |
+| `/command-palette` | Keyboard-first action launcher | [Production Product Engineering](commands/14-production-product-engineering.md#command-palette) |
+| `/onboarding-flow` | First-run and guided onboarding | [Production Product Engineering](commands/14-production-product-engineering.md#onboarding-flow) |
+| `/checkout-flow` | Secure purchase and payment UX | [Production Product Engineering](commands/14-production-product-engineering.md#checkout-flow) |
+| `/access-control-ui` | Roles and permissions UI | [Production Product Engineering](commands/14-production-product-engineering.md#access-control-ui) |
+| `/offline-sync-ui` | Offline and synchronization UX | [Production Product Engineering](commands/14-production-product-engineering.md#offline-sync-ui) |
+| `/notification-center` | In-app and push notification center | [Production Product Engineering](commands/14-production-product-engineering.md#notification-center) |
+| `/map-interface` | Location and map experiences | [Production Product Engineering](commands/14-production-product-engineering.md#map-interface) |
+| `/chat-messaging-ui` | Real-time user messaging | [Production Product Engineering](commands/14-production-product-engineering.md#chat-messaging-ui) |
+| `/settings-experience` | Account and product settings | [Production Product Engineering](commands/14-production-product-engineering.md#settings-experience) |
+| `/search-results` | Search results and filters | [Production Product Engineering](commands/14-production-product-engineering.md#search-results) |
+| `/api-contract` | Reliable API contracts | [Production Product Engineering](commands/14-production-product-engineering.md#api-contract) |
+| `/production-readiness` | Production readiness assessment | [Production Product Engineering](commands/14-production-product-engineering.md#production-readiness) |
+| `/observability-design` | Operational observability design | [Production Product Engineering](commands/14-production-product-engineering.md#observability-design) |
+| `/database-migration` | Safe schema and data migrations | [Production Product Engineering](commands/14-production-product-engineering.md#database-migration) |
+| `/release-engineering` | Controlled build and release | [Production Product Engineering](commands/14-production-product-engineering.md#release-engineering) |
+| `/design-system-governance` | Design system at scale | [Production Product Engineering](commands/14-production-product-engineering.md#design-system-governance) |
+
 ## Control aliases
 
 These are conversational shortcuts interpreted by the agent, not executable shell commands:
