@@ -304,3 +304,60 @@ These are conversational shortcuts interpreted by the agent, not executable shel
 - `/no-refactor`: avoid unrelated refactoring.
 - `/preserve`: prioritize existing behavior and visual identity.
 - `/compare`: compare implementation with approved requirements.
+
+## Data and distributed systems
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/data-modeling` | Data modeling and ownership | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#data-modeling) |
+| `/postgresql-engineering` | PostgreSQL production engineering | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#postgresql-engineering) |
+| `/event-driven-systems` | Event-driven architecture | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#event-driven-systems) |
+| `/distributed-consistency` | Distributed consistency | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#distributed-consistency) |
+| `/queue-and-stream-processing` | Queues and stream processing | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#queue-and-stream-processing) |
+| `/search-platform` | Application search architecture | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#search-platform) |
+| `/database-reliability` | Database reliability | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#database-reliability) |
+| `/api-gateway` | API gateway design | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#api-gateway) |
+| `/rate-limiting` | Distributed rate limiting | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#rate-limiting) |
+| `/backup-dr-drills` | Backup and disaster-recovery drills | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#backup-dr-drills) |
+| `/data-pipeline-observability` | Data pipeline observability | [21-data-and-distributed-systems.md](commands/21-data-and-distributed-systems.md#data-pipeline-observability) |
+
+## Security and privacy engineering
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/application-security` | Application security review | [22-security-and-privacy-engineering.md](commands/22-security-and-privacy-engineering.md#application-security) |
+| `/web-api-security` | Web/API security | [22-security-and-privacy-engineering.md](commands/22-security-and-privacy-engineering.md#web-api-security) |
+| `/identity-session-security` | Identity and session security | [22-security-and-privacy-engineering.md](commands/22-security-and-privacy-engineering.md#identity-session-security) |
+| `/secure-file-handling` | Secure file handling | [22-security-and-privacy-engineering.md](commands/22-security-and-privacy-engineering.md#secure-file-handling) |
+| `/privacy-engineering` | Privacy engineering | [22-security-and-privacy-engineering.md](commands/22-security-and-privacy-engineering.md#privacy-engineering) |
+| `/secrets-key-management` | Secrets and key management | [22-security-and-privacy-engineering.md](commands/22-security-and-privacy-engineering.md#secrets-key-management) |
+| `/software-supply-chain` | Software supply-chain security | [22-security-and-privacy-engineering.md](commands/22-security-and-privacy-engineering.md#software-supply-chain) |
+| `/security-regression` | Security regression testing | [22-security-and-privacy-engineering.md](commands/22-security-and-privacy-engineering.md#security-regression) |
+
+## Web, cloud, and SRE engineering
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/web-platform-architecture` | Web platform architecture | [23-web-cloud-and-sre-engineering.md](commands/23-web-cloud-and-sre-engineering.md#web-platform-architecture) |
+| `/modern-frontend-frameworks` | Frontend framework evaluation | [23-web-cloud-and-sre-engineering.md](commands/23-web-cloud-and-sre-engineering.md#modern-frontend-frameworks) |
+| `/server-rendering-streaming` | SSR and streaming | [23-web-cloud-and-sre-engineering.md](commands/23-web-cloud-and-sre-engineering.md#server-rendering-streaming) |
+| `/web-performance-core-vitals` | Web performance and Core Web Vitals | [23-web-cloud-and-sre-engineering.md](commands/23-web-cloud-and-sre-engineering.md#web-performance-core-vitals) |
+| `/pwa-offline-web` | PWA and offline web | [23-web-cloud-and-sre-engineering.md](commands/23-web-cloud-and-sre-engineering.md#pwa-offline-web) |
+| `/cloud-native-deployment` | Cloud-native deployment | [23-web-cloud-and-sre-engineering.md](commands/23-web-cloud-and-sre-engineering.md#cloud-native-deployment) |
+| `/infrastructure-as-code` | Infrastructure as code | [23-web-cloud-and-sre-engineering.md](commands/23-web-cloud-and-sre-engineering.md#infrastructure-as-code) |
+| `/sre-chaos-engineering` | SRE and controlled chaos engineering | [23-web-cloud-and-sre-engineering.md](commands/23-web-cloud-and-sre-engineering.md#sre-chaos-engineering) |
+| `/deployment-strategy` | Safe deployment strategies | [23-web-cloud-and-sre-engineering.md](commands/23-web-cloud-and-sre-engineering.md#deployment-strategy) |
+
+## Real-world interface reference lab
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/real-product-ui-research` | Research shipped product interfaces | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#real-product-ui-research) |
+| `/windows-shell-customization` | Windows shell mods | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#windows-shell-customization) |
+| `/fluent-app-reconstruction` | Fluent/WinUI app analysis | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#fluent-app-reconstruction) |
+| `/media-player-ux` | Media-player UX | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#media-player-ux) |
+| `/file-manager-ux` | File-manager UX | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#file-manager-ux) |
+| `/desktop-utility-ux` | Desktop utility UX | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#desktop-utility-ux) |
+| `/community-mod-analysis` | Community mod analysis | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#community-mod-analysis) |
+| `/reference-to-original-design` | Original design from references | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#reference-to-original-design) |
+| `/ui-compatibility-maintenance` | UI compatibility maintenance | [24-real-world-interface-reference-lab.md](commands/24-real-world-interface-reference-lab.md#ui-compatibility-maintenance) |
