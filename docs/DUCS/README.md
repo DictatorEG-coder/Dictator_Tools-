@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.15.0  
+**Version:** 1.16.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
@@ -134,3 +134,12 @@ DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does 
 - [Audio/Video Codecs, Transcoding, and Streaming](commands/56-audio-video-codecs-transcoding-and-streaming-engineering.md) — media pipelines, codecs, hardware acceleration, HLS/DASH, transcoding, audio, captions, previews, caching, playback, and cost.
 - [Feature Management and Experimentation](commands/57-feature-management-configuration-and-experimentation-engineering.md) — feature flags, remote config, staged rollouts, kill switches, experiments, privacy, audits, and cleanup.
 - [Software Distribution, Release, and Updates](commands/58-software-distribution-release-and-update-engineering.md) — reproducible artifacts, mobile/desktop packaging, signed updates, recovery, release channels, provenance, store readiness, and go/no-go.
+
+
+## Offline-first sync, notifications, commerce, operations, and documentation
+
+- [Offline-First and Local-First Systems](commands/59-offline-first-local-first-and-sync-engineering.md) — local replicas, sync protocols, conflicts, mutation outboxes, optimistic UI, encryption, mobile background sync, offline assets, and recovery.
+- [Notification Delivery and Messaging Platforms](commands/60-notification-delivery-and-messaging-platform-engineering.md) — push tokens, email authentication, consent, localization, deduplication, retries, in-app centers, privacy, chat receipts, and provider fallback.
+- [Commerce, Checkout, Orders, and Subscriptions](commands/61-commerce-checkout-orders-and-subscription-engineering.md) — checkout integrity, payment webhooks, subscriptions, inventory, fulfillment, refunds, pricing, fraud controls, privacy, reconciliation, and accessible checkout.
+- [Observability, Incident Response, and Operations](commands/62-observability-incident-response-and-operational-excellence.md) — signals, SLOs, incident command, production debugging, alerting, postmortems, capacity, dependency resilience, DR drills, and readiness.
+- [Developer Documentation and Technical Communication](commands/63-developer-documentation-and-technical-communication-engineering.md) — docs architecture, quickstarts, API references, ADRs, runbooks, tutorials, versioning, docs CI, diagrams, search, localization, and quality analytics.
