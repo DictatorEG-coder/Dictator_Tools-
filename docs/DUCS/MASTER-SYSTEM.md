@@ -413,3 +413,19 @@ Motion is a first-class part of product engineering wherever it improves compreh
 
 - Use command 72 with .agents/skills/ducs-privacy-engineering-specialist/SKILL.md for data mapping, minimization, consent, retention, export/deletion, privacy-safe analytics, and differential privacy.
 - Pseudonymization is not anonymization. Document data flows and residual risk; do not claim legal compliance without qualified review.
+
+
+## Ledger, accounting, and reconciliation
+
+- Use command 73 with .agents/skills/ducs-ledger-accounting-engineer/SKILL.md for double-entry ledgers, posting invariants, reconciliation, multi-currency, audit trails, and recovery.
+- Treat posted records as immutable; use compensating entries, exact monetary arithmetic, idempotency, and independent reconciliation. Obtain qualified review for regulated financial/accounting obligations.
+
+## Learning platforms and assessment systems
+
+- Use command 74 with .agents/skills/ducs-learning-platform-engineer/SKILL.md for LMS architecture, course/content portability, learner progress, assessment, credentials, LTI, analytics, and accessible learning.
+- Protect learner privacy and fairness. Provide accommodations, transparent assessment workflows, low-bandwidth support, and localized RTL content.
+
+## Industrial control and operational technology
+
+- Use command 75 with .agents/skills/ducs-industrial-control-engineer/SKILL.md for OT architecture, PLC/SCADA, industrial protocols, operator interfaces, safety, remote access, and incident response.
+- Default to passive/read-only assessment. Never scan or modify live control systems without explicit written authorization, site coordination, a safe window, and qualified safety oversight.
