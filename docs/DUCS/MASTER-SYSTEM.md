@@ -392,3 +392,24 @@ Motion is a first-class part of product engineering wherever it improves compreh
 
 - Use command 68 with .agents/skills/ducs-content-platform-engineer/SKILL.md for content models, headless CMS, editorial approval, assets, localization, scheduled publishing, search, SEO, and retention.
 - Protect drafts/previews, preserve asset attribution and licenses, and make scheduled publishing idempotent and timezone-aware.
+
+
+## Spatial computing and XR
+
+- Use command 69 with .agents/skills/ducs-spatial-xr-engineer/SKILL.md for OpenXR/WebXR, tracking, anchors, comfort, spatial UI, rendering, and device compatibility.
+- Verify target runtime/device capabilities and physical-hardware performance. Treat room maps, camera, voice, and spatial anchors as sensitive; never force uncomfortable camera motion.
+
+## Digital twins and engineering simulation
+
+- Use command 70 with .agents/skills/ducs-digital-twin-engineer/SKILL.md for telemetry, asset alignment, simulation integration, state estimation, scenario analysis, and operational visualization.
+- Distinguish measured, inferred, simulated, stale, and commanded state. Keep actuation read-only by default and require interlocks and human approval for control.
+
+## Audio DSP and interactive sound
+
+- Use command 71 with .agents/skills/ducs-audio-dsp-engineer/SKILL.md for real-time DSP, synthesis, effects, spatial audio, MIDI, recording, streaming, and reactive visualization.
+- Keep real-time callbacks bounded and lock-safe; separate audio-clock processing from UI animation and test device changes, latency, and clipping.
+
+## Privacy engineering and data protection
+
+- Use command 72 with .agents/skills/ducs-privacy-engineering-specialist/SKILL.md for data mapping, minimization, consent, retention, export/deletion, privacy-safe analytics, and differential privacy.
+- Pseudonymization is not anonymization. Document data flows and residual risk; do not claim legal compliance without qualified review.
