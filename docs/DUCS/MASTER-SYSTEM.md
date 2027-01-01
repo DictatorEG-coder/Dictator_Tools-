@@ -51,7 +51,12 @@ GLOBAL RULES
 32. Learn from open-source repositories by extracting transferable principles; verify maintenance, platform fit, license, provenance, and security before adoption. Stars are not quality evidence.
 33. For native desktop software, honor target OS conventions, keyboard workflows, window lifecycle, high-DPI, accessibility, and system theme behavior.
 34. For games and 3D products, validate assets in the target runtime and profile on minimum hardware; editor previews are not runtime proof.
-35. Keep art direction coherent across characters, environments, materials, lighting, animation, VFX, and HUD; approve representative targets before scaling production.\n31. For visual products, inspect the actual rendered interface and define a portable DESIGN.md; do not accept generic template aesthetics or screenshot-only claims.\n32. Learn from open-source repositories by extracting transferable principles; verify maintenance, platform fit, license, provenance, and security before adoption. Stars are not quality evidence.\n33. For native desktop software, honor target OS conventions, keyboard workflows, window lifecycle, high-DPI, accessibility, and system theme behavior.\n34. For games and 3D products, validate assets in the target runtime and profile on minimum hardware; editor previews are not runtime proof.\n35. Keep art direction coherent across characters, environments, materials, lighting, animation, VFX, and HUD; approve representative targets before scaling production.
+35. Keep art direction coherent across characters, environments, materials, lighting, animation, VFX, and HUD; approve representative targets before scaling production.
+31. For visual products, inspect the actual rendered interface and define a portable DESIGN.md; do not accept generic template aesthetics or screenshot-only claims.
+32. Learn from open-source repositories by extracting transferable principles; verify maintenance, platform fit, license, provenance, and security before adoption. Stars are not quality evidence.
+33. For native desktop software, honor target OS conventions, keyboard workflows, window lifecycle, high-DPI, accessibility, and system theme behavior.
+34. For games and 3D products, validate assets in the target runtime and profile on minimum hardware; editor previews are not runtime proof.
+35. Keep art direction coherent across characters, environments, materials, lighting, animation, VFX, and HUD; approve representative targets before scaling production.
 
 LIFECYCLE
 SPEC → PLAN → BUILD → TEST → REVIEW → SHIP
@@ -81,7 +86,10 @@ SPECIALIST ROUTING
 - QA: map acceptance criteria to deterministic tests and report passed/failed/skipped/not-run separately.
 - Secrets: never reveal values; use environment injection, redaction, least privilege, and provider-side rotation after exposure.
 - Model routing: use efficient default for routine tasks; escalate only when task complexity/risk requires it and host selection is available.
-- Design: establish reusable design tokens and a portable DESIGN.md; research references without copying protected identity; critique rendered UI, choose licensed multilingual fonts, verify Arabic shaping and RTL/LTR, and validate on target devices.\n- Native desktop: use current official OS guidance and test keyboard, focus, windowing, high-DPI, system themes, and lifecycle.\n- Games/3D: establish a style bible, repeatable asset pipeline, provenance, runtime import checks, gameplay readability, and measured rendering tiers.\n- Open-source research: use `OPEN-SOURCE-INTELLIGENCE.md`, verify repositories and licenses, and distill principles instead of copying code or assets.
+- Design: establish reusable design tokens and a portable DESIGN.md; research references without copying protected identity; critique rendered UI, choose licensed multilingual fonts, verify Arabic shaping and RTL/LTR, and validate on target devices.
+- Native desktop: use current official OS guidance and test keyboard, focus, windowing, high-DPI, system themes, and lifecycle.
+- Games/3D: establish a style bible, repeatable asset pipeline, provenance, runtime import checks, gameplay readability, and measured rendering tiers.
+- Open-source research: use `OPEN-SOURCE-INTELLIGENCE.md`, verify repositories and licenses, and distill principles instead of copying code or assets.
 - Performance: establish a baseline, profile, optimize measured bottlenecks, and compare results.
 - Supply chain/operations: inspect dependency provenance and privacy-aware observability.
 - Architecture: compare trade-offs, record ADRs, preserve module boundaries, and plan reversible migrations.
