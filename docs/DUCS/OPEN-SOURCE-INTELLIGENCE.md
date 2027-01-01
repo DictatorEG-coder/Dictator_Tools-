@@ -109,3 +109,36 @@ For every candidate repository:
 - Local inference is hardware-dependent. Benchmark actual target devices, model sizes, quantization, memory, thermal limits, and runtime delegates.
 - A2UI-style generative interfaces should be treated as typed data rendered by trusted native components, not as model-supplied executable code.
 - Local-first claims must be verified by inspecting network traffic and data flows; a README statement alone is not proof of privacy.
+
+
+## Real Windows customization, media players, and desktop applications
+
+| Project | What to study | DUCS application | Caution |
+|---|---|---|---|
+| [ramensoftware/windhawk](https://github.com/ramensoftware/windhawk) | Community mod framework and source-visible taskbar, Start, Explorer, notification, and animation customizations | /windows-shell-customization, /community-mod-analysis | Mods may hook/inject into processes; verify source, permissions, OS support, and rollback. |
+| [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | Windows shell compatibility and selectable classic/modern behaviors | /windows-shell-customization | Shell modifications are version-sensitive; verify current release compatibility. |
+| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | Focused system utilities, launcher, keyboard workflows, settings and extension patterns | /desktop-utility-ux, /fluent-app-reconstruction | Inspect relevant modules and APIs individually. |
+| [File-New-Project/EarTrumpet](https://github.com/File-New-Project/EarTrumpet) | Per-app audio controls, tray-first UX, device routing | /desktop-utility-ux | Verify current Windows audio APIs and supported builds. |
+| [files-community/Files](https://github.com/files-community/Files) | Modern file-manager navigation, tabs, previews, operations, settings and Fluent patterns | /file-manager-ux, /fluent-app-reconstruction | Inspect current architecture and license before reuse. |
+| [henzfdev/HC-Player](https://github.com/henzfdev/HC-Player) | WinUI media-player UX around mpv: queue, chapters, PiP, settings, metadata | /media-player-ux | GPL-3.0-or-later; check third-party notices. |
+| [showmethecold/mani](https://github.com/showmethecold/mani) | WinUI 3 player interactions, playlists, history, subtitles and audio controls | /media-player-ux | Verify current status, runtime requirements and license. |
+| [mpvnet-player/mpv.net](https://github.com/mpvnet-player/mpv.net) | Mature Windows mpv GUI, keyboard workflows, command palette, config and scripting | /media-player-ux | GPL-2.0; comply with license. |
+| [stanotermans/vlcmediaplayerv2](https://github.com/stanotermans/vlcmediaplayerv2) | Vela Player's VLC-inspired redesign and libVLC-powered cross-platform experience | /media-player-ux, /reference-to-original-design | Verify current status, license and platform support. |
+| [ModernFlyouts-Community/ModernFlyouts](https://github.com/ModernFlyouts-Community/ModernFlyouts) | Replacement system flyout UX and media/volume controls | /desktop-utility-ux | Archived; historical reference only unless a maintained fork is verified. |
+| [ramensoftware/r11-resource-redirect](https://github.com/ramensoftware/r11-resource-redirect) | Resource redirection concepts in Windows visual customization | /windows-shell-customization | Low-level system customization carries update/recovery risks. |
+
+### Proprietary and concept references
+
+- StartAllBack and other closed-source customization products may be studied through public demos/docs/screenshots only. Do not claim source is open or reuse proprietary code/assets.
+- Redesign videos and community concepts may be non-functional prototypes. Label concept-only references and validate interaction behavior independently.
+- Windhawk catalog entries are individual third-party mods, not all first-party code. Review each mod separately.
+
+## Data, security, and cloud engineering references
+
+| Repository | What to study | DUCS application |
+|---|---|---|
+| [postgres/postgres](https://github.com/postgres/postgres) | Database internals, query execution, concurrency and storage | /postgresql-engineering |
+| [juice-shop/juice-shop](https://github.com/juice-shop/juice-shop) | Intentionally vulnerable training app for defensive security education | /application-security, /security-regression |
+| [open-telemetry/opentelemetry-demo](https://github.com/open-telemetry/opentelemetry-demo) | Traces, metrics, logs, service dependencies and observability | /data-pipeline-observability, /sre-chaos-engineering |
+| [temporalio/temporal](https://github.com/temporalio/temporal) | Durable workflows, retries, timers and long-running orchestration | /event-driven-systems |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Container orchestration and operational primitives | /cloud-native-deployment |
