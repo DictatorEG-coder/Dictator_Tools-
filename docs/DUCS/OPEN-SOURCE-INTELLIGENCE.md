@@ -387,3 +387,21 @@ Animation runtime selection must consider platform, asset licensing, authoring w
 - Browser extension APIs and store policies evolve. Pin manifest/browser support and verify permission rules at release time.
 - Plugin sandboxes reduce risk but are not a substitute for capability restriction, patching, resource limits, and security review.
 - CMS platforms do not grant rights to uploaded content, images, fonts, video, or third-party embeds. Preserve provenance and publication permissions.
+
+
+## Spatial computing, digital twins, audio, and privacy references
+
+| Repository / resource | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [KhronosGroup/OpenXR-SDK-Source](https://github.com/KhronosGroup/OpenXR-SDK-Source) | OpenXR loader source, validation layers, samples, and runtime-facing integration | /xr-platform-and-runtime-selection, /xr-testing-and-device-compatibility | Repository reports Apache-2.0; inspect COPYING and per-file SPDX notices, because generated headers, registry, docs, and third-party dependencies may have different terms. |
+| [KhronosGroup/OpenXR-SDK](https://github.com/KhronosGroup/OpenXR-SDK) | Generated headers and loader distribution with fewer build-time dependencies | /xr-platform-and-runtime-selection | Apache-2.0 repository-level license; file-level notices and specification licensing are distinct. The SDK repository is generated/read-mostly; contribute source changes upstream to SDK-Source. |
+| [google/model-viewer](https://github.com/google/model-viewer) | Web 3D model presentation, interaction, and AR handoff | /xr-3d-asset-and-interaction-pipeline, /xr-spatial-ui-and-3d-interface-design | Apache-2.0 package license; review bundled model assets and third-party dependencies separately. |
+| [google/differential-privacy](https://github.com/google/differential-privacy) | Differential privacy primitives, aggregation frameworks, and stochastic testing | /differential-privacy-system-design, /privacy-safe-analytics-and-telemetry | Apache-2.0; privacy guarantees still depend on correct contribution bounds, accounting, composition, and deployment configuration. |
+
+### Spatial, simulation, audio, and privacy cautions
+
+- OpenXR SDK code licenses do not automatically cover the Khronos specification, logos, conformance marks, third-party runtime, or sample assets. Check per-file notices and trademark/adopter requirements. See [Khronos OpenXR licensing guidance](https://github.com/KhronosGroup/OpenXR-SDK/blob/main/COPYING.adoc).
+- XR simulation is not a substitute for testing tracking, thermal behavior, comfort, and frame pacing on representative physical devices.
+- A digital twin is not automatically safe for control. Separate monitoring from actuation and require independent safety engineering for physical systems.
+- Differential privacy is a formal guarantee with explicit assumptions and privacy-budget accounting; merely adding random noise is not sufficient.
+- Audio libraries, codecs, plugin formats, and patents can have independent obligations. Review the exact build configuration and distribution jurisdiction.
