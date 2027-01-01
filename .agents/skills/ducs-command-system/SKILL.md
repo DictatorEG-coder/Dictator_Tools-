@@ -134,3 +134,14 @@ Use command 35 with `.agents/skills/ducs-network-protocol-engineer/SKILL.md` for
 - Command 43: load .agents/skills/ducs-rendering-gpu-engineer/SKILL.md for GPU architecture, shaders, rendering, resource lifetime, visual effects, cross-platform graphics, and image validation.
 
 Motion is a first-class product quality concern, not decoration: select the platform-native animation system where appropriate, define shared tokens and interruption semantics, respect reduced-motion settings, and test frame pacing on target hardware. Do not introduce a web animation dependency into native or game projects without compatibility evidence.
+
+
+## Cloud platform, search, accessibility, verification, and data routing
+
+- Command 44: load .agents/skills/ducs-cloud-native-platform-engineer/SKILL.md for platform engineering, Kubernetes, IaC, containers, progressive delivery, capacity, and DR.
+- Command 45: load .agents/skills/ducs-search-relevance-engineer/SKILL.md for indexing, full-text/hybrid search, ranking, recommendations, relevance, and secure filtering.
+- Command 46: load .agents/skills/ducs-accessibility-localization-engineer/SKILL.md for assistive technology, keyboard/focus, contrast, accessible motion, RTL/bidi, and localization.
+- Command 47: load .agents/skills/ducs-verification-engineer/SKILL.md for contract, visual, mutation, property, E2E, load, chaos, and release verification.
+- Command 48: load .agents/skills/ducs-data-engineering-architect/SKILL.md for pipelines, streaming, warehouses, lineage, analytics, experimentation, and data governance.
+
+Use only the relevant commands and specialists. Do not introduce heavyweight infrastructure or paid services without a demonstrated need; measure operational cost and preserve portability.
