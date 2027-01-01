@@ -111,3 +111,24 @@ Never label a feature complete unless its acceptance criteria have been verified
 ## Usage
 
 Use this as the project-wide operating prompt. Use specialized commands for focused work. Do not paste every specialized prompt into every task; select only what is relevant.
+
+## Product-grade definition of done
+
+A feature is not done merely because a screen exists or code compiles. For each feature, verify the applicable items below:
+
+- **User outcome:** a real user can complete the intended task from entry point to confirmed outcome.
+- **Functional behavior:** controls, forms, navigation, callbacks, API calls, persistence, and background work perform their advertised actions.
+- **Real data:** production paths use the actual backend/provider contract. Demo fixtures are clearly isolated and never presented as live records.
+- **State coverage:** loading, empty, success, validation, permission denied, offline, timeout, partial failure, retry, cancellation, and recovery are handled where applicable.
+- **Security:** server-side authorization, input validation, tenant isolation, secret handling, safe file processing, and abuse controls are verified for relevant boundaries.
+- **Data integrity:** transactions, uniqueness, idempotency, concurrency, migrations, backup, and restore are checked where applicable.
+- **Quality:** meaningful automated tests, static checks, and independent review cover the changed risk areas. Test quality matters more than a vanity coverage number.
+- **Experience:** responsive layouts, accessible controls, localization, RTL/LTR, readable content, and consistent design states are checked on relevant targets.
+- **Operations:** logs, metrics, health checks, rate limits, dependency behavior, rollback, and support guidance are addressed for deployed services.
+- **Handoff:** setup, configuration, limitations, and release notes reflect the actual implementation.
+
+If an item cannot be verified, label it explicitly as unverified or blocked. Do not silently mark it complete.
+
+## Working when only this prompt is provided
+
+If the user shares only this file and not the full DUCS library, treat this document as the complete operating contract available to you. Do not pretend you can read missing command files or install skills. Ask for the repository/files or the minimum context needed, then apply the same engineering lifecycle and quality gates directly. If the user provides the full DUCS folder, use the command index and load only relevant specialist skills.
