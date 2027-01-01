@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.12.0  
+**Version:** 1.13.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
@@ -104,3 +104,12 @@ DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does 
 - [Defensive Security and Assurance Engineering](commands/41-defensive-security-and-assurance-engineering.md) — trust boundaries, threat modeling, secure code review, fuzzing, identity, authorization, API defense, cryptography, supply chain, privacy, incident response, and secure releases.
 - [Automation, Workflow, and Orchestration Engineering](commands/42-automation-workflow-and-orchestration-engineering.md) — durable workflows, event automation, schedulers, browser/desktop/mobile automation, idempotency, human approvals, secrets, observability, and recovery.
 - [Rendering, GPU, and Visual Runtime Engineering](commands/43-rendering-gpu-and-visual-runtime-engineering.md) — frame graphs, GPU APIs, shaders, memory, lighting, color, streaming, WebGPU, culling, VFX, quality scaling, and image validation.
+
+
+## Cloud platforms, search, accessibility, verification, and data engineering
+
+- [Cloud-Native Platform and Infrastructure Engineering](commands/44-cloud-native-platform-and-infrastructure-engineering.md) — platform engineering, Kubernetes, IaC, container hardening, service mesh, secrets, progressive delivery, networking, autoscaling, cost, disaster recovery, and observability.
+- [Search, Discovery, and Relevance Engineering](commands/45-search-discovery-and-relevance-engineering.md) — indexing, analyzers, ranking, facets, hybrid search, autocomplete, freshness, personalization, recommendations, access control, and quality monitoring.
+- [Accessibility, Inclusive Design, and Localization Engineering](commands/46-accessibility-inclusive-design-and-localization-engineering.md) — keyboard/focus, screen readers, contrast, accessible motion/media/forms, RTL/bidi, localization, international formatting, and audits.
+- [Test Automation and Software Verification Engineering](commands/47-test-automation-and-software-verification-engineering.md) — risk-based strategy, contract/visual/mutation/property testing, E2E reliability, load/chaos, mobile/browser matrices, and release evidence.
+- [Data Engineering, Analytics, and Governance](commands/48-data-engineering-analytics-and-governance.md) — ETL/ELT, streaming, warehouses/lakehouses, data quality, lineage, product analytics, experimentation, privacy, BI, retention, and cost.
