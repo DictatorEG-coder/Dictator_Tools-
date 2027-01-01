@@ -142,3 +142,30 @@ For every candidate repository:
 | [open-telemetry/opentelemetry-demo](https://github.com/open-telemetry/opentelemetry-demo) | Traces, metrics, logs, service dependencies and observability | /data-pipeline-observability, /sre-chaos-engineering |
 | [temporalio/temporal](https://github.com/temporalio/temporal) | Durable workflows, retries, timers and long-running orchestration | /event-driven-systems |
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Container orchestration and operational primitives | /cloud-native-deployment |
+
+
+## Creative production and productivity application references
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [penpot/penpot](https://github.com/penpot/penpot) | Browser-based UI design, vector document model, components, prototyping and developer handoff | /design-tool-workbench | MPL-2.0; review source and hosted-service differences. |
+| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | Canvas interaction, hand-drawn diagrams, collaboration and export | /whiteboard-diagram-ux | MIT; inspect current collaboration/security boundaries. |
+| [KDE/krita](https://github.com/KDE/krita) | Painting canvas, brush engines, layers, tablet input and animation | /digital-painting-workflow | GPL-3.0; comply with license for derivative distribution. |
+| [inkscape/inkscape](https://github.com/inkscape/inkscape) | Vector paths, nodes, SVG, snapping and precision tools | /vector-editor-workflow | GPL-2.0-or-later. |
+| [GNOME/gimp](https://github.com/GNOME/gimp) | Raster editing, layers, masks, selections and plugin workflows | /raster-photo-workflow | GPL-3.0; libraries may have separate licenses. |
+| [darktable-org/darktable](https://github.com/darktable-org/darktable) | Non-destructive RAW photo pipeline and color workflow | /raster-photo-workflow | GPL-3.0-or-later. |
+| [KdenLive/KdenLive](https://github.com/KdenLive/KdenLive) | Multitrack timeline, effects, proxies, rendering and project recovery | /timeline-editor-ux | GPL-3.0; verify exact component and dependency terms. |
+| [mltframework/shotcut](https://github.com/mltframework/shotcut) | Video timeline, filters, media handling and export presets | /timeline-editor-ux, /creative-export-pipeline | GPL-3.0; review bundled libraries. |
+| [audacity/audacity](https://github.com/audacity/audacity) | Multitrack audio editing, waveform/spectral views and effects | /audio-workstation-ux | GPL-3.0; plugins may have independent terms. |
+| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | Scene/source graph, mixer, transitions, docks and plugin architecture | /streaming-scene-composer | GPL-2.0-or-later; plugin API compatibility matters. |
+| [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Documents, databases, boards, workspace and collaboration UX | /knowledge-workspace-ux | AGPL-3.0; cloud/service features may differ from community builds. |
+| [laurent22/joplin](https://github.com/laurent22/joplin) | Notebooks, Markdown editing, attachments, sync and encryption UX | /knowledge-workspace-ux, /offline-sync-conflict-design | AGPL-3.0; review plugin and sync boundaries. |
+| [logseq/logseq](https://github.com/logseq/logseq) | Outliner, block references, backlinks, graph and local knowledge workflows | /knowledge-workspace-ux, /block-editor-engineering | AGPL-3.0; verify current project direction and release status. |
+| [jgraph/drawio](https://github.com/jgraph/drawio) | Diagram editor, connectors, shapes, import/export and desktop packaging | /whiteboard-diagram-ux | Apache-2.0; verify repository split and embedded dependencies. |
+
+### Research discipline
+
+- A repository being open source does not mean every hosted feature, plugin, asset, font, or dependency has the same license. Check the exact code and distribution path.
+- Treat stars and showcase screenshots as discovery signals only. Verify maintenance, release cadence, open issues, security advisories, supported platforms, and actual usability.
+- For large creative applications, inspect subsystem boundaries and focused workflows rather than attempting to ingest the entire repository into an agent context.
+- Capture observed behavior separately from inferred internals. Never claim that a screenshot proves a particular architecture.
