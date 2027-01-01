@@ -130,6 +130,36 @@ All prompts are written in English. Use the linked document to copy the full ins
 | /observability | Logs, metrics, traces, and alerts | [Specialist Operations](commands/08-specialist-operations.md#observability) |
 | /incident-response | Safe incident handling | [Specialist Operations](commands/08-specialist-operations.md#incident-response) |
 
+
+## Interface patterns and product experience
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/button-design` | Button system and states | [Interface Patterns](commands/13-interface-patterns.md#button-design) |
+| `/toggle-switch` | Accessible animated toggles | [Interface Patterns](commands/13-interface-patterns.md#toggle-switch) |
+| `/hold-to-confirm` | Safer destructive-action confirmation | [Interface Patterns](commands/13-interface-patterns.md#hold-to-confirm) |
+| `/tabs-navigation` | Tabs and sliding active indicators | [Interface Patterns](commands/13-interface-patterns.md#tabs-navigation) |
+| `/loading-skeleton` | Skeleton and loading transitions | [Interface Patterns](commands/13-interface-patterns.md#loading-skeleton) |
+| `/upload-progress` | Upload and progress feedback | [Interface Patterns](commands/13-interface-patterns.md#upload-progress) |
+| `/dropdown-menu` | Menus and anchored popovers | [Interface Patterns](commands/13-interface-patterns.md#dropdown-menu) |
+| `/expandable-search` | Expandable search interaction | [Interface Patterns](commands/13-interface-patterns.md#expandable-search) |
+| `/slider-control` | Sliders and range controls | [Interface Patterns](commands/13-interface-patterns.md#slider-control) |
+| `/favorite-feedback` | Favorites, likes, and reactions | [Interface Patterns](commands/13-interface-patterns.md#favorite-feedback) |
+| `/form-experience` | Forms and multi-step flows | [Interface Patterns](commands/13-interface-patterns.md#form-experience) |
+| `/microcopy` | UX writing and interface language | [Interface Patterns](commands/13-interface-patterns.md#microcopy) |
+| `/empty-error-states` | Empty, offline, and error states | [Interface Patterns](commands/13-interface-patterns.md#empty-error-states) |
+| `/notification-feedback` | Toasts, alerts, and status badges | [Interface Patterns](commands/13-interface-patterns.md#notification-feedback) |
+| `/card-and-list` | Cards, lists, and tool tiles | [Interface Patterns](commands/13-interface-patterns.md#card-and-list) |
+| `/website-review` | Website launch-readiness audit | [Interface Patterns](commands/13-interface-patterns.md#website-review) |
+| `/landing-page` | Product/service landing pages | [Interface Patterns](commands/13-interface-patterns.md#landing-page) |
+| `/dashboard-design` | Dashboards and admin panels | [Interface Patterns](commands/13-interface-patterns.md#dashboard-design) |
+| `/mobile-app-experience` | Native and cross-platform mobile UX | [Interface Patterns](commands/13-interface-patterns.md#mobile-app-experience) |
+| `/web-app-experience` | Browser-based application UX | [Interface Patterns](commands/13-interface-patterns.md#web-app-experience) |
+| `/design-consistency` | Cross-screen visual consistency | [Interface Patterns](commands/13-interface-patterns.md#design-consistency) |
+| `/interaction-audit` | Audit every interactive control | [Interface Patterns](commands/13-interface-patterns.md#interaction-audit) |
+| `/product-polish` | Final product-wide refinement | [Interface Patterns](commands/13-interface-patterns.md#product-polish) |
+| `/motion-budget` | Coherent motion rules and limits | [Interface Patterns](commands/13-interface-patterns.md#motion-budget) |
+
 ## Control aliases
 
 These are conversational shortcuts interpreted by the agent, not executable shell commands:
