@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.19.0  
+**Version:** 1.20.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
@@ -167,3 +167,10 @@ DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does 
 - [Ledger, Accounting, and Financial Reconciliation Engineering](commands/73-ledger-accounting-and-financial-reconciliation-engineering.md) — immutable double-entry records, posting invariants, reconciliation, multi-currency, audit, and recovery.
 - [Learning Platforms, LMS, and Assessment Engineering](commands/74-learning-platforms-lms-and-assessment-engineering.md) — course delivery, assessments, learner progress, LTI, credentials, localization, and accessible learning.
 - [Industrial Control and Operational Technology Engineering](commands/75-industrial-control-and-operational-technology-engineering.md) — OT segmentation, PLC/SCADA lifecycle, industrial protocols, safety interlocks, HMI, and incident response.
+
+
+## Commerce, notifications, and developer APIs
+
+- [Commerce Catalog, Inventory, and Order Platform Engineering](commands/76-commerce-catalog-inventory-and-order-platform-engineering.md) — catalog, pricing, cart, checkout, inventory, fulfillment, marketplace, returns, and storefront UX.
+- [Notification, Messaging, and Delivery Platform Engineering](commands/77-notification-messaging-and-delivery-platform-engineering.md) — email, push, SMS, in-app delivery, consent, queues, provider failover, and observability.
+- [API, SDK, and Developer Experience Engineering](commands/78-api-sdk-and-developer-experience-engineering.md) — API contracts, versioning, auth scopes, webhooks, SDK generation, and developer portals.
