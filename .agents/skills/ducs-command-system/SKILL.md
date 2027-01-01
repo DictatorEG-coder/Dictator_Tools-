@@ -156,3 +156,8 @@ Use only the relevant commands and specialists. Do not introduce heavyweight inf
 - Command 53: load .agents/skills/ducs-document-platform-engineer/SKILL.md for document models, rich-text editors, collaboration, PDF, import/export, and sharing.
 
 Select specialists by actual platform and data sensitivity. Hardware, identity, location, media recording, and document-sharing work require explicit threat, privacy, lifecycle, and recovery reviews.
+
+
+## Motion playbook routing
+
+For cross-platform animation runtime selection and shared motion standards, read docs/DUCS/MOTION-PLAYBOOK.md together with command 40 and .agents/skills/ducs-motion-animation-engineer/SKILL.md. Choose the target platform's native runtime when available; verify editor/export licensing for authored assets.
