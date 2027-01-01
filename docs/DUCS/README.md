@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.4.0  
+**Version:** 1.5.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, testing, and delivery.
@@ -35,6 +35,9 @@ DUCS is a reusable prompt-command library. Slash names such as `/analyze` are li
 - [Interface Patterns & Product Experience](commands/13-interface-patterns.md) — focused commands for buttons, toggles, confirmation, tabs, loading, uploads, menus, search, sliders, forms, notifications, websites, dashboards, mobile apps, and product-wide polish.
 - [Production Interfaces & AI Engineering](commands/14-production-product-engineering.md) — production-grade tables, charts, media, files, scheduling, permissions, offline sync, AI chat/agents/evaluation, API contracts, observability, migrations, and releases.
 - [Software Engineering Excellence](commands/15-software-engineering-excellence.md) — principal architecture, senior engineering, deep code review, root-cause debugging, safe refactoring, test strategy/automation/mutation testing, performance, accessibility, frontend/backend quality, mobile releases, bots, reliability, and final product audits.\n- [Design Intelligence & Native Experience](commands/16-design-intelligence-native-experience.md) — reference extraction, portable DESIGN.md, visual critique, Fluent/Windows-inspired UX, native desktop patterns, microinteractions, visual regression, and design performance.\n- [Real-Time 3D & Game Art Pipeline](commands/17-realtime-3d-game-art-pipeline.md) — Blender production, procedural geometry, character animation, environment art, VFX, game HUD, creative-tool UX, and scalable rendering.\n- [Open-Source Engineering Intelligence](OPEN-SOURCE-INTELLIGENCE.md) — curated repositories across design systems, Windows/desktop, Blender/3D, games, testing, and AI agents, with a research and licensing protocol.
+- [Mobile Platform Engineering](commands/18-mobile-platform-engineering.md) — Android/iOS architecture, Compose, lifecycle, permissions, offline-first data, media, accessibility, and releases.
+- [Media, Audio & Video Engineering](commands/19-media-audio-video-engineering.md) — players, adaptive streaming, transcoding, audio, real-time media, galleries, diagnostics, and media rights.
+- [Generative UI & On-Device AI](commands/20-generative-ui-and-ondevice-ai.md) — safe agent-generated UI, typed schemas, local models, local-first AI, model lifecycle, agent permissions, and evaluation.
 - Agent skills under [ .agents/skills ](../../.agents/skills/) provide reusable focused workflows for compatible coding agents.
 
 ## Universal lifecycle
