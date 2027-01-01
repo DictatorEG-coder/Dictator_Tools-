@@ -225,3 +225,29 @@ If the user shares only this file and not the full DUCS library, treat this docu
 
 - Use command 38 with `.agents/skills/ducs-distributed-systems-engineer/SKILL.md` for consensus, messaging, idempotency, sagas, clocks, distributed caches, multi-region failover, queues, rate limits, tracing, and chaos engineering.
 - Assume partial failure, duplicate delivery, reordering, and clock drift. Do not claim exactly-once semantics or seamless failover without a precise mechanism and measured evidence. Production chaos experiments require explicit approval.
+
+
+## AI/ML systems engineering
+
+- Use command 39 with .agents/skills/ducs-ai-ml-systems-engineer/SKILL.md for model serving, inference performance, accelerator runtimes, quantization, KV cache, model/data governance, RAG, embeddings, fine-tuning, multimodal and on-device AI, evaluation, and observability.
+- Treat model weights, datasets, prompts, retrieval results, and tool outputs as separate versioned and untrusted inputs. Enforce authorization outside the model; evaluate quality, privacy, latency, cost, and safety on representative workloads.
+
+## Motion and animation engineering
+
+- Use command 40 with .agents/skills/ducs-motion-animation-engineer/SKILL.md for interface motion, microinteractions, transitions, springs, gestures, character animation, procedural motion, timelines, vector animation, 3D camera choreography, and visual regression.
+- Motion must explain state, hierarchy, continuity, or feedback. Define shared motion tokens, interruption behavior, reduced-motion alternatives, accessibility, frame budgets, and low-end-device fallbacks. Test temporal behavior with deterministic clocks and measured frame pacing.
+
+## Defensive security and assurance
+
+- Use command 41 with .agents/skills/ducs-defensive-security-engineer/SKILL.md for threat modeling, secure code review, bounded fuzzing, identity, authorization, API defense, cryptographic review, supply-chain assurance, sandboxing, privacy, incident response, and secure releases.
+- Limit active testing to owned or explicitly authorized targets. Prefer local/staging validation, standard cryptography, least privilege, evidence-led remediation, and regression tests. Never present a partial scan as a clean security audit.
+
+## Automation and orchestration
+
+- Use command 42 with .agents/skills/ducs-automation-orchestration-engineer/SKILL.md for durable workflows, event-driven automation, schedulers, browser/desktop/mobile automation, retries, idempotency, human approvals, connector contracts, and run recovery.
+- Verify target identity and post-action state. Require human approval for destructive, financial, publishing, permission-changing, or externally visible actions. Enforce least privilege, rate limits, loop detection, cancellation, and audit trails.
+
+## Rendering and GPU systems
+
+- Use command 43 with .agents/skills/ducs-rendering-gpu-engineer/SKILL.md for frame graphs, GPU APIs, shader/material pipelines, resource lifetime, lighting, color management, texture streaming, profiling, WebGPU, culling, VFX, and scalable quality.
+- Validate actual target GPUs, drivers, thermal limits, and fallback paths. Distinguish image-based regression from artistic review; do not claim cross-device correctness from a single machine.
