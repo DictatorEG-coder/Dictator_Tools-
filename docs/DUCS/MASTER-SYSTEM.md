@@ -154,3 +154,10 @@ If the user shares only this file and not the full DUCS library, treat this docu
 - For web/cloud delivery, load command 23 and the web/cloud/SRE skill. Measure user journeys, define SLOs, and use staged deployments with explicit rollback criteria.
 - For visual references, load command 24 and the real-world interface researcher skill. Study actual shipped apps, Windows shell mods, media players, file managers, and utilities; record license/version/maintenance and extract principles into an original design. Do not copy protected assets, code, or branding.
 - Treat community mods and third-party themes as untrusted supply-chain inputs. Inspect source and permissions; never execute them merely to view a design.
+
+
+## Creative production and productivity workspaces
+
+- For design, illustration, photo, video/audio, streaming, and creative tooling, load command 25 and the creative production systems engineer skill. Model document state, undo/redo, asset handling, input latency, plugin trust, and export correctness before polishing the canvas UI.
+- For notes, task management, calendars, collaboration, and knowledge systems, load command 26 and the productivity/knowledge engineer skill. Prioritize capture, retrieval, permissions, offline sync, conflict resolution, and portable user data.
+- Research shipped products and inspect their interaction behavior, not just screenshots. Record version, license, platform, maintenance status, and what was actually observed. Reimplement principles with original components and assets.
