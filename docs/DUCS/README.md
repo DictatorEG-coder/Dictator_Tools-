@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.14.1  
+**Version:** 1.15.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
@@ -125,3 +125,12 @@ DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does 
 
 
 - [Motion and Animation Playbook](MOTION-PLAYBOOK.md) — platform-by-platform runtime selection, motion tokens, interface states, accessibility, performance, and verification for web, Android, iOS, Windows, Godot, and Blender.
+
+
+## Native desktop, API contracts, media pipelines, feature management, and releases
+
+- [Native Desktop and OS Integration](commands/54-native-desktop-and-operating-system-integration.md) — windowing, tray/background, deep links, notifications, clipboard, filesystem, secure WebView bridge, installers, updates, and cross-platform compatibility.
+- [API Design, Contracts, and Governance](commands/55-api-design-contracts-and-governance-engineering.md) — REST, GraphQL, gRPC/Protobuf, OpenAPI, versioning, auth, quotas, errors, webhooks, contract tests, and developer experience.
+- [Audio/Video Codecs, Transcoding, and Streaming](commands/56-audio-video-codecs-transcoding-and-streaming-engineering.md) — media pipelines, codecs, hardware acceleration, HLS/DASH, transcoding, audio, captions, previews, caching, playback, and cost.
+- [Feature Management and Experimentation](commands/57-feature-management-configuration-and-experimentation-engineering.md) — feature flags, remote config, staged rollouts, kill switches, experiments, privacy, audits, and cleanup.
+- [Software Distribution, Release, and Updates](commands/58-software-distribution-release-and-update-engineering.md) — reproducible artifacts, mobile/desktop packaging, signed updates, recovery, release channels, provenance, store readiness, and go/no-go.
