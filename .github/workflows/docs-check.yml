@@ -1,0 +1,22 @@
+name: Documentation and skill checks
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  documentation:
+    name: Validate Markdown links and Agent Skills
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Validate relative Markdown links
+        run: python3 .github/scripts/check_markdown_links.py
+      - name: Validate Agent Skill metadata
+        run: python3 .github/scripts/validate_skills.py
