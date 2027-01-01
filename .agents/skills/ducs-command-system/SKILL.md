@@ -204,3 +204,12 @@ Use measured evidence for performance claims; treat extensions/plugins as untrus
 - Command 72: load .agents/skills/ducs-privacy-engineering-specialist/SKILL.md for data mapping, minimization, consent, retention, portability, differential privacy, and privacy incidents.
 
 XR camera/room data and audio capture are sensitive. Digital-twin actuation can affect physical systems and must remain read-only unless separately authorized and safety-reviewed. Privacy controls must reflect actual data flows and must not be presented as legal certification.
+
+
+## Ledger, learning, and industrial control routing
+
+- Command 73: load .agents/skills/ducs-ledger-accounting-engineer/SKILL.md for immutable double-entry accounting, reconciliation, multi-currency, audit, and recovery.
+- Command 74: load .agents/skills/ducs-learning-platform-engineer/SKILL.md for LMS, course content, learner progress, assessments, credentials, LTI, and accessible localization.
+- Command 75: load .agents/skills/ducs-industrial-control-engineer/SKILL.md for OT segmentation, PLC/SCADA, industrial protocols, HMI, safety interlocks, and incident response.
+
+For financial records, require exact arithmetic, idempotency, and auditability. For learning, protect learner privacy and assessment fairness. For OT, default to read-only/passive operations and require written authorization and site safety approval before interacting with live control systems.
