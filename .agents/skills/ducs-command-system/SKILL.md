@@ -13,7 +13,7 @@ Read the relevant files in `docs/DUCS/`:
 - `README.md` for navigation and policy.
 - `MASTER-SYSTEM.md` for global operating rules.
 - `COMMAND-INDEX.md` to resolve aliases.
-- The relevant file under `commands/` for the complete prompt, including `13-interface-patterns.md`, `14-production-product-engineering.md`, and `15-software-engineering-excellence.md` for software engineering and verification; `16-design-intelligence-native-experience.md` for design research, DESIGN.md, Fluent/native desktop UX, motion, visual critique, and visual regression; `17-realtime-3d-game-art-pipeline.md` for Blender, game art, procedural geometry, VFX, creative tools, and rendering tiers. Use `OPEN-SOURCE-INTELLIGENCE.md` as a curated research map, not as a source to copy blindly.
+- The relevant file under `commands/` for the complete prompt, including `13-interface-patterns.md`, `14-production-product-engineering.md`, and `15-software-engineering-excellence.md` for software engineering and verification; `16-design-intelligence-native-experience.md` for design research, DESIGN.md, Fluent/native desktop UX, motion, visual critique, and visual regression; `17-realtime-3d-game-art-pipeline.md` for Blender, game art, procedural geometry, VFX, creative tools, and rendering tiers; `18-mobile-platform-engineering.md` for Android/iOS architecture, lifecycle, permissions, offline-first, and mobile releases; `19-media-audio-video-engineering.md` for playback, streaming, transcoding, audio, and media diagnosis; `20-generative-ui-and-ondevice-ai.md` for schema-driven generative UI, local models, and agent permission boundaries. Use `OPEN-SOURCE-INTELLIGENCE.md` as a curated research map, not as a source to copy blindly.
 - `COMMAND-CHAINS.md` for workflows and command generation.
 
 ## Specialized skills
@@ -39,6 +39,9 @@ When the task matches a focused domain, load its dedicated skill if available:
 - Reliability: .agents/skills/ducs-reliability-engineer/SKILL.md
 - Accessibility: .agents/skills/ducs-accessibility-specialist/SKILL.md
 - Documentation: .agents/skills/ducs-documentation-maintainer/SKILL.md\n- Design intelligence: .agents/skills/ducs-design-intelligence-director/SKILL.md\n- Native desktop UX: .agents/skills/ducs-native-desktop-experience/SKILL.md\n- Real-time 3D/game art: .agents/skills/ducs-realtime-3d-art-director/SKILL.md\n- Creative tools UX: .agents/skills/ducs-creative-tool-ux-engineer/SKILL.md
+- Mobile platform architecture: .agents/skills/ducs-mobile-platform-architect/SKILL.md
+- Media systems: .agents/skills/ducs-media-systems-engineer/SKILL.md
+- Generative UI/on-device AI: .agents/skills/ducs-generative-ui-ai-runtime/SKILL.md
 
 Load only the skills needed for the task; do not consume context by loading every skill into every request.
 
@@ -48,7 +51,7 @@ Load `.agents/skills/ducs-production-product-engineer/SKILL.md` for complete pro
 
 ## Production product and AI engineering
 
-For product surfaces, select the narrowest matching alias from `14-production-product-engineering.md` (for example `/video-player`, `/file-manager`, `/ai-chat-interface`, or `/offline-sync-ui`). For visual direction, load the design intelligence director and select `/design-intelligence`, `/design-reference-extraction`, `/design-md`, or `/visual-critique`; for Windows/desktop work, load the native desktop skill; for Blender/3D/game art, load the real-time 3D skill; for editors and node/timeline tools, load the creative-tool UX skill. For agentic AI work, load `/agent-harness` and `/ai-evaluation` when relevant; enforce application-side permissions, bounded tools, human approval at risk boundaries, and evaluation gates. For release work, use `/production-readiness`, `/observability-design`, `/database-migration`, and `/release-engineering` only as needed. Do not apply every command to every task.
+For product surfaces, select the narrowest matching alias from `14-production-product-engineering.md` (for example `/video-player`, `/file-manager`, `/ai-chat-interface`, or `/offline-sync-ui`). For visual direction, load the design intelligence director and select `/design-intelligence`, `/design-reference-extraction`, `/design-md`, or `/visual-critique`; for Windows/desktop work, load the native desktop skill; for Blender/3D/game art, load the real-time 3D skill; for editors and node/timeline tools, load the creative-tool UX skill; for Android/iOS work, load the mobile platform architect; for media pipelines and playback, load the media systems engineer; for agent-generated UI or local models, load the generative UI/AI runtime skill. For agentic AI work, load `/agent-harness` and `/ai-evaluation` when relevant; enforce application-side permissions, bounded tools, human approval at risk boundaries, and evaluation gates. For release work, use `/production-readiness`, `/observability-design`, `/database-migration`, and `/release-engineering` only as needed. Do not apply every command to every task.
 
 ## Software engineering and verification routing
 
