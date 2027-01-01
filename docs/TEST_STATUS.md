@@ -15,9 +15,9 @@ This repository is a documentation, prompt-library, Agent Skills, and tooling-gu
 | Existing Agent Skill inventory | Passed | 101 original `.agents/skills/*/SKILL.md` directories were present before this branch. |
 | Portable entry skill | Added; CI pending | `.agents/skills/dictator-tools/SKILL.md` added on `feature/portable-agent-skill-mit`; metadata and link checks pending. |
 | MIT License | Added; review pending | Root `LICENSE` added; scope explicitly excludes separately licensed third-party materials. |
-| Share / fork documentation | Added; CI pending | Quick-start and contribution guides added; link validation pending. |
-| Agent Skill metadata | Passed on previous release | Previous 101-skill candidate passed GitHub Actions validation. New skill must pass the current branch run. |
-| Relative Markdown links | Passed on previous release | Previous candidate passed; new README and quick-start links must pass current branch CI. |
+| Share / fork documentation | Passed | README, quick-start, contribution, catalog, and license links passed relative Markdown link validation in [run #13](https://github.com/DictatorEG-coder/Dictator_Tools-/actions/runs/53202097152). |
+| Agent Skill metadata | Passed | Previous 101-skill candidate and new portable skill passed GitHub Actions validation in [run #13](https://github.com/DictatorEG-coder/Dictator_Tools-/actions/runs/53202097152). |
+| Relative Markdown links | Passed | New README and quick-start links passed GitHub Actions validation in [run #13](https://github.com/DictatorEG-coder/Dictator_Tools-/actions/runs/53202097152). |
 | Host-specific installation tests | Not run | No Codex/Claude/Copilot/Cursor workstation installation was performed. |
 | Third-party tool installation/smoke tests | Not run | Tool status remains governed by docs/TOOL-STATUS.md; documentation does not imply installation. |
 | Android/Flutter build | Not applicable | Run in the relevant application repository. |
