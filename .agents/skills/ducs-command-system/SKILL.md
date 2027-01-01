@@ -172,3 +172,14 @@ For cross-platform animation runtime selection and shared motion standards, read
 - Command 58: load .agents/skills/ducs-release-distribution-engineer/SKILL.md for packaging, signing, secure updates, rollback, provenance, and release governance.
 
 Keep platform privileges, public API contracts, media licensing, experiment targeting, and signing keys under explicit review. Do not imply a public release occurred without a confirmed distribution action.
+
+
+## Offline-first, notification, commerce, operations, and documentation routing
+
+- Command 59: load .agents/skills/ducs-offline-first-systems-engineer/SKILL.md for local-first storage, sync, conflicts, offline queues, encryption, and recovery.
+- Command 60: load .agents/skills/ducs-notification-platform-engineer/SKILL.md for push/email/in-app delivery, preferences, consent, localization, and delivery reliability.
+- Command 61: load .agents/skills/ducs-commerce-platform-engineer/SKILL.md for checkout, payment-provider events, subscriptions, inventory, refunds, and reconciliation.
+- Command 62: load .agents/skills/ducs-incident-operations-engineer/SKILL.md for SLOs, incident command, alerting, postmortems, capacity, and operational readiness.
+- Command 63: load .agents/skills/ducs-developer-documentation-engineer/SKILL.md for developer docs, API references, ADRs, runbooks, tutorials, docs CI, and localization.
+
+Financial side effects, payment-data handling, offline authorization, notification consent, production incidents, and public documentation changes require appropriate explicit review and approval.
