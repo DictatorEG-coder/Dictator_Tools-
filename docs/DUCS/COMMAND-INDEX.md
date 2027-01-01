@@ -231,7 +231,6 @@ All prompts are written in English. Use the linked document to copy the full ins
 | `/microinteraction-system` | Consistent lightweight motion | [Design Intelligence](commands/16-design-intelligence-native-experience.md#microinteraction-system) |
 | `/visual-regression` | Visual regression testing | [Design Intelligence](commands/16-design-intelligence-native-experience.md#visual-regression) |
 | `/design-performance` | UI performance on real devices | [Design Intelligence](commands/16-design-intelligence-native-experience.md#design-performance) |
-| `/design-system-governance` | Design system governance | [Design Intelligence](commands/16-design-intelligence-native-experience.md#design-system-governance) |
 
 ## Real-time 3D, game art, and creative tools
 
