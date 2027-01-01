@@ -39,3 +39,8 @@ Threat-model client tampering, speed/time manipulation, impossible movement, eco
 Design a mod API with explicit capabilities, versioned contracts, dependency metadata, load order, compatibility checks, resource quotas, and safe failure isolation. Treat scripts, assets, packages, and community mods as untrusted. Use a real sandbox or process boundary where required; define filesystem/network permissions, signing/trust policy, provenance, rollback, and user consent.
 
 Deliver an architecture decision record, runtime data flow, authority matrix, simulation/network assumptions, performance budgets, compatibility plan, and automated regression scenarios.
+
+
+## Gameplay and runtime motion integration
+
+Treat animation state as part of gameplay state, with clear ownership between simulation and presentation. Define deterministic versus cosmetic motion, root-motion authority, blend transitions, network reconciliation, rollback behavior, and animation event idempotency. Keep camera motion and screen effects configurable, accessibility-aware, and bounded. Profile animation update cost, skinning, particles, and frame pacing; never let visual animation become the source of truth for authoritative gameplay outcomes.
