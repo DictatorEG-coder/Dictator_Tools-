@@ -287,3 +287,23 @@ For every candidate repository:
 - Motion libraries are runtime-specific. A React/JavaScript library is not a drop-in replacement for native Android, iOS, desktop, or game-engine animation systems.
 - Browser and desktop automation must verify identity, permissions, and resulting state; a successful click is not proof that the intended action completed.
 - OWASP guidance is a starting point, not a substitute for a threat model, code review, or environment-specific validation.
+
+
+## Platform, search, accessibility, testing, and data references
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Declarative orchestration, workload controllers, scheduling, APIs, and cluster operations | /kubernetes-workload-engineering, /autoscaling-and-capacity-engineering | Apache-2.0 for Kubernetes repository; add-ons, charts, images, and provider integrations have separate licenses and security lifecycles. |
+| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Vendor-neutral telemetry pipelines, receivers, processors, exporters, and collector operations | /developer-platform-observability, /automation-observability-and-recovery | Apache-2.0; contrib components and exporters may have additional dependencies and operational requirements. |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | Metrics collection, time-series querying, alerting integration, and monitoring architecture | /developer-platform-observability, /search-quality-monitoring | Apache-2.0; evaluate cardinality, retention, and operational capacity before deployment. |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | Typo-tolerant full-text, hybrid search, indexing, and relevance-oriented API design | /search-system-architecture, /full-text-indexing-and-analysis, /search-ranking-and-relevance-tuning | Mixed MIT AND BUSL-1.1 in current repository; inspect exact edition/files and do not assume every enterprise feature is open source. |
+| [typesense/typesense](https://github.com/typesense/typesense) | Typo-tolerant search, facets, filtering, vector search, and serving architecture | /faceted-search-and-filter-design, /search-autocomplete-and-query-suggestions | GPL-3.0; assess copyleft obligations and distribution architecture before adoption. |
+| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | Automated accessibility rules for HTML interfaces and integration into test suites | /accessibility-automation-and-manual-audits, /accessible-design-system-governance | MPL-2.0; automated rules cover only part of accessibility and require manual testing. |
+
+### Platform, search, accessibility, and data research cautions
+
+- Kubernetes adds control-plane, networking, storage, security, and upgrade complexity. Use it only when workload and team operations justify it.
+- OpenTelemetry instrumentation and collector configuration can expose sensitive attributes; apply redaction, sampling, retention, and access controls.
+- Search product editions may mix permissive and source-available licenses. Verify the exact files, feature tier, and deployment use before choosing.
+- Automated accessibility tools cannot evaluate every cognitive, interaction, screen-reader, or usability issue. Pair them with manual testing by people using assistive technologies.
+- Analytics events are product data contracts. Version them, validate them, document consent and identity behavior, and make deletion propagate to downstream systems.
