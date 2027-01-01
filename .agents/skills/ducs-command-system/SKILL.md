@@ -54,6 +54,8 @@ When the task matches a focused domain, load its dedicated skill if available:
 - Productivity and knowledge systems: .agents/skills/ducs-productivity-knowledge-engineer/SKILL.md
 - Gameplay runtime systems: .agents/skills/ducs-gameplay-systems-engineer/SKILL.md
 - CAD and geometry engineering: .agents/skills/ducs-cad-geometry-engineer/SKILL.md
+- Scientific simulation: .agents/skills/ducs-scientific-simulation-engineer/SKILL.md
+- Robotics and autonomy: .agents/skills/ducs-robotics-autonomy-engineer/SKILL.md
 
 Load only the skills needed for the task; do not consume context by loading every skill into every request.
 
@@ -106,3 +108,8 @@ Use command 25 with the creative production systems engineer for design tools, v
 ## Gameplay runtime and CAD routing
 
 Use command 27 with the gameplay systems engineer for simulation architecture, ECS, netcode, physics, gameplay AI, save/replay, runtime profiling, anti-cheat, and safe modding. Use command 28 with the CAD/geometry engineer for parametric history, sketch constraints, exact geometry, assemblies, technical drawings, engineering simulation workflows, format exchange, and BIM/IFC. Keep engine/kernel selection evidence-based; preserve project compatibility and report precision, licensing, and validation limits.
+
+
+## Scientific simulation and robotics routing
+
+Use command 29 with the scientific simulation engineer for numerical methods, FEM/CFD, multiphysics, mesh quality, uncertainty, reproducibility, visualization, and verification/validation. Use command 30 with the robotics autonomy engineer for ROS 2, URDF/SDF, kinematics, planning, control, sensor fusion, perception, navigation, sim-to-real, hardware, safety, and fleet systems. Pin compatible versions and validate on representative hardware; never treat simulation as proof of physical safety or correctness.
