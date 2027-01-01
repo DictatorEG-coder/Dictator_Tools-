@@ -1,9 +1,9 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.7.0  
+**Version:** 1.8.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
-**Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, testing, and delivery.
+**Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, testing, and delivery.
 
 DUCS is a reusable prompt-command library. Slash names such as `/analyze` are library aliases, not native commands built into Claude, ChatGPT, Codex, or another agent. To use one, copy its complete prompt into the target agent. The DUCS skill can help an agent route and apply commands when the skill has been installed or loaded.
 
@@ -32,6 +32,8 @@ DUCS is a reusable prompt-command library. Slash names such as `/analyze` are li
 - [Real-World Interface Reference Lab](commands/24-real-world-interface-reference-lab.md)
 - [Creative Production Interface Lab](commands/25-creative-production-interface-lab.md)
 - [Productivity and Knowledge Workspaces](commands/26-productivity-and-knowledge-workspaces.md)
+- [Gameplay Systems and Runtime Engineering](commands/27-gameplay-systems-and-runtime-engineering.md) — ECS, deterministic simulation, netcode, rollback, physics, gameplay AI, persistence, profiling, anti-cheat, and safe modding.
+- [CAD, Geometry and Engineering Visualization](commands/28-cad-geometry-and-engineering-visualization.md) — parametric history, constraint solving, geometry kernels, assemblies, drawings, simulation workflows, interoperability, BIM/IFC, and precision interaction.
 - [Performance, Documentation & Release](commands/07-performance-release.md)
 - [Command Generator & Chains](COMMAND-CHAINS.md)
 - [Specialist Operations](commands/08-specialist-operations.md) — security testing, code review, token safety, model routing, and design leadership.
