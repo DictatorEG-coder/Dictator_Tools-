@@ -183,3 +183,24 @@ If the user shares only this file and not the full DUCS library, treat this docu
 
 - For robots and autonomous systems, load command 30 and `.agents/skills/ducs-robotics-autonomy-engineer/SKILL.md`. Inspect real hardware, firmware, ROS distribution, coordinate frames, clocks, control rates, and safety architecture before implementation.
 - Keep safety-rated stops and interlocks independent where required. Simulation is not hardware proof; never bypass safety controls or perform hazardous physical tests without qualified supervision and authorization.
+
+
+## Developer tooling and IDE engineering
+
+- For IDEs and developer environments, load command 31 and `.agents/skills/ducs-ide-tooling-engineer/SKILL.md`. Define workspace trust, language-service contracts, parser/indexing strategy, extension permissions, remote boundaries, and performance budgets before implementation.
+- Treat workspace tasks, terminals, build scripts, debugger adapters, and extensions as untrusted executable inputs. Require least privilege, cancellation, output limits, and secret redaction.
+
+## Compiler and programming-language engineering
+
+- For languages, compilers, and runtimes, load command 32 and `.agents/skills/ducs-compiler-language-engineer/SKILL.md`. Specify semantics and representation invariants before optimization; validate diagnostics, ABI, code generation, and conformance on declared targets.
+- Keep optimizations semantics-preserving and resource-bounded. Distinguish compiler correctness, ABI compatibility, and runtime performance evidence.
+
+## Operating systems and runtime engineering
+
+- For kernels and platform runtimes, load command 33 and `.agents/skills/ducs-os-runtime-engineer/SKILL.md`. Identify architecture, firmware, device revisions, ABI, privilege boundaries, and recovery paths before touching privileged code.
+- Use disposable images and emulators first. Distinguish emulated coverage from hardware validation; production firmware, signing keys, and trust roots require explicit authorization.
+
+## Build systems and toolchains
+
+- For build infrastructure, package management, and release toolchains, load command 34 and `.agents/skills/ducs-build-toolchain-engineer/SKILL.md`. Pin inputs, define cache trust, capture provenance, and verify clean builds before claiming reproducibility.
+- Keep artifacts immutable through promotion. SBOMs and green CI are useful evidence but do not independently prove safety or reproducibility.
