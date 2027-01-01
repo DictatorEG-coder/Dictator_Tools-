@@ -114,3 +114,10 @@ Deterministic clocks, state snapshots, frame capture, timing assertions, and fla
 - Prefer measured evidence over visual plausibility, benchmark claims, or repository popularity.
 - Include failure modes, cancellation, resource limits, and recovery behavior in the design.
 - Distinguish documentation, static checks, unit tests, integration tests, hardware tests, and production validation.
+
+
+## Platform runtime selection and practical defaults
+
+Read [MOTION-PLAYBOOK.md](../MOTION-PLAYBOOK.md) before choosing an animation runtime. Use Motion for suitable React/JavaScript/Vue projects; Lottie for authored vector animation with independently licensed assets; Rive runtimes for interactive state-machine animation after checking editor/export terms; native Compose/SwiftUI/WinUI APIs for native apps; Godot systems for games; and Blender systems for 3D production. Never force one runtime across unrelated stacks.
+
+Apply the playbook's motion-token, state, accessibility, performance, fallback, and verification requirements. The listed durations are starting points, not universal rules.
