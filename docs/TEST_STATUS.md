@@ -1,32 +1,32 @@
 # Dictator Tools — Test Status
 
-Last updated: 2026-12-31.
+Last updated: 2027-01-01.
 
 ## Scope
-This is a documentation/Agent Skills repository, not an application runtime. There is no APK or application service to build here.
+This repository is a documentation, prompt-library, Agent Skills, and tooling-guidance project. It is not an application runtime; there is no APK or service build in this scope.
 
 ## Checks and evidence
 
 | Check | Status | Evidence / limitation |
 |---|---|---|
-| Main branch baseline | Reviewed | Existing DUCS library and specialist skills retained as the base. |
-| New skills | Added | 26 skill directories are expected after this change; CI validator checks metadata/name uniqueness. |
-| Skill catalog and usage docs | Added | Cross-links are checked by the Markdown link checker. |
-| Tool catalog and install guide | Included | External install status remains uninstalled unless separately evidenced. |
-| Relative Markdown link validation | CI configured | Workflow runs .github/scripts/check_markdown_links.py; awaiting GitHub Actions result for this branch/PR. |
-| Agent Skill metadata validation | CI configured | Workflow runs .github/scripts/validate_skills.py; awaiting GitHub Actions result. |
-| Local script execution | Not run | No checked-out working tree was available in this GitHub-only editing session. |
-| External URL availability | Not tested | Local checker intentionally does not make network requests. |
-| Agent-host installation tests | Not run | No Codex/Claude/Copilot/Cursor workstation install was performed. |
-| Android/Flutter build | Not applicable | Run in each app repository. |
+| Main branch baseline | Reviewed | Publication branch is based on current main; compare reports 306 commits ahead and 0 behind before the final catalog/status update. |
+| DUCS command index | Passed | 953 aliases; 953 unique; zero duplicate aliases in the audited index. |
+| Commands 76–78 indexing | Passed | All 39 aliases from the three latest domain packs are indexed. |
+| New specialist skill metadata | Passed | New skill frontmatter and folder/name consistency checked. |
+| GitHub Actions — Markdown links | Passed | [Run #7](https://github.com/DictatorEG-coder/Dictator_Tools-/actions/runs/53196066396), commit `a6dc082c6468eb39bba18ad203a5ce0eafe1dede`. |
+| GitHub Actions — Agent Skill metadata | Passed | Same workflow run; validation job completed successfully. |
+| Agent Skill inventory | Passed | 101 `.agents/skills/*/SKILL.md` directories exist and are represented in the complete catalog. |
+| Local script execution outside CI | Not run | No local checkout was available in this GitHub-only editing session. |
+| External URL availability | Not tested | Relative-link CI intentionally does not make network requests. |
+| Agent-host installation tests | Not run | No Codex/Claude/Copilot/Cursor workstation installation was performed. |
+| Third-party tool installation/smoke tests | Not run | Tool status remains governed by docs/TOOL-STATUS.md; documentation does not imply installation. |
+| Android/Flutter build | Not applicable | Run in the relevant application repository. |
 | Security / penetration testing | Not run | No application source or authorized target was in scope. |
 
-## Required before merge
-- [ ] GitHub Actions documentation/skill workflow passes.
-- [ ] Review the PR diff and any CI findings.
-- [ ] Verify the tool-status ledger and license notes.
-- [ ] Confirm the repository-wide license decision before inviting redistribution or derivative works.
-- [ ] Keep all third-party tools marked uninstalled until target-host smoke tests pass.
+## Remaining publication considerations
+- Review the complete pull request diff before merging.
+- No repository-wide LICENSE is present; decide the intended license before granting redistribution or derivative-work rights.
+- Keep external tools marked uninstalled until target-host installation and smoke tests are evidenced.
 
 ## Reporting rule
-A successful GitHub commit, documentation check or skill metadata check does not prove that a third-party tool is installed, an app builds, or runtime behavior is correct.
+A successful documentation workflow does not prove third-party tools are installed, an application builds, or runtime behavior is correct.
