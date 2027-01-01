@@ -9,7 +9,7 @@ This is the human-readable index of reusable skills in this repository. Load onl
 | [dictator-skill-router](../.agents/skills/dictator-skill-router/SKILL.md) | Select the smallest relevant set of skills. |
 | [ducs-command-system](../.agents/skills/ducs-command-system/SKILL.md) | Resolve DUCS aliases and load the exact prompt. |
 
-## DUCS specialist skills
+## Portable entry skill\n| Skill | Purpose |\n|---|---|\n| [dictator-tools](../.agents/skills/dictator-tools/SKILL.md) | Portable all-purpose engineering workflow; install and share as the toolkit entry point. |\n\n## DUCS specialist skills
 | Skill | Purpose |
 |---|---|
 | [ducs-code-reviewer](../.agents/skills/ducs-code-reviewer/SKILL.md) | Independent code review. |
@@ -55,12 +55,13 @@ This is the human-readable index of reusable skills in this repository. Load onl
 Skills must be narrow, evidence-based, stack-aware, safe by default, and testable. See [Skill Authoring Guide](SKILL-AUTHORING.md). Third-party skills are not copied into this repository unless their license explicitly permits redistribution and attribution requirements are met.
 
 
-## Complete skill inventory (101 skills)
+## Complete skill inventory (102 skills)
 
 The following complete index is generated from the current `.agents/skills/*/SKILL.md` directories. Use each skill's own frontmatter description as the authoritative scope; short labels are navigation aids.
 
 | Skill | Area |
 |---|---|
+| [`dictator-tools`](../.agents/skills/dictator-tools/SKILL.md) | Portable Dictator Tools entry skill |
 | [`ducs-accessibility-localization-engineer`](../.agents/skills/ducs-accessibility-localization-engineer/SKILL.md) | Accessibility Localization Engineer |
 | [`ducs-accessibility-specialist`](../.agents/skills/ducs-accessibility-specialist/SKILL.md) | Accessibility Specialist |
 | [`ducs-agentic-ai-engineer`](../.agents/skills/ducs-agentic-ai-engineer/SKILL.md) | Agentic Ai Engineer |
