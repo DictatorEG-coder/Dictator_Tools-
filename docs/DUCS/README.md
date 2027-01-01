@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.16.0  
+**Version:** 1.17.0  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
@@ -143,3 +143,12 @@ DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does 
 - [Commerce, Checkout, Orders, and Subscriptions](commands/61-commerce-checkout-orders-and-subscription-engineering.md) — checkout integrity, payment webhooks, subscriptions, inventory, fulfillment, refunds, pricing, fraud controls, privacy, reconciliation, and accessible checkout.
 - [Observability, Incident Response, and Operations](commands/62-observability-incident-response-and-operational-excellence.md) — signals, SLOs, incident command, production debugging, alerting, postmortems, capacity, dependency resilience, DR drills, and readiness.
 - [Developer Documentation and Technical Communication](commands/63-developer-documentation-and-technical-communication-engineering.md) — docs architecture, quickstarts, API references, ADRs, runbooks, tutorials, versioning, docs CI, diagrams, search, localization, and quality analytics.
+
+
+## Performance, modernization, browser extensions, plugins, and content platforms
+
+- [Performance Profiling and Optimization](commands/64-performance-profiling-and-optimization-engineering.md) — budgets, profiling, frontend/mobile/database/network/GPU, memory, concurrency, energy, regression gates, and field performance.
+- [Software Modernization and Migration](commands/65-software-modernization-migration-and-compatibility-engineering.md) — legacy assessment, strangler migrations, database/API upgrades, framework/runtime changes, vendor exits, compatibility, reconciliation, and rollback.
+- [Browser Extension and Web Platform Engineering](commands/66-browser-extension-and-web-platform-engineering.md) — extension manifests, permissions, content scripts, storage, side panels, service workers, CSP, cross-browser compatibility, and store policy.
+- [Plugin SDK and Extensibility Platforms](commands/67-plugin-sdk-and-extensibility-platform-engineering.md) — plugin APIs, capability permissions, sandboxing, signing, marketplaces, lifecycle, compatibility, resource governance, and supply-chain review.
+- [Content Management and Publishing Platforms](commands/68-content-management-publishing-and-digital-asset-engineering.md) — content models, headless CMS, editorial workflow, digital assets, image/video transforms, localization, publishing, search, SEO, and retention.
