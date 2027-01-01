@@ -161,3 +161,14 @@ If the user shares only this file and not the full DUCS library, treat this docu
 - For design, illustration, photo, video/audio, streaming, and creative tooling, load command 25 and the creative production systems engineer skill. Model document state, undo/redo, asset handling, input latency, plugin trust, and export correctness before polishing the canvas UI.
 - For notes, task management, calendars, collaboration, and knowledge systems, load command 26 and the productivity/knowledge engineer skill. Prioritize capture, retrieval, permissions, offline sync, conflict resolution, and portable user data.
 - Research shipped products and inspect their interaction behavior, not just screenshots. Record version, license, platform, maintenance status, and what was actually observed. Reimplement principles with original components and assets.
+
+
+## Gameplay runtime engineering
+
+- For game runtime systems, load command 27 and `.agents/skills/ducs-gameplay-systems-engineer/SKILL.md`. Define simulation authority, determinism scope, fixed-step policy, network trust, persistence compatibility, and target-device budgets before implementation.
+- Do not introduce rollback networking, custom physics, bespoke ECS frameworks, or anti-cheat telemetry without a demonstrated requirement. Treat clients and mods as untrusted; keep consequential validation authoritative and privacy-aware.
+
+## CAD and engineering geometry
+
+- For CAD, geometry, BIM, and engineering visualization, load command 28 and `.agents/skills/ducs-cad-geometry-engineer/SKILL.md`. Establish units, coordinate frames, tolerances, canonical geometry, document history, and exchange formats before designing the viewport.
+- Keep exact engineering geometry separate from display meshes. Report lossy import/export, geometry repair, solver assumptions, and unverified simulation results; never imply engineering certification without validation and qualified review.
