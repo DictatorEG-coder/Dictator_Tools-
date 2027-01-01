@@ -34,7 +34,7 @@ OAuth/OIDC, API keys, delegated access, scopes, tenant isolation, and revocation
 
 **Required workflow:** inspect the current domain model and integration boundaries; define measurable invariants and acceptance criteria; model lifecycle, failure, authorization, and recovery; implement in small reversible steps; add unit, contract, integration, and failure-path tests; review security, privacy, accessibility, performance, and licensing; report only verified evidence.
 
-## /api-pagination-filtering-and-sorting
+## /api-cursor-pagination-filtering-and-sorting
 
 **Goal:** API pagination, filtering, and sorting.
 
