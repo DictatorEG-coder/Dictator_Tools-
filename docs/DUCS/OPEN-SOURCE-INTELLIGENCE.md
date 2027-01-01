@@ -371,3 +371,19 @@ Animation runtime selection must consider platform, asset licensing, authoring w
 - Commerce integrations have provider-specific state machines, dispute windows, and legal requirements. Never equate a client success screen with confirmed settlement.
 - Observability data can contain credentials and personal information. Redact at collection, limit retention, and restrict access.
 - Documentation generators do not guarantee correctness. Run code examples and review generated references against released contracts.
+
+
+## Performance, browser extension, and content platform references
+
+| Repository | What to study | DUCS application | License / caution |
+|---|---|---|---|
+| [web-platform-tests/wpt](https://github.com/web-platform-tests/wpt) | Cross-browser web platform conformance tests, interoperability, and reproducible browser behavior | /cross-browser-and-platform-compatibility, /extension-cross-browser-compatibility | Mixed repository test-suite licensing and third-party test assets; inspect the specific test/data license before reuse. |
+| [webextension-polyfill](https://github.com/mozilla/webextension-polyfill) | Browser extension API normalization and compatibility patterns | /extension-cross-browser-compatibility, /browser-extension-architecture-and-manifest | Mozilla-maintained compatibility layer; verify current supported browser versions and repository license before adopting. |
+| [web.dev](https://github.com/GoogleChrome/web.dev) | Web performance guidance, Core Web Vitals, accessibility, and developer education | /frontend-rendering-and-interaction-performance, /real-user-monitoring-and-field-performance | Documentation/content and code may have different licenses; do not assume all embedded media or examples share one license. |
+
+### Performance and extensibility cautions
+
+- Synthetic benchmarks are useful only when workloads, device class, runtime version, and measurement noise are documented. Validate improvements with field data.
+- Browser extension APIs and store policies evolve. Pin manifest/browser support and verify permission rules at release time.
+- Plugin sandboxes reduce risk but are not a substitute for capability restriction, patching, resource limits, and security review.
+- CMS platforms do not grant rights to uploaded content, images, fonts, video, or third-party embeds. Preserve provenance and publication permissions.
