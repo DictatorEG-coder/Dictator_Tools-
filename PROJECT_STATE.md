@@ -15,7 +15,7 @@ Last updated: 2027-01-01.
 - Added the repository-wide MIT License and documented fork/modify/redistribute permissions.
 - Added `docs/QUICK-START-SHARE.md` with one-command Skills CLI installation, manual installation guidance, and fork workflow.
 - Added `CONTRIBUTING.md` and updated README/catalog/license references.
-- This batch is prepared on a feature branch; it is not yet merged into `main`.
+- Pull request [#4](https://github.com/DictatorEG-coder/Dictator_Tools-/pull/4) is open against `main`; it is not yet merged.
 
 ## Included work
 - DUCS master system, command index, domain command packs, specialist playbooks, motion/animation playbook, and license-aware open-source intelligence catalog.
@@ -34,8 +34,9 @@ Last updated: 2027-01-01.
 
 ## Verification status
 - Previous 101-skill release candidate passed Markdown link validation and Agent Skill metadata validation in GitHub Actions.
+- The new 102-skill candidate also passed both checks in [workflow run #13](https://github.com/DictatorEG-coder/Dictator_Tools-/actions/runs/53202097152).
 - DUCS index audit found 953 unique aliases and no duplicates; all 39 aliases in commands 76–78 are indexed.
-- New portable skill metadata and installation docs require the current branch CI run before merge.
+- Pull request [#4 workflow run #13](https://github.com/DictatorEG-coder/Dictator_Tools-/actions/runs/53202097152) passed both relative Markdown link validation and Agent Skill metadata validation.
 - Host-specific skill installation/discovery and external tool smoke tests have not been run.
 - No application runtime or APK build is part of this documentation/Agent Skills repository.
 
