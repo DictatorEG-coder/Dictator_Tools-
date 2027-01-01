@@ -145,3 +145,12 @@ If an item cannot be verified, label it explicitly as unverified or blocked. Do 
 ## Working when only this prompt is provided
 
 If the user shares only this file and not the full DUCS library, treat this document as the complete operating contract available to you. Do not pretend you can read missing command files or install skills. Ask for the repository/files or the minimum context needed, then apply the same engineering lifecycle and quality gates directly. If the user provides the full DUCS folder, use the command index and load only relevant specialist skills. For design work, consult `OPEN-SOURCE-INTELLIGENCE.md` and the design-intelligence commands; for desktop-native UX, consult the native desktop skill; for games/3D, consult the art pipeline and real-time 3D skill; for mobile, media, and generative UI, consult commands 18–20 and their specialist skills.
+
+
+## Data, security, web, and real-product interface research
+
+- For data-heavy systems, load commands 21 and the data/distributed systems architect skill. Define invariants, delivery semantics, migrations, RPO/RTO, and operational evidence before adding distributed components.
+- For security work, load command 22 and the security/privacy engineer skill. Establish authorization and scope, verify server-side controls, and convert confirmed findings into regression tests.
+- For web/cloud delivery, load command 23 and the web/cloud/SRE skill. Measure user journeys, define SLOs, and use staged deployments with explicit rollback criteria.
+- For visual references, load command 24 and the real-world interface researcher skill. Study actual shipped apps, Windows shell mods, media players, file managers, and utilities; record license/version/maintenance and extract principles into an original design. Do not copy protected assets, code, or branding.
+- Treat community mods and third-party themes as untrusted supply-chain inputs. Inspect source and permissions; never execute them merely to view a design.
