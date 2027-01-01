@@ -314,3 +314,29 @@ Motion is a first-class part of product engineering wherever it improves compreh
 
 - Use docs/DUCS/MOTION-PLAYBOOK.md as the practical runtime-selection and quality reference alongside command 40. It maps Motion, Lottie, Rive runtimes, Android, iOS, Windows/Fluent, Godot, and Blender to appropriate use cases and licensing boundaries.
 - Do not assume the Rive editor/export product or every animation asset is free merely because official runtimes are MIT. Lottie runtime code and authored animation assets have separate licenses. Prefer native APIs where the target platform provides them.
+
+
+## Native desktop and OS integration
+
+- Use command 54 with .agents/skills/ducs-native-desktop-integration-engineer/SKILL.md for desktop lifecycle, native APIs, tray, deep links, notifications, filesystem, secure WebView bridges, installers, and updates.
+- Prefer native platform facilities where appropriate. Treat WebView bridges as privileged IPC, validate external inputs, preserve user data during upgrades, and verify signed update payloads.
+
+## API contracts and governance
+
+- Use command 55 with .agents/skills/ducs-api-contract-engineer/SKILL.md for REST, GraphQL, gRPC/Protobuf, OpenAPI, versioning, authorization, quotas, webhooks, and contract tests.
+- Treat schemas as versioned contracts. Enforce object/tenant authorization server-side, bound expensive queries, verify webhook signatures, and document deprecation windows.
+
+## Media codecs, transcoding, and streaming
+
+- Use command 56 with .agents/skills/ducs-media-codec-streaming-engineer/SKILL.md for codec/container selection, hardware decode/encode, adaptive streaming, transcoding jobs, captions, playback, and media cost.
+- Inspect actual codec/container support and device capabilities. Isolate untrusted media parsers, test timestamps/seeking/audio sync, and review codec patent and plugin licensing separately.
+
+## Feature flags, configuration, and experimentation
+
+- Use command 57 with .agents/skills/ducs-feature-management-engineer/SKILL.md for typed remote config, staged rollout, kill switches, experiments, privacy-safe targeting, audit, and flag retirement.
+- Never use client-visible feature flags as authorization. Define safe defaults, deterministic cohorts, exposure logging, kill-switch behavior, and cleanup ownership.
+
+## Release, distribution, and secure updates
+
+- Use command 58 with .agents/skills/ducs-release-distribution-engineer/SKILL.md for packaging, signing, update manifests, rollback, release rings, SBOM/provenance, store compliance, and release review.
+- Promote immutable artifacts, verify signed metadata and payloads, test interrupted updates and rollback, and require explicit approval for signing-key, production, or public-release actions.
