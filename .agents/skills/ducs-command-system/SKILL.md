@@ -213,3 +213,12 @@ XR camera/room data and audio capture are sensitive. Digital-twin actuation can 
 - Command 75: load .agents/skills/ducs-industrial-control-engineer/SKILL.md for OT segmentation, PLC/SCADA, industrial protocols, HMI, safety interlocks, and incident response.
 
 For financial records, require exact arithmetic, idempotency, and auditability. For learning, protect learner privacy and assessment fairness. For OT, default to read-only/passive operations and require written authorization and site safety approval before interacting with live control systems.
+
+
+## Commerce, notification, and API/SDK routing
+
+- Command 76: load .agents/skills/ducs-commerce-platform-engineer/SKILL.md for catalog, pricing, carts, checkout, inventory, fulfillment, marketplaces, and returns.
+- Command 77: load .agents/skills/ducs-notification-platform-engineer/SKILL.md for email, push, SMS, in-app delivery, consent, queues, provider adapters, and delivery observability.
+- Command 78: load .agents/skills/ducs-api-sdk-engineer/SKILL.md for OpenAPI, API versioning, authorization, pagination, webhooks, SDKs, and developer portals.
+
+Keep payment and shipment tests sandboxed. Honor notification opt-outs and quiet hours. Treat webhooks as untrusted, enforce object-level authorization, and make retries idempotent.
