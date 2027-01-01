@@ -1,6 +1,6 @@
 # DICTATOR ULTIMATE COMMAND SYSTEM (DUCS)
 
-**Version:** 1.14.0  
+**Version:** 1.14.1  
 **Status:** Added to the shared Dictator engineering toolkit  
 **Command language:** English  
 **Scope:** Software, games, graphics, AI, data, infrastructure, security, design systems, native desktop UX, 3D production, data/distributed systems, security/privacy, web/cloud/SRE, real-world UI research, creative production systems, productivity/knowledge workspaces, gameplay runtime engineering, CAD/geometry, engineering visualization, scientific computing, numerical simulation, robotics/autonomy, developer tooling, compilers, operating systems, build systems, testing, and delivery.
@@ -122,3 +122,6 @@ DUCS is a reusable workflow and documentation asset in Dictator_Tools-. It does 
 - [Geospatial, Mapping, and Location Engineering](commands/51-geospatial-mapping-and-location-engineering.md) — coordinate systems, tile pipelines, map rendering, geocoding, routing, spatial indexes, location privacy, offline maps, and accessibility.
 - [Identity, Access, and Account Security](commands/52-identity-access-and-account-security-engineering.md) — OAuth/OIDC, passkeys, MFA, recovery, RBAC/ABAC, policy engines, service identity, sessions, tenant isolation, and migrations.
 - [Document Editing and Content Formats](commands/53-document-editing-and-content-format-engineering.md) — document schemas, rich text, collaboration, format conversion, PDF, export/print, history, annotations, search, permissions, accessibility, and large-file reliability.
+
+
+- [Motion and Animation Playbook](MOTION-PLAYBOOK.md) — platform-by-platform runtime selection, motion tokens, interface states, accessibility, performance, and verification for web, Android, iOS, Windows, Godot, and Blender.
