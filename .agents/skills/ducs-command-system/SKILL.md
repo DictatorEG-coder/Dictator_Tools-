@@ -161,3 +161,14 @@ Select specialists by actual platform and data sensitivity. Hardware, identity, 
 ## Motion playbook routing
 
 For cross-platform animation runtime selection and shared motion standards, read docs/DUCS/MOTION-PLAYBOOK.md together with command 40 and .agents/skills/ducs-motion-animation-engineer/SKILL.md. Choose the target platform's native runtime when available; verify editor/export licensing for authored assets.
+
+
+## Native desktop, API, media, feature management, and release routing
+
+- Command 54: load .agents/skills/ducs-native-desktop-integration-engineer/SKILL.md for desktop OS integration, native APIs, WebView bridge security, installers, and updates.
+- Command 55: load .agents/skills/ducs-api-contract-engineer/SKILL.md for REST/GraphQL/gRPC contracts, OpenAPI, auth, webhooks, compatibility, and SDKs.
+- Command 56: load .agents/skills/ducs-media-codec-streaming-engineer/SKILL.md for codecs, hardware media, transcoding, HLS/DASH, playback, subtitles, and observability.
+- Command 57: load .agents/skills/ducs-feature-management-engineer/SKILL.md for flags, typed configuration, staged rollouts, experiments, privacy, and cleanup.
+- Command 58: load .agents/skills/ducs-release-distribution-engineer/SKILL.md for packaging, signing, secure updates, rollback, provenance, and release governance.
+
+Keep platform privileges, public API contracts, media licensing, experiment targeting, and signing keys under explicit review. Do not imply a public release occurred without a confirmed distribution action.
