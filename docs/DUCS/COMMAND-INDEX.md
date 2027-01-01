@@ -250,6 +250,51 @@ All prompts are written in English. Use the linked document to copy the full ins
 | `/gameplay-prototype-loop` | Validate mechanics with playable prototypes | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#gameplay-prototype-loop) |
 | `/asset-provenance` | Asset licensing and provenance audit | [3D & Game Art](commands/17-realtime-3d-game-art-pipeline.md#asset-provenance) |
 
+
+## Mobile platform engineering
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/android-platform-architecture` | Android application architecture | [Mobile Engineering](commands/18-mobile-platform-engineering.md#android-platform-architecture) |
+| `/jetpack-compose-quality` | Compose UI quality and performance | [Mobile Engineering](commands/18-mobile-platform-engineering.md#jetpack-compose-quality) |
+| `/android-lifecycle-resilience` | Android lifecycle and system resilience | [Mobile Engineering](commands/18-mobile-platform-engineering.md#android-lifecycle-resilience) |
+| `/android-permissions-privacy` | Android permissions and privacy | [Mobile Engineering](commands/18-mobile-platform-engineering.md#android-permissions-privacy) |
+| `/ios-platform-quality` | iOS platform engineering | [Mobile Engineering](commands/18-mobile-platform-engineering.md#ios-platform-quality) |
+| `/cross-platform-parity` | Cross-platform feature parity | [Mobile Engineering](commands/18-mobile-platform-engineering.md#cross-platform-parity) |
+| `/mobile-offline-first` | Offline-first mobile data | [Mobile Engineering](commands/18-mobile-platform-engineering.md#mobile-offline-first) |
+| `/mobile-media-pipeline` | Mobile media handling | [Mobile Engineering](commands/18-mobile-platform-engineering.md#mobile-media-pipeline) |
+| `/mobile-release-engineering` | Mobile release readiness | [Mobile Engineering](commands/18-mobile-platform-engineering.md#mobile-release-engineering) |
+| `/mobile-performance-lab` | Mobile performance and battery | [Mobile Engineering](commands/18-mobile-platform-engineering.md#mobile-performance-lab) |
+| `/mobile-accessibility` | Mobile assistive technology | [Mobile Engineering](commands/18-mobile-platform-engineering.md#mobile-accessibility) |
+
+## Media, audio, and video engineering
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/media-architecture` | End-to-end media system design | [Media Engineering](commands/19-media-audio-video-engineering.md#media-architecture) |
+| `/video-player-engineering` | Production video player | [Media Engineering](commands/19-media-audio-video-engineering.md#video-player-engineering) |
+| `/adaptive-streaming` | HLS/DASH and adaptive delivery | [Media Engineering](commands/19-media-audio-video-engineering.md#adaptive-streaming) |
+| `/video-transcoding-pipeline` | Reliable media processing | [Media Engineering](commands/19-media-audio-video-engineering.md#video-transcoding-pipeline) |
+| `/audio-engineering` | Audio playback and recording | [Media Engineering](commands/19-media-audio-video-engineering.md#audio-engineering) |
+| `/realtime-audio-video` | Calls and live media | [Media Engineering](commands/19-media-audio-video-engineering.md#realtime-audio-video) |
+| `/media-library-management` | Gallery and media archive | [Media Engineering](commands/19-media-audio-video-engineering.md#media-library-management) |
+| `/media-transport-diagnostics` | Diagnose stream and playback failures | [Media Engineering](commands/19-media-audio-video-engineering.md#media-transport-diagnostics) |
+| `/media-security-and-rights` | Media security and distribution rights | [Media Engineering](commands/19-media-audio-video-engineering.md#media-security-and-rights) |
+
+## Generative UI and on-device AI
+
+| Alias | Purpose | Full prompt |
+|---|---|---|
+| `/generative-ui-architecture` | Agent-generated native interfaces | [Generative UI & AI](commands/20-generative-ui-and-ondevice-ai.md#generative-ui-architecture) |
+| `/agent-ui-schema` | Typed safe UI protocol | [Generative UI & AI](commands/20-generative-ui-and-ondevice-ai.md#agent-ui-schema) |
+| `/ondevice-ai-architecture` | Local model integration | [Generative UI & AI](commands/20-generative-ui-and-ondevice-ai.md#ondevice-ai-architecture) |
+| `/local-first-ai-data` | Private local-first AI | [Generative UI & AI](commands/20-generative-ui-and-ondevice-ai.md#local-first-ai-data) |
+| `/model-runtime-lifecycle` | Model download and lifecycle | [Generative UI & AI](commands/20-generative-ui-and-ondevice-ai.md#model-runtime-lifecycle) |
+| `/ai-streaming-experience` | Streaming and multimodal UX | [Generative UI & AI](commands/20-generative-ui-and-ondevice-ai.md#ai-streaming-experience) |
+| `/ai-agent-permission-boundaries` | Agent tool security boundaries | [Generative UI & AI](commands/20-generative-ui-and-ondevice-ai.md#ai-agent-permission-boundaries) |
+| `/ai-evaluation-observability` | AI evaluation and telemetry | [Generative UI & AI](commands/20-generative-ui-and-ondevice-ai.md#ai-evaluation-observability) |
+| `/ai-provider-fallback` | Multi-provider and fallback design | [Generative UI & AI](commands/20-generative-ui-and-ondevice-ai.md#ai-provider-fallback) |
+
 ## Control aliases
 
 These are conversational shortcuts interpreted by the agent, not executable shell commands:
