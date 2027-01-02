@@ -69,7 +69,7 @@ When the full Dictator Tools repository is available:
 
 1. Read `docs/DUCS/README.md` and `docs/DUCS/COMMAND-INDEX.md` to locate the exact command pack for the task.
 2. Read `docs/SKILLS-CATALOG.md` and load only one or two relevant specialist skills from `.agents/skills/`.
-3. Use `docs/USAGE-GUIDE.md`, `docs/SECURITY.md`, and `docs/TEST_STATUS.md` when relevant.
+3. Use `docs/USAGE-GUIDE.md`, `SECURITY.md`, and `docs/TEST_STATUS.md` when relevant.
 4. Prefer a narrow domain skill over loading the entire library.
 
 Suggested routing:
